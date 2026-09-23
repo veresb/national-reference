@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+	<meta charset="ISO-8859-2">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title>20.1.1.63. Reálkeresetek alakulása</title>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,700&amp;display=swap&amp;subset=latin-ext">
+	<link rel="stylesheet" href="../../assets/stadat-table.css">
+</head>
+<body>
+	<div id="header">
+		<div id="logo">
+			<a href="https://www.ksh.hu/"><img src="../../assets/kshlogo.svg" alt="KSH Honlapja"></a>
+		</div>
+		<h1 id="title">20.1.1.63. Reálkeresetek alakulása</h1>
+		<div id="back" aria-hidden="true">
+			<button title="Visszatérés az előző oldalra" onclick="history.go(-1)"><svg class="icon icon-material-arrowback" aria-hidden="true"><use xlink:href="../../assets/icons.svg#material-arrowback"></use></svg></button>
+		</div>
+		<div id="menu" data-title="Letöltések, módszertan és kapcsolódó adatok">
+			<button aria-controls="menu-panel" aria-expanded="false"><svg class="icon icon-menu" aria-hidden="true"><use xlink:href="../../assets/icons.svg#menu"></use></svg>Menü</button>
+			<div id="menu-panel">
+				<div>
+					<a class="nav-to-toc" href="/stadat?lang=hu&amp;theme=mun" title="Visszatérés a kiválasztott témakör táblajegyzékébe">
+						<svg class="icon icon-material-arrowback" aria-hidden="true"><use xlink:href="../../assets/icons.svg#material-arrowback"></use></svg>
+						<span>Táblák jegyzéke</span>
+					</a>
+					<span class="download-buttons">
+						<a href="mun0191.xlsx" download="stadat-mun0191-20.1.1.63-hu.xlsx" title="Tábla mentése Excel formátumban">
+							<svg class="icon icon-material-savealt" aria-hidden="true"><use xlink:href="../../assets/icons.svg#material-savealt"></use></svg>
+							<span>.XLSX</span>
+						</a>
+						<a href="mun0191.csv" download="stadat-mun0191-20.1.1.63-hu.csv" title="Tábla mentése pontosvesszővel tagolt szövegként">
+							<svg class="icon icon-material-savealt" aria-hidden="true"><use xlink:href="../../assets/icons.svg#material-savealt"></use></svg>
+							<span>.CSV</span>
+						</a>
+					</span>
+				</div>
+				<div class="scrollpanel">
+					<div>
+						<h2>
+							<svg class="icon icon-modszertan" aria-hidden="true"><use xlink:href="../../assets/icons.svg#modszertan"></use></svg>
+							<span>Információk</span>
+						</h2>
+						<ul>
+							<li class="last-update">Utolsó frissítés: 2026. február 27.</li>
+							
+							<li class="additional-info"><a href="https://www.ksh.hu/gyorstajekoztatok/modszertan/keresetstatisztika_modszertani_valtozas.pdf">Módszertani változás</a></li>
+							<li><a href="http://www.ksh.hu/docs/hun/modsz/mun_modsz.html">Módszertan</a></li>
+<li><a href="http://www.ksh.hu/apps/meta.objektum?p_lang=HU&amp;p_menu_id=110&amp;p_ot_id=100&amp;p_obj_id=ABCA" target="_blank">Metainformációk &ndash; Keresetek</a></li>
+<li><a href="http://www.ksh.hu/apps/meta.objektum?p_lang=HU&amp;p_menu_id=110&amp;p_ot_id=100&amp;p_obj_id=ABCB" target="_blank">Metainformációk &ndash; Munkaerő költség</a></li>
+<li><a href="http://www.ksh.hu/apps/meta.objektum?p_lang=HU&amp;p_menu_id=110&amp;p_ot_id=100&amp;p_obj_id=ABCC" target="_blank">Metainformációk &ndash; Üres álláshelyek, sztrájk</a></li>
+
+						</ul>
+						<div class="contact">
+							<a href="https://www.ksh.hu/kapcsolat" target="_blank" rel="noopener noreferrer"><svg class="icon icon-contactcenter" aria-hidden="true"><use xlink:href="../../assets/icons.svg#contactcenter"></use></svg> Lépjen velünk kapcsolatba!</a>
+						</div>
+						<div class="legend">
+							<h3>Jelmagyarázat</h3><dl class="legend"><dt>__, |</dt><dd>A vonallal elválasztott adatok összehasonlíthatósága korlátozott.</dd></dl>
+						</div>
+					</div>
+					<div><h2><svg class="icon icon-tablazatok" aria-hidden="true"><use xlink:href="../../assets/icons.svg#tablazatok"></use></svg><span>Kapcsolódó STADAT-táblák</span></h2><ul><li><a href="../../mun/hu/mun0001.html">20.1.1.1. A munkaerőpiac legfontosabb éves adatai</a></li>
+<li><a href="../../mun/hu/mun0046.html">20.1.1.39. Főbb kereseti adatok &ndash; munkáltatók teljes körénél</a></li>
+<li><a href="../../mun/hu/mun0178.html">20.1.1.40. Főbb kereseti adatok &ndash; vállalkozások</a></li>
+<li><a href="../../mun/hu/mun0049.html">20.1.1.41. Főbb kereseti adatok &ndash; költségvetés</a></li>
+<li><a href="../../mun/hu/mun0179.html">20.1.1.42. Főbb kereseti adatok &ndash; nonprofit szervezetek</a></li>
+<li><a href="../../mun/hu/mun0047.html">20.1.1.43. Főbb kereseti adatok &ndash; a legalább öt főt foglalkoztató vállalkozások, valamennyi költségvetési intézmény és foglalkoztatás szempontjából jelentős nonprofit szervezetek körében</a></li>
+<li><a href="../../mun/hu/mun0180.html">20.1.1.44. Közfoglalkoztatottak létszáma, átlagkeresete</a></li>
+<li><a href="../../mun/hu/mun0181.html">20.1.1.45. Az alkalmazásban állók száma nemzetgazdasági áganként</a></li>
+<li><a href="../../mun/hu/mun0182.html">20.1.1.46. A teljes munkaidőben alkalmazásban állók megoszlása keresetkategóriák szerint</a></li>
+<li><a href="../../mun/hu/mun0183.html">20.1.1.47. A teljes munkaidőben alkalmazásban állók havi bruttó átlagkeresete nemzetgazdasági áganként</a></li>
+<li><a href="../../mun/hu/mun0184.html">20.1.1.48. A teljes munkaidőben alkalmazásban állók bruttó átlagkeresete a munkavállalók főbb demográfiai jellemzője szerint</a></li>
+<li><a href="../../mun/hu/mun0185.html">20.1.1.49. A teljes munkaidőben alkalmazásban állók bruttó átlagkeresete az álláshely főbb jellemzője szerint</a></li>
+<li><a href="../../mun/hu/mun0057.html">20.1.1.50. A teljes munkaidőben alkalmazásban állók bruttó átlagkeresete a legmagasabb iskolai végzettség szerint</a></li>
+<li><a href="../../mun/hu/mun0058.html">20.1.1.51. A teljes munkaidőben alkalmazásban állók bruttó órakeresete nemzetgazdasági áganként</a></li>
+<li><a href="../../mun/hu/mun0208.html">20.1.1.52. Teljes munkaidőben alkalmazásban állók bruttó átlagkeresete foglalkozások szerint</a></li>
+<li><a href="../../mun/hu/mun0060.html">20.1.1.53. A teljes munkaidőben alkalmazásban álló nők és férfiak bruttó átlagkeresete közötti rés</a></li>
+<li><a href="../../mun/hu/mun0186.html">20.1.1.54. Az alkalmazásban állók bruttó keresettömege, létszáma és egyenértékes bruttó átlagkeresete</a></li>
+<li><a href="../../mun/hu/mun0062.html">20.1.1.55. A teljes munkaidőben alkalmazásban állók munkavégzésre irányuló megállapodásában meghatározott bruttó alapbére tárgyév októberében, nemzetgazdasági áganként</a></li>
+<li><a href="../../mun/hu/mun0063.html">20.1.1.56. A teljes munkaidőben alkalmazásban állók bruttó túlóradíja és pótléka, valamint további pótlékai tárgyév októberében, nemzetgazdasági áganként</a></li>
+<li><a href="../../mun/hu/mun0187.html">20.1.1.57. A teljes munkaidőben alkalmazásban állók nettó átlagkeresete nemzetgazdasági áganként</a></li>
+<li><a href="../../mun/hu/mun0188.html">20.1.1.58. A teljes munkaidőben alkalmazásban állók nettó átlagkeresete a munkavállalók főbb demográfiai jellemzője szerint</a></li>
+<li><a href="../../mun/hu/mun0189.html">20.1.1.59. A teljes munkaidőben alkalmazásban állók nettó átlagkeresete az álláshely főbb jellemzője szerint</a></li>
+<li><a href="../../mun/hu/mun0067.html">20.1.1.60. A teljes munkaidőben alkalmazásban állók rendszeres bruttó átlagkeresete nemzetgazdasági áganként</a></li>
+<li><a href="../../mun/hu/mun0068.html">20.1.1.61. A teljes munkaidőben alkalmazásban állók havi bruttó munkajövedelme nemzetgazdasági áganként</a></li>
+<li><a href="../../mun/hu/mun0190.html">20.1.1.62. Minimálbér, közfoglalkoztatotti bérminimum, garantált bérminimum</a></li>
+<li><a href="../../mun/hu/mun0071.html">20.1.1.64. Üres álláshelyek száma és aránya foglalkozási főcsoportok (FEOR'08) szerint</a></li>
+<li><a href="../../mun/hu/mun0072.html">20.1.1.65. Üres álláshelyek száma és aránya nemzetgazdasági áganként</a></li>
+<li><a href="../../mun/hu/mun0073.html">20.1.1.66. Sztrájkok</a></li>
+<li><a href="../../mun/hu/mun0074.html">20.1.1.67. Továbbvezetett havi munkaerőköltség főbb elemeinek megoszlása nemzetgazdasági áganként</a></li>
+<li><a href="../../mun/hu/mun0075.html">20.1.1.68. Továbbvezetett havi munkaerőköltség főbb elemeinek alakulása nemzetgazdasági áganként, forintban</a></li>
+<li><a href="../../mun/hu/mun0192.html">20.1.2.7. A teljes munkaidőben alkalmazásban állók havi bruttó átlagkeresete a munkáltató székhelyének elhelyezkedése alapján, vármegye és régió szerint</a></li>
+<li><a href="../../mun/hu/mun0193.html">20.1.2.8. A teljes munkaidőben alkalmazásban állók nettó átlagkeresete a munkáltató székhelyének elhelyezkedése alapján, vármegye és régió szerint</a></li>
+<li><a href="../../mun/hu/mun0096.html">20.2.1.1. A munkaerőpiac legfontosabb évközi adatai, negyedévente</a></li>
+<li><a href="../../mun/hu/mun0143.html">20.2.1.41. Főbb kereseti adatok &ndash; munkáltatók teljes körénél, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0194.html">20.2.1.42. Főbb kereseti adatok &ndash; vállalkozások, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0146.html">20.2.1.43. Főbb kereseti adatok &ndash; költségvetés, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0195.html">20.2.1.44. Főbb kereseti adatok &ndash; nonprofit szervezetek, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0144.html">20.2.1.45. Főbb kereseti adatok &ndash; a legalább öt fős vállalkozások, költségvetési intézmények és a foglalkoztatás szempontjából jelentős nonprofit szervezetek, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0196.html">20.2.1.46. Közfoglalkoztatásban foglalkoztatottak főbb kereseti adatai, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0197.html">20.2.1.47. Az alkalmazásban állók száma nemzetgazdasági áganként, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0198.html">20.2.1.48. A teljes munkaidőben alkalmazásban állók havi bruttó átlagkeresete nemzetgazdasági áganként, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0199.html">20.2.1.49. A teljes munkaidőben alkalmazásban állók bruttó átlagkeresete a munkavállalók főbb demográfiai jellemzője szerint, negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0200.html">20.2.1.50. A teljes munkaidőben alkalmazásban állók bruttó átlagkeresete az álláshely főbb jellemzője szerint, negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0201.html">20.2.1.51. Az alkalmazásban állók bruttó keresettömege, létszáma és egyenértékes bruttó átlagkeresete, negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0202.html">20.2.1.52. A teljes munkaidőben alkalmazásban állók nettó átlagkeresete nemzetgazdasági áganként, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0203.html">20.2.1.53. A teljes munkaidőben alkalmazásban állók nettó átlagkeresete a munkavállalók főbb demográfiai jellemzője szerint, negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0204.html">20.2.1.54. A teljes munkaidőben alkalmazásban állók nettó átlagkeresete az álláshely főbb jellemzője szerint, negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0157.html">20.2.1.55. A teljes munkaidőben alkalmazásban állók rendszeres bruttó átlagkeresete nemzetgazdasági áganként, negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0158.html">20.2.1.56. A teljes munkaidőben alkalmazásban állók havi bruttó munkajövedelme nemzetgazdasági áganként, negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0159.html">20.2.1.57. Üres álláshelyek száma és aránya nemzetgazdasági áganként, negyedévente</a></li>
+<li><a href="../../mun/hu/mun0160.html">20.2.1.58. Munkaerőköltség-indexek alakulása, negyedévente</a></li>
+<li><a href="../../mun/hu/mun0205.html">20.2.2.8. Az alkalmazásban állók száma a munkáltató székhelyének elhelyezkedése alapján, vármegye és régió szerint, negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0206.html">20.2.2.9. A teljes munkaidőben alkalmazásban állók bruttó átlagkeresete a munkáltató székhelyének elhelyezkedése alapján, vármegye és régió szerint, negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0207.html">20.2.2.10. A teljes munkaidőben alkalmazásban állók kedvezmények nélküli nettó átlagkeresete a munkáltató székhelyének elhelyezkedése alapján, vármegye és régió szerint, negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0220.html">20.8.1.3. Főbb kereseti adatok &ndash; munkáltatók teljes körénél</a></li>
+<li><a href="../../mun/hu/mun0221.html">20.8.1.4. Főbb kereseti adatok &ndash; vállalkozások</a></li>
+<li><a href="../../mun/hu/mun0222.html">20.8.1.5. Főbb kereseti adatok &ndash; költségvetés</a></li>
+<li><a href="../../mun/hu/mun0223.html">20.8.1.6. Főbb kereseti adatok &ndash; nonprofit szervezetek</a></li>
+<li><a href="../../mun/hu/mun0224.html">20.8.1.7. Főbb kereseti adatok &ndash; a legalább öt főt foglalkoztató vállalkozások, valamennyi költségvetési intézmény és foglalkoztatás szempontjából jelentős nonprofit szervezetek körében</a></li>
+<li><a href="../../mun/hu/mun0225.html">20.8.1.8. A teljes munkaidőben alkalmazásban állók havi bruttó átlagkeresete nemzetgazdasági áganként</a></li>
+<li><a href="../../mun/hu/mun0226.html">20.8.1.9. Teljes munkaidőben alkalmazásban állók bruttó átlagkeresete foglalkozások szerint</a></li>
+<li><a href="../../mun/hu/mun0227.html">20.8.1.10. Reálkeresetek alakulása</a></li>
+<li><a href="../../mun/hu/mun0228.html">20.8.2.3. A teljes munkaidőben alkalmazásban állók havi bruttó átlagkeresete a munkáltató székhelyének elhelyezkedése alapján, vármegye és régió szerint</a></li>
+<li><a href="../../mun/hu/mun0229.html">20.9.1.7. Főbb kereseti adatok &ndash; munkáltatók teljes körénél, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0230.html">20.9.1.8. Főbb kereseti adatok &ndash; vállalkozások, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0231.html">20.9.1.9. Főbb kereseti adatok &ndash; költségvetés, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0232.html">20.9.1.10. Főbb kereseti adatok &ndash; nonprofit szervezetek, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0233.html">20.9.1.11. Főbb kereseti adatok &ndash; a legalább öt fős vállalkozások, költségvetési intézmények és a foglalkoztatás szempontjából jelentős nonprofit szervezetek, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0234.html">20.9.1.12. A teljes munkaidőben alkalmazásban állók havi bruttó átlagkeresete nemzetgazdasági áganként, havonta valamint havi és negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0235.html">20.9.2.3. Az alkalmazásban állók száma a munkáltató székhelyének elhelyezkedése alapján, vármegye és régió szerint, negyedévente kumulált</a></li>
+<li><a href="../../mun/hu/mun0236.html">20.9.2.4. A teljes munkaidőben alkalmazásban állók bruttó átlagkeresete a munkáltató székhelyének elhelyezkedése alapján, vármegye és régió szerint, negyedévente kumulált</a></li>
+<li><a href="../../okt/hu/okt0046.html">23.1.1.32. Köznevelésben dolgozó pedagógusok és a nemzetgazdaságban dolgozó diplomás munkavállalók bruttó átlagkeresete és annak aránya</a></li>
+<li><a href="../../okt/hu/okt0048.html">23.8.1.2. Köznevelésben dolgozó pedagógusok és a nemzetgazdaságban dolgozó diplomás munkavállalók bruttó átlagkeresete és annak aránya</a></li>
+</ul></div>
+					<div><h2><svg class="icon icon-adatbazis" aria-hidden="true"><use xlink:href="../../assets/icons.svg#adatbazis"></use></svg><span>Tájékoztatási adatbázis kapcsolódó adatkörei</span></h2><ul><li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LG1005" target="_blank">Nemzetgazdaság havi kereseti és létszám adatai</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LA109_W" target="_blank">A nemzetgazdaság munkaerőköltség adatai</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LA105_W" target="_blank">A nemzetgazdaság munkaerőköltség adatai</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LA107_W" target="_blank">A nemzetgazdaság munkaerőköltség adatai</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LA108_W" target="_blank">A vállalkozások munkaerőköltség adatai (4 fő felett)</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LA106_W" target="_blank">A vállalkozások munkaerőköltség adatai (49 fő felett)</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LA110_W" target="_blank">A vállalkozások munkaerőköltség adatai (49 fő felett)</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LC504" target="_blank">Nemzetgazdaság munkaügyi adatai</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LC505" target="_blank">Területi munkaügyi adatok</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LC506" target="_blank">Versenyszféra adatai</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LC501" target="_blank">Nemzetgazdaság munkaügyi adatai</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LC502" target="_blank">Területi munkaügyi adatok</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LC503" target="_blank">Versenyszféra adatai</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LA101_W" target="_blank">A nemzetgazdaság munkaerőköltség adatai</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LA102_W" target="_blank">A vállalkozások munkaerőköltség adatai (4 fő felett)</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LA103_W" target="_blank">A nemzetgazdaság munkaerőköltség adatai</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LA104_W" target="_blank">A vállalkozások munkaerőköltség adatai (49 fő felett)</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LC315" target="_blank">Versenyszféra munkaügyi adatai</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LC314" target="_blank">Nemzetgazdaság munkaügyi adatai (2000 - 2003-ig)</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LC4A11" target="_blank">Nemzetgazdaság munkaügyi adatai 2003. év átdolgozott -</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LC4A12" target="_blank">Területi munkaügyi adatok 2003. év átdolgozott -</a></li>
+<li><a href="http://statinfo.ksh.hu/Statinfo/QueryServlet?ha=LC4A13" target="_blank">Versenyszféra adatai: 2003. év átdolgozott -</a></li>
+</ul></div>
+					<div><h2><svg class="icon icon-kiadvanyok" aria-hidden="true"><use xlink:href="../../assets/icons.svg#kiadvanyok"></use></svg><span>Kapcsolódó kiadványok</span></h2><ul><li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1051894&amp;p_lang=HU" target="_blank">Munkaerőpiaci folyamatok, 2019. I&ndash;III. negyedév</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1051937&amp;p_lang=HU" target="_blank">Távmunka és "home office"</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1053030&amp;p_lang=HU" target="_blank">Területi különbségek a koronavírus-járvány árnyékában</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1053156&amp;p_lang=HU" target="_blank">Magyar statisztikai zsebkönyv, 2019</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1053767&amp;p_lang=HU" target="_blank">Magyarország számokban, 2019</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1054357&amp;p_lang=HU" target="_blank">Munkaerőpiaci folyamatok, 2019. I&ndash;IV. negyedév</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1055767&amp;p_lang=HU" target="_blank">Magyarország, 2020. I. negyedév</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1056168&amp;p_lang=HU" target="_blank">Magyarország, 2019</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1056511&amp;p_lang=HU" target="_blank">Magyar statisztikai évkönyv, 2019</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1057335&amp;p_lang=HU" target="_blank">Munkaidő-csökkentés az alkalmazottak körében</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1058450&amp;p_lang=HU" target="_blank">Munkaerőpiaci folyamatok, 2020. I. félév</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1059608&amp;p_lang=HU" target="_blank">Magyarország, 2020. I. félév</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1058846&amp;p_lang=HU" target="_blank">Területi statisztikai évkönyv, 2019</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1059534&amp;p_lang=HU" target="_blank">Magyarország, 2020. I&ndash;III. negyedév</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1061618&amp;p_lang=HU" target="_blank">Felértékelődött a távmunka a Covid19 árnyékában</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1062497&amp;p_lang=HU" target="_blank">Magyarország számokban, 2020</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1062902&amp;p_lang=HU" target="_blank">Magyar statisztikai zsebkönyv, 2020</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1064490&amp;p_lang=HU" target="_blank">Magyarország, 2020</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1064550&amp;p_lang=HU" target="_blank">Munkaerőpiaci folyamatok, 2020. I&ndash;IV. negyedév</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1064952&amp;p_lang=HU" target="_blank">Magyarország, 2021. I. negyedév</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1065007&amp;p_lang=HU" target="_blank">Magyar statisztikai évkönyv, 2020</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1066260&amp;p_lang=HU" target="_blank">Magyarország, 2021. I. félév</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1066672&amp;p_lang=HU" target="_blank">Munkaerőpiaci folyamatok, 2021. I. negyedév</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1066674&amp;p_lang=HU" target="_blank">Munkaerőpiaci folyamatok, 2021. I. félév</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1069458&amp;p_lang=HU" target="_blank">Területi statisztikai évkönyv, 2020</a></li>
+<li><a href="https://www.ksh.hu/apps/shop.kiadvany?p_kiadvany_id=1069883&amp;p_lang=HU" target="_blank">Magyarország, 2021.  I&ndash;III. negyedév</a></li>
+</ul></div>
+					<div><h2><svg class="icon icon-vizualizacio" aria-hidden="true"><use xlink:href="../../assets/icons.svg#vizualizacio"></use></svg><span>Kapcsolódó adatvizualizációk</span></h2><ul><li><a href="https://www.ksh.hu/heti-monitor/keresetek.html" target="_blank">KSH MONITOR &ndash; Keresetek, nyugdíj</a></li>
+<li><a href="https://www.ksh.hu/infografika/2025/nemzetkozi-ferfinap_2025_hu.pdf" target="_blank">Nemzetközi férfinap, 2025. november 19.</a></li>
+<li><a href="https://go.ksh.hu/101" target="_blank">Fókuszban a vármegyék, 2025. I. félév</a></li>
+<li><a href="https://www.ksh.hu/evkonyvek/2024/magyar-statisztikai-evkonyv-2024/html/grafikonok.html" target="_blank">Magyar statisztikai évkönyv, 2024 &ndash; grafikonok</a></li>
+<li><a href="https://www.ksh.hu/infografika/2025/magyarorszag_2024_6_fejezet_hu.pdf" target="_blank">Magyarország, 2024 &ndash; életkörülmények</a></li>
+<li><a href="https://www.ksh.hu/interaktiv/mstat2023/grafikonok.html" target="_blank">Magyar statisztikai évkönyv, 2023 &ndash; grafikonok</a></li>
+<li><a href="https://www.ksh.hu/interaktiv/mstat2022/grafikonok.html" target="_blank">Magyar statisztikai évkönyv, 2022 &ndash; grafikonok</a></li>
+<li><a href="https://www.ksh.hu/interaktiv/mstat2021/grafikonok.html" target="_blank">Magyar statisztikai évkönyv, 2021 &ndash; grafikonok</a></li>
+<li><a href="https://map.ksh.hu/timea/?locale=hu" target="_blank">Térképes Interaktív Megjelenítő Alkalmazás</a></li>
+<li><a href="https://www.ksh.hu/interaktiv/mstat2020/grafikonok.html" target="_blank">Magyar statisztikai évkönyv, 2020 &ndash; grafikonok</a></li>
+<li><a href="https://www.ksh.hu/interaktiv/mstat2019/grafikonok.html" target="_blank">Magyar statisztikai évkönyv, 2019 &ndash; grafikonok</a></li>
+<li><a href="https://www.ksh.hu/interaktiv/eurostat/eumove2019/index.html?lang=hu" target="_blank">Úton lévők &ndash; adatok az európai mobilitásról</a></li>
+<li><a href="https://www.ksh.hu/infografika/2020/nonap_2020.pdf" target="_blank">Boldog nőnapot!</a></li>
+<li><a href="https://www.ksh.hu/infografika/2019/hetvegi_munkavegzes.pdf" target="_blank">Hétvégi munkavégzés</a></li>
+<li><a href="https://www.ksh.hu/interaktiv/mstat2018/grafikonok.html" target="_blank">Magyar statisztikai évkönyv, 2018 &ndash; grafikonok</a></li>
+<li><a href="https://www.ksh.hu/interaktiv/eurostat/womenmen2018/index.html" target="_blank">A nők és a férfiak élete Európában &ndash; statisztikai portré (2018-as kiadás)</a></li>
+<li><a href="https://www.ksh.hu/interaktiv/mstat2017/grafikonok.html" target="_blank">Magyar statisztikai évkönyv, 2017 &ndash; grafikonok</a></li>
+<li><a href="https://www.ksh.hu/infografika/2018/lengyel_magyar_baratsag_napja.pdf" target="_blank">A lengyel-magyar barátság napja</a></li>
+<li><a href="https://www.ksh.hu/interaktiv/mstat2016/grafikonok.html" target="_blank">Magyar statisztikai évkönyv, 2016 &ndash; grafikonok</a></li>
+</ul></div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="wrapper">
+		<table class="stadat zebra fixed" style="width: 1094px">
+<colgroup>
+    <col width="107">
+    <col width="141">
+    <col width="141">
+    <col width="141">
+    <col width="141">
+    <col width="141">
+    <col width="141">
+    <col width="141">
+</colgroup>
+<thead>
+    <tr>
+        <th rowspan="3" style="text-align: center;">Év</th>
+        <th colspan="4" style="text-align: center;">Teljes munkaidőben foglalkoztatottak átlagkeresete<sup class="comment" title="2019-től az adatok a munkáltatók teljes körére vonatkoznak, az idősor korábbi adatai a legalább öt főt foglalkoztató vállalkozások, valamennyi költségvetési intézmény és foglalkoztatás szempontjából jelentős nonprofit szervezetekre vonatkoznak. 2019-től a nettó kereset a kedvezmények figyelembevételével kerül kiszámításra.
+Forrás: intézményi munkaügy-statisztikai adatgyűjtési rendszer.">a</sup></th>
+        <th rowspan="2" style="text-align: center;">Fogyasztóiár-index</th>
+        <th colspan="2" style="text-align: center;">Reálkereseti index<sup class="comment" title="Csak a bérköltség terhére kifizetett összegeket tartalmazza.">b</sup></th>
+    </tr>
+    <tr>
+        <th style="text-align: center;">bruttó</th>
+        <th style="text-align: center;">nettó</th>
+        <th style="text-align: center;">bruttó</th>
+        <th style="text-align: center;">nettó</th>
+        <th style="text-align: center;">bruttó</th>
+        <th style="text-align: center;">nettó</th>
+    </tr>
+    <tr>
+        <th colspan="2" style="text-align: center;">Ft/fő/hó</th>
+        <th colspan="5" style="text-align: center;">előző év = 100,0%</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <th style="text-align: center;">1992</th>
+        <td>22 294</td>
+        <td>15 628</td>
+        <td>125,1</td>
+        <td>121,3</td>
+        <td>123,0</td>
+        <td>101,7</td>
+        <td>98,6</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">1993</th>
+        <td>27 173</td>
+        <td>18 397</td>
+        <td>121,9</td>
+        <td>117,7</td>
+        <td>122,5</td>
+        <td>99,5</td>
+        <td>96,1</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">1994</th>
+        <td>33 939</td>
+        <td>23 424</td>
+        <td>124,9</td>
+        <td>127,3</td>
+        <td>118,8</td>
+        <td>105,1</td>
+        <td>107,2</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">1995</th>
+        <td>38 900</td>
+        <td>25 891</td>
+        <td>116,8</td>
+        <td>112,6</td>
+        <td>128,2</td>
+        <td>91,1</td>
+        <td>87,8</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">1996</th>
+        <td>46 837</td>
+        <td>30 544</td>
+        <td>120,4</td>
+        <td>117,4</td>
+        <td>123,6</td>
+        <td>97,4</td>
+        <td>95,0</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">1997</th>
+        <td>57 270</td>
+        <td>38 145</td>
+        <td>122,3</td>
+        <td>124,1</td>
+        <td>118,3</td>
+        <td>103,4</td>
+        <td>104,9</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">1998</th>
+        <td>67 764</td>
+        <td>45 162</td>
+        <td>118,3</td>
+        <td>118,4</td>
+        <td>114,3</td>
+        <td>103,5</td>
+        <td>103,6</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">1999</th>
+        <td>77 187</td>
+        <td>50 076</td>
+        <td>116,1</td>
+        <td>112,7</td>
+        <td>110,0</td>
+        <td>105,5</td>
+        <td>102,5</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2000</th>
+        <td>87 645</td>
+        <td>55 785</td>
+        <td>113,5</td>
+        <td>111,4</td>
+        <td>109,8</td>
+        <td>103,4</td>
+        <td>101,5</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2001</th>
+        <td>103 553</td>
+        <td>64 913</td>
+        <td>118,0</td>
+        <td>116,2</td>
+        <td>109,2</td>
+        <td>108,1</td>
+        <td>106,4</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2002</th>
+        <td>122 482</td>
+        <td>77 622</td>
+        <td>118,3</td>
+        <td>119,6</td>
+        <td>105,3</td>
+        <td>112,3</td>
+        <td>113,6</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2003</th>
+        <td>137 193</td>
+        <td>88 753</td>
+        <td>112,0</td>
+        <td>114,3</td>
+        <td>104,7</td>
+        <td>107,0</td>
+        <td>109,2</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2004</th>
+        <td>145 520</td>
+        <td>93 715</td>
+        <td>106,0</td>
+        <td>105,6</td>
+        <td>106,8</td>
+        <td>99,3</td>
+        <td>98,9</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2005</th>
+        <td>158 343</td>
+        <td>103 149</td>
+        <td>108,8</td>
+        <td>110,1</td>
+        <td>103,6</td>
+        <td>105,0</td>
+        <td>106,3</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2006</th>
+        <td>171 351</td>
+        <td>110 951</td>
+        <td>108,2</td>
+        <td>107,6</td>
+        <td>103,9</td>
+        <td>104,1</td>
+        <td>103,6</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2007</th>
+        <td>185 017</td>
+        <td>114 282</td>
+        <td>108,0</td>
+        <td>103,0</td>
+        <td>108,0</td>
+        <td>100,0</td>
+        <td>95,4</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2008</th>
+        <td>198 964</td>
+        <td>122 267</td>
+        <td>107,5</td>
+        <td>107,0</td>
+        <td>106,1</td>
+        <td>101,3</td>
+        <td>100,8</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2009</th>
+        <td>199 837</td>
+        <td>124 116</td>
+        <td>100,6</td>
+        <td>101,8</td>
+        <td>104,2</td>
+        <td>96,5</td>
+        <td>97,7</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2010</th>
+        <td>202 525</td>
+        <td>132 604</td>
+        <td>101,3</td>
+        <td>106,8</td>
+        <td>104,9</td>
+        <td>96,6</td>
+        <td>101,8</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2011</th>
+        <td>213 094</td>
+        <td>141 151</td>
+        <td>105,2</td>
+        <td>106,4</td>
+        <td>103,9</td>
+        <td>101,3</td>
+        <td>102,4</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2012</th>
+        <td>223 060</td>
+        <td>144 085</td>
+        <td>104,7</td>
+        <td>102,1</td>
+        <td>105,7</td>
+        <td>99,1</td>
+        <td>96,6</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2013</th>
+        <td>230 714</td>
+        <td>151 118</td>
+        <td>103,4</td>
+        <td>104,9</td>
+        <td>101,7</td>
+        <td>101,7</td>
+        <td>103,1</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2014</th>
+        <td>237 695</td>
+        <td>155 690</td>
+        <td>103,0</td>
+        <td>103,0</td>
+        <td>99,8</td>
+        <td>103,2</td>
+        <td>103,2</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2015</th>
+        <td>247 924</td>
+        <td>162 391</td>
+        <td>104,3</td>
+        <td>104,3</td>
+        <td>99,9</td>
+        <td>104,4</td>
+        <td>104,4</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2016</th>
+        <td style="text-align: right;">263 171</td>
+        <td style="text-align: right;">175 009</td>
+        <td style="text-align: right;">106,1</td>
+        <td style="text-align: right;">107,8</td>
+        <td>100,4</td>
+        <td style="text-align: right;">105,7</td>
+        <td style="text-align: right;">107,4</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2017</th>
+        <td style="text-align: right;">297 017</td>
+        <td style="text-align: right;">197 516</td>
+        <td style="text-align: right;">112,9</td>
+        <td style="text-align: right;">112,9</td>
+        <td>102,4</td>
+        <td style="text-align: right;">110,3</td>
+        <td style="text-align: right;">110,3</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2018</th>
+        <td style="text-align: right;border-top: 1px solid black;">329 943</td>
+        <td style="text-align: right;border-top: 1px solid black;">219 412</td>
+        <td style="text-align: right;">111,3</td>
+        <td style="text-align: right;">111,3</td>
+        <td>102,8</td>
+        <td style="text-align: right;">108,3</td>
+        <td style="text-align: right;">108,3</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2019</th>
+        <td style="text-align: right;border-top: 1px solid black;">359 702</td>
+        <td style="text-align: right;border-top: 1px solid black;">246 788</td>
+        <td style="text-align: right;">111,9</td>
+        <td style="text-align: right;">112,1</td>
+        <td>103,4</td>
+        <td style="text-align: right;">108,2</td>
+        <td style="text-align: right;">108,4</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2020</th>
+        <td style="text-align: right;">392 148</td>
+        <td style="text-align: right;">269 524</td>
+        <td style="text-align: right;">109,0</td>
+        <td style="text-align: right;">109,2</td>
+        <td>103,3</td>
+        <td style="text-align: right;">105,5</td>
+        <td style="text-align: right;">105,7</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2021</th>
+        <td style="text-align: right;">426 144</td>
+        <td style="text-align: right;">292 197</td>
+        <td style="text-align: right;">108,7</td>
+        <td style="text-align: right;">108,4</td>
+        <td>105,1</td>
+        <td style="text-align: right;">103,4</td>
+        <td style="text-align: right;">103,1</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2022</th>
+        <td style="text-align: right;">501 127</td>
+        <td style="text-align: right;">345 495</td>
+        <td style="text-align: right;">117,6</td>
+        <td style="text-align: right;">118,2</td>
+        <td>114,5</td>
+        <td style="text-align: right;">102,7</td>
+        <td style="text-align: right;">103,2</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2023</th>
+        <td style="text-align: right;">571 477</td>
+        <td style="text-align: right;">393 901</td>
+        <td style="text-align: right;">114,0</td>
+        <td style="text-align: right;">114,0</td>
+        <td>117,6</td>
+        <td style="text-align: right;">96,9</td>
+        <td style="text-align: right;">96,9</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2024</th>
+        <td style="text-align: right;">646 635</td>
+        <td style="text-align: right;">444 938</td>
+        <td style="text-align: right;">113,2</td>
+        <td style="text-align: right;">113,0</td>
+        <td>103,7</td>
+        <td style="text-align: right;">109,2</td>
+        <td style="text-align: right;">109,0</td>
+    </tr>
+    <tr>
+        <th style="text-align: center;">2025</th>
+        <td style="text-align: right;">705 014</td>
+        <td style="text-align: right;">486 801</td>
+        <td style="text-align: right;">109,0</td>
+        <td style="text-align: right;">109,4</td>
+        <td>104,4</td>
+        <td style="text-align: right;">104,4</td>
+        <td style="text-align: right;">104,8</td>
+    </tr>
+</tbody>
+</table>
+
+		<div class="footnotes"><h3>Lábjegyzet</h3><table><tr><th>a</th><td>2019-től az adatok a munkáltatók teljes körére vonatkoznak, az idősor korábbi adatai a legalább öt főt foglalkoztató vállalkozások, valamennyi költségvetési intézmény és foglalkoztatás szempontjából jelentős nonprofit szervezetekre vonatkoznak. 2019-től a nettó kereset a kedvezmények figyelembevételével kerül kiszámításra.
+Forrás: intézményi munkaügy-statisztikai adatgyűjtési rendszer.</td></tr><tr><th>b</th><td>Csak a bérköltség terhére kifizetett összegeket tartalmazza.</td></tr></table></div>
+		
+		<div class="footer-legend">
+			<h3>Jelmagyarázat</h3><dl class="legend"><dt>__, |</dt><dd>A vonallal elválasztott adatok összehasonlíthatósága korlátozott.</dd></dl>
+		</div>
+	</div>
+	<div style="position:absolute;top:0;left:-9999px;font:700 Roboto">.</div>
+	<script src="../../assets/stadat-table.js"></script>
+</body>
+</html>
