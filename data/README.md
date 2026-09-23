@@ -19,6 +19,8 @@ data/processed/    normalised records
   <ISO3>/<source>.json                 worldbank.json and ameco.json for HUN, CZE, POL, SVK; ksh.json for HUN
   HUN/cabinet_years.json               days in office per cabinet per year (from data/manual/cabinets.csv)
   computed/growth_vs_peers.json        GDP per capita growth versus the peer-group average
+  computed/growth_vs_peers.<indicator>.<series>.json  the same statistic for other indicators/series
+  computed/growth_vs_peers.index.json  which file holds which (indicator, source, series); the default series
   computed/cabinet_summary_vs_peers.json  provisional average vs V4 per Hungarian cabinet
 ```
 
@@ -274,38 +276,66 @@ a flag instead of excluding them.
 
 ## Computed statistics (`data/processed/computed/`)
 
-### `growth_vs_peers.json`: GDP per capita growth versus the peer average
+### `growth_vs_peers*.json`: growth versus the peer average
 
-Built by `npm run compute:growth-vs-peers` from the processed World Bank files of the peer
-group's members, `peer_groups.csv` and `reconstructed.csv`. There is one record per
-(country, year, peer group):
+One statistic, computed for several (indicator, source, series) combinations. They are
+defined once in `GROWTH_STATS` (`scripts/lib/growth.ts`) and built together by
+`npm run compute:growth-vs-peers`:
+
+| File | Indicator | Source | Series | Default |
+|---|---|---|---|---|
+| `growth_vs_peers.json` | `gdp_pc_ppp` | `worldbank` | `NY.GDP.PCAP.PP.KD` | yes |
+| `growth_vs_peers.real_compensation_per_employee.RWCDC.json` | `real_compensation_per_employee` | `ameco` | `<ISO3>.3.1.0.0.RWCDC` (private consumption deflator) | yes |
+| `growth_vs_peers.real_compensation_per_employee.RWCDV.json` | `real_compensation_per_employee` | `ameco` | `<ISO3>.3.1.0.0.RWCDV` (GDP deflator) | no |
+
+`growth_vs_peers.index.json` lists the same table in machine-readable form. It includes
+`default`, marking the series to show first when an indicator has several (exactly one per
+indicator). The GDP file keeps its original name.
+
+**No mixing.** Within one comparison, the own value and every peer value come from the same
+source **and the same series**. For AMECO, the series codes differ only in the country prefix
+(`HUN.3.1.0.0.RWCDC`, `CZE.3.1.0.0.RWCDC`, …). RWCDC and RWCDV are therefore two separate
+comparisons in two files, never averaged or combined. Series are selected by explicit code; the
+computation never takes whatever records happen to exist.
+
+Built from the processed files of the peer group's members, `peer_groups.csv` and
+`reconstructed.csv`. There is one record per (country, year, peer group):
 
 | Field | Meaning |
 |---|---|
 | `country`, `year`, `peer_group` | The country, the year, and the group it is compared with (`V4`) |
-| `indicator`, `source` | `gdp_pc_ppp`, `worldbank`. The source is selected explicitly; own and peer values always come from the same source. |
+| `indicator`, `source` | As in the table above |
+| `source_series` | The country's own series code, e.g. `NY.GDP.PCAP.PP.KD` or `HUN.3.1.0.0.RWCDC`. The peers use the same series for their own country. |
 | `own_growth` | `(value[year] / value[year-1] - 1) * 100` |
 | `peer_avg` | Unweighted mean of the **other** members' growth in the same year. A country is never part of its own peer average. |
 | `diff_pp` | `own_growth - peer_avg`, in percentage points |
 | `peers_used` | The members averaged in `peer_avg` |
-| `flags` | `["reconstructed"]` if the country's own growth or any peer growth used touches a year listed in `reconstructed.csv` (either year of a growth rate counts); otherwise `[]` |
+| `flags` | `["reconstructed"]` if the country's own growth or any peer growth used touches a year listed in `reconstructed.csv` for this indicator and source (either year of a growth rate counts); otherwise `[]` |
 | `vintage` | The source vintage of every input value used (all inputs must share one vintage, or the computation fails) |
 
 Values are stored at full precision. Rules:
 - A year is computed only if the country and **all** its peers have values for both the year
   and the year before. Otherwise it is skipped; no partial peer sets are used. The compute
-  script prints the skipped years (currently 1990 for every country, which has no 1989 value).
-- If the source has more than one series for the indicator, the computation fails rather than
-  picking one.
-- Only actual values are used (`forecast: false`). World Bank values are never forecasts.
+  script prints the skipped years. GDP: 1990 for every country, since there is no 1989 value.
+  Real compensation (both series): 1991–1995, because Hungary's and Slovakia's AMECO series
+  start in 1995 (Czechia 1993, Poland 1991). The first computed year is 1996.
+- A comparison fails if any member has no records for its named series.
+- Only actual values are used (`forecast: false`). AMECO's 2026–2027 forecasts are therefore
+  excluded; World Bank values are never forecasts.
+- `reconstructed.csv` currently lists World Bank GDP only, so the AMECO comparisons carry no
+  reconstructed flags. The flag is matched on (country, indicator, source), not assumed.
 
 **Build check.** `npm run build` runs `scripts/check-computed.ts` after type-checking. It
-recomputes the statistic from the processed inputs and fails if the committed file differs
-from that result (a stale output). It also checks one known value: Hungary, 2015, V4 must give
+recomputes every statistic in `GROWTH_STATS`, and the index, from the processed inputs. It fails
+if any committed file differs from that result (a stale output). It also checks one known value: Hungary, 2015, V4 must give
 `diff_pp` = −0.7439 (tolerance 0.0001). That value was computed by hand by the Strategist from
 the four countries' `gdp_pc_ppp` values for 2014 and 2015 as stored in the processed files. It
 checks the arithmetic, not the data; the input values are being checked separately against the
 World Bank website.
+A second known value covers real compensation: Hungary, 2015, V4, series RWCDC must give
+`diff_pp` = −1.4421 (tolerance 0.0001). The Strategist computed it by hand from the four
+countries' 2014 and 2015 RWCDC levels, reported verbatim from the processed AMECO files before
+the check existed. It checks the arithmetic, not the data.
 
 ### `cabinet_summary_vs_peers.json`: provisional average vs V4, per cabinet
 

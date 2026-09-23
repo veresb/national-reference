@@ -1,0 +1,26 @@
+[
+  {
+    "file": "growth_vs_peers.json",
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "series": "NY.GDP.PCAP.PP.KD",
+    "default": true
+  },
+  {
+    "file": "growth_vs_peers.real_compensation_per_employee.RWCDC.json",
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "series": "3.1.0.0.RWCDC",
+    "default": true
+  },
+  {
+    "file": "growth_vs_peers.real_compensation_per_employee.RWCDV.json",
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "series": "3.1.0.0.RWCDV",
+    "default": false
+  }
+]

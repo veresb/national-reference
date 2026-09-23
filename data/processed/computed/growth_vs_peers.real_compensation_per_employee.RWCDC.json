@@ -1,0 +1,2162 @@
+[
+  {
+    "country": "CZE",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 8.545900557918419,
+    "peer_avg": 4.515135672164949,
+    "diff_pp": 4.030764885753469,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 1.659289521835472,
+    "peer_avg": 6.677860687954521,
+    "diff_pp": -5.018571166119049,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 0.26471643424026414,
+    "peer_avg": 2.969673832283467,
+    "diff_pp": -2.7049573980432027,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 4.055536065173304,
+    "peer_avg": 1.098475087371542,
+    "diff_pp": 2.957060977801762,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 4.240998845834798,
+    "peer_avg": 3.2263430160433724,
+    "diff_pp": 1.0146558297914257,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 4.802675832270031,
+    "peer_avg": 4.004331236718044,
+    "diff_pp": 0.7983445955519874,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 6.424273043486917,
+    "peer_avg": 3.2434033614960995,
+    "diff_pp": 3.180869681990817,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 7.615199291917341,
+    "peer_avg": 2.506550093120367,
+    "diff_pp": 5.108649198796973,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 4.453530122621818,
+    "peer_avg": 1.3319221912047412,
+    "diff_pp": 3.121607931417077,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 2.7097760262638326,
+    "peer_avg": 3.392621558932811,
+    "diff_pp": -0.6828455326689782,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 4.0960434592838935,
+    "peer_avg": 2.085912323590522,
+    "diff_pp": 2.0101311356933715,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 3.235437044582823,
+    "peer_avg": 2.9388575719831516,
+    "diff_pp": 0.2965794725996713,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": -0.1622227729358161,
+    "peer_avg": 2.7500948719922924,
+    "diff_pp": -2.9123176449281085,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": -1.684883612161736,
+    "peer_avg": -1.4016429545359346,
+    "diff_pp": -0.28324065762580153,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 1.4714875170973807,
+    "peer_avg": 3.279141644537306,
+    "diff_pp": -1.8076541274399252,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 1.5536179857518873,
+    "peer_avg": 0.051906604803283095,
+    "diff_pp": 1.5017113809486042,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": -0.1934694961393979,
+    "peer_avg": -0.9664135081471977,
+    "diff_pp": 0.7729440120077998,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": -0.7532981808312078,
+    "peer_avg": 0.34445117518668483,
+    "diff_pp": -1.0977493560178926,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 1.6585138509931596,
+    "peer_avg": 1.294179415047192,
+    "diff_pp": 0.3643344359459677,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 2.580511624084858,
+    "peer_avg": 2.6695242042652203,
+    "diff_pp": -0.08901258018036229,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 3.8562551467892225,
+    "peer_avg": 3.4277584698319132,
+    "diff_pp": 0.4284966769573093,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 4.271516576578938,
+    "peer_avg": 3.7706696309007284,
+    "diff_pp": 0.5008469456782092,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 5.231868200811696,
+    "peer_avg": 4.347014729581115,
+    "diff_pp": 0.8848534712305804,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 4.654205220209207,
+    "peer_avg": 4.021589537615408,
+    "diff_pp": 0.6326156825937987,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 1.0071218101445956,
+    "peer_avg": 1.435679929974783,
+    "diff_pp": -0.42855811983018754,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 1.8627299999999902,
+    "peer_avg": 1.5625800000000023,
+    "diff_pp": 0.3001499999999879,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": -6.478188833148302,
+    "peer_avg": -1.7115684686417627,
+    "diff_pp": -4.766620364506539,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": -1.4699801719161631,
+    "peer_avg": 1.9680126000105231,
+    "diff_pp": -3.4379927719266865,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 2.9790490468553754,
+    "peer_avg": 6.803508743057722,
+    "diff_pp": -3.8244596962023465,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "CZE",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "CZE.3.1.0.0.RWCDC",
+    "own_growth": 3.4036090513372974,
+    "peer_avg": 3.0565377333957664,
+    "diff_pp": 0.347071317941531,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": -1.3466350187563814,
+    "peer_avg": 7.812647531056549,
+    "diff_pp": -9.15928254981293,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 3.49065161445401,
+    "peer_avg": 6.067406657081675,
+    "diff_pp": -2.5767550426276653,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 1.9847718150518112,
+    "peer_avg": 2.396322038679618,
+    "diff_pp": -0.4115502236278066,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": -1.0764975699373958,
+    "peer_avg": 2.8091529657417755,
+    "diff_pp": -3.8856505356791713,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 4.427442489654854,
+    "peer_avg": 3.1641951347700203,
+    "diff_pp": 1.2632473548848333,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 6.027264204059635,
+    "peer_avg": 3.5961351127881755,
+    "diff_pp": 2.431129091271459,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 4.546985697939965,
+    "peer_avg": 3.8691658100117508,
+    "diff_pp": 0.677819887928214,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 5.445331320828117,
+    "peer_avg": 3.2298394168167746,
+    "diff_pp": 2.2154919040113428,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 5.9057056211899495,
+    "peer_avg": 0.8478636916820307,
+    "diff_pp": 5.057841929507918,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 4.718561672729127,
+    "peer_avg": 2.723026343444379,
+    "diff_pp": 1.9955353292847477,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 2.2744382758485893,
+    "peer_avg": 2.69311405140229,
+    "diff_pp": -0.4186757755537007,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": -0.4967648306971717,
+    "peer_avg": 4.18292486374315,
+    "diff_pp": -4.679689694440322,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 2.1157647090539244,
+    "peer_avg": 1.9907657113290458,
+    "diff_pp": 0.12499899772487866,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": -7.218097202068618,
+    "peer_avg": 0.4427615754330261,
+    "diff_pp": -7.660858777501645,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": -1.6092938246642263,
+    "peer_avg": 4.30606875845784,
+    "diff_pp": -5.915362583122066,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 0.8900600565455941,
+    "peer_avg": 0.2730925812053808,
+    "diff_pp": 0.6169674753402132,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": -2.2481739402079093,
+    "peer_avg": -0.2815120267910272,
+    "diff_pp": -1.9666619134168821,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": -1.5081105772887349,
+    "peer_avg": 0.5960553073391939,
+    "diff_pp": -2.1041658846279288,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": -0.6397737323177388,
+    "peer_avg": 2.0602752761508247,
+    "diff_pp": -2.7000490084685635,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 1.5656768831786572,
+    "peer_avg": 3.0078024512339545,
+    "diff_pp": -1.4421255680552973,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 2.1279829866461375,
+    "peer_avg": 4.003849189879609,
+    "diff_pp": -1.8758662032334712,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 3.539273486011685,
+    "peer_avg": 4.0147506610898125,
+    "diff_pp": -0.4754771750781277,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 2.9984003445612917,
+    "peer_avg": 5.091504014997916,
+    "diff_pp": -2.0931036704366246,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 4.450435204194836,
+    "peer_avg": 4.089512876286864,
+    "diff_pp": 0.3609223279079714,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 1.3021889883507498,
+    "peer_avg": 1.337324203906065,
+    "diff_pp": -0.03513521555531529,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 1.8755100000000136,
+    "peer_avg": 1.5583199999999946,
+    "diff_pp": 0.31719000000001896,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 1.4610380846191484,
+    "peer_avg": -4.357977441230912,
+    "diff_pp": 5.819015525850061,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 1.1667897753520506,
+    "peer_avg": 1.089089284254452,
+    "diff_pp": 0.07770049109759869,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 6.5217659483375545,
+    "peer_avg": 5.622603109230329,
+    "diff_pp": 0.8991628391072259,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "HUN",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "HUN.3.1.0.0.RWCDC",
+    "own_growth": 3.1897355054053556,
+    "peer_avg": 3.12782891537308,
+    "diff_pp": 0.0619065900322755,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 7.032431925584737,
+    "peer_avg": 5.019625216276176,
+    "diff_pp": 2.0128067093085606,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 5.22832195295988,
+    "peer_avg": 5.488183210913053,
+    "diff_pp": -0.2598612579531725,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 3.040181318113677,
+    "peer_avg": 2.044518870992329,
+    "diff_pp": 0.9956624471213482,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 7.555248523605096,
+    "peer_avg": -0.06809573210572184,
+    "diff_pp": 7.623344255710817,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 0.6146650183766811,
+    "peer_avg": 4.435120958529411,
+    "diff_pp": -3.82045594015273,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 6.082657432095884,
+    "peer_avg": 3.5776707034427595,
+    "diff_pp": 2.504986728653124,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": -0.4396955326033569,
+    "peer_avg": 5.531392886859525,
+    "diff_pp": -5.971088419462882,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 1.0771882680609357,
+    "peer_avg": 4.685887101072502,
+    "diff_pp": -3.608698833011566,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": -2.015190578638082,
+    "peer_avg": 3.488162424958041,
+    "diff_pp": -5.503353003596123,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": -0.04792465252344558,
+    "peer_avg": 4.31185511852857,
+    "diff_pp": -4.359779771052015,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 0.8710968511698614,
+    "peer_avg": 3.1608945262951997,
+    "diff_pp": -2.2897976751253384,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 3.0420426784720345,
+    "peer_avg": 3.0033223606867483,
+    "diff_pp": 0.038720317785286174,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 3.9842105286288287,
+    "peer_avg": 1.3679504381374106,
+    "diff_pp": 2.6162600904914184,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 0.4785232962953412,
+    "peer_avg": -2.1227785906882937,
+    "diff_pp": 2.601301886983635,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 6.895581388403649,
+    "peer_avg": 1.4711103541018826,
+    "diff_pp": 5.424471034301766,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 0.9355496811809472,
+    "peer_avg": 0.2579293729935965,
+    "diff_pp": 0.6776203081873506,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 0.20935881054153782,
+    "peer_avg": -1.1006896103741763,
+    "diff_pp": 1.3100484209157142,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 1.1938644457792469,
+    "peer_avg": -0.3046030336834667,
+    "diff_pp": 1.4984674794627135,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 2.518204151762715,
+    "peer_avg": 1.00761598145734,
+    "diff_pp": 1.5105881703053752,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 2.771407360944944,
+    "peer_avg": 2.6058922919785252,
+    "diff_pp": 0.16551506896641888,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 5.609013693105247,
+    "peer_avg": 2.8435056210599057,
+    "diff_pp": 2.7655080720453413,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 3.6569655246756705,
+    "peer_avg": 3.9755199815351507,
+    "diff_pp": -0.31855445685948025,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 6.082630770278574,
+    "peer_avg": 4.063427206425488,
+    "diff_pp": 2.019203563853086,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 3.314402944962924,
+    "peer_avg": 4.468190296030834,
+    "diff_pp": -1.1537873510679102,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 1.3744140305433028,
+    "peer_avg": 1.3132491898418808,
+    "diff_pp": 0.06116484070142203,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": -0.8148500000000114,
+    "peer_avg": 2.4551066666666697,
+    "diff_pp": -3.269956666666681,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": -1.5553235539795929,
+    "peer_avg": -3.3525235616979985,
+    "diff_pp": 1.7972000077184056,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 4.462390864633736,
+    "peer_avg": -0.009444412172776584,
+    "diff_pp": 4.471835276806512,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 9.266057573312247,
+    "peer_avg": 4.707839234238764,
+    "diff_pp": 4.558218339073483,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "POL",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "POL.3.1.0.0.RWCDC",
+    "own_growth": 3.9919322421755776,
+    "peer_avg": 2.8604300031163397,
+    "diff_pp": 1.131502239059238,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 7.859610109666493,
+    "peer_avg": 4.743899154915591,
+    "diff_pp": 3.1157109547509014,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 11.314608496449674,
+    "peer_avg": 3.4594210297497874,
+    "diff_pp": 7.855187466699887,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 3.8840683636849116,
+    "peer_avg": 1.7632231891352508,
+    "diff_pp": 2.120845174549661,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": -3.183325691553074,
+    "peer_avg": 3.5114290062803346,
+    "diff_pp": -6.6947546978334085,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 4.636921540098582,
+    "peer_avg": 3.094368784622111,
+    "diff_pp": 1.5425527554764709,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": -0.09692792600138889,
+    "peer_avg": 5.637532489475184,
+    "diff_pp": -5.734460415476573,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 5.622919919151692,
+    "peer_avg": 3.5105210696078415,
+    "diff_pp": 2.1123988495438506,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 0.9971306904720478,
+    "peer_avg": 4.712572960268798,
+    "diff_pp": -3.7154422697967497,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 0.10525153106235585,
+    "peer_avg": 2.7813483883912284,
+    "diff_pp": -2.6760968573288726,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 5.50722765659275,
+    "peer_avg": 2.4601376821565046,
+    "diff_pp": 3.0470899744362456,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 3.112201843753115,
+    "peer_avg": 2.413859528767448,
+    "diff_pp": 0.6983423149856671,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 6.271294868174593,
+    "peer_avg": 1.9269049641192286,
+    "diff_pp": 4.344389904055364,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 2.150309378294124,
+    "peer_avg": 1.9792508215823126,
+    "diff_pp": 0.17105855671181147,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 2.534645042165473,
+    "peer_avg": -2.8081525059783377,
+    "diff_pp": 5.34279754814381,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 4.551137369872493,
+    "peer_avg": 2.2525916936122674,
+    "diff_pp": 2.298545676260226,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": -1.669889923316692,
+    "peer_avg": 1.1264092411594762,
+    "diff_pp": -2.796299164476168,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": -0.8604253947752216,
+    "peer_avg": -0.7440948752685898,
+    "diff_pp": -0.11633051950663187,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 1.3475996570695425,
+    "peer_avg": -0.35584810411356527,
+    "diff_pp": 1.7034477611831078,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 2.0041078256965994,
+    "peer_avg": 1.1789814234793787,
+    "diff_pp": 0.8251264022172207,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 3.67148836867206,
+    "peer_avg": 2.3058652894028198,
+    "diff_pp": 1.3656230792692403,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 2.5462787297443557,
+    "peer_avg": 3.8644172755135355,
+    "diff_pp": -1.3181385457691799,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 4.11576988201483,
+    "peer_avg": 3.822585195755431,
+    "diff_pp": 0.2931846862593992,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 3.960013073903479,
+    "peer_avg": 4.77096643855052,
+    "diff_pp": -0.810953364647041,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 4.299930463688462,
+    "peer_avg": 4.1396811231223225,
+    "diff_pp": 0.16024934056613915,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 1.630436771030297,
+    "peer_avg": 1.2279082763462161,
+    "diff_pp": 0.4025284946840808,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 3.6270800000000047,
+    "peer_avg": 0.9744633333333308,
+    "diff_pp": 2.652616666666674,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": -5.040419936564843,
+    "peer_avg": -2.1908247675029155,
+    "diff_pp": -2.849595169061928,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 0.27485716004578276,
+    "peer_avg": 1.386400156023208,
+    "diff_pp": -1.1115429959774252,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 4.622702707523363,
+    "peer_avg": 6.255624189501726,
+    "diff_pp": -1.6329214819783635,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  },
+  {
+    "country": "SVK",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "real_compensation_per_employee",
+    "source": "ameco",
+    "source_series": "SVK.3.1.0.0.RWCDC",
+    "own_growth": 1.9879454526063656,
+    "peer_avg": 3.52842559963941,
+    "diff_pp": -1.5404801470330445,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-06-02"
+  }
+]

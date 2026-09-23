@@ -1,7 +1,8 @@
 /**
  * Growth versus peers: a country's year-on-year growth minus the unweighted mean
- * growth of the other members of its peer group. Pure functions only; the compute
- * script and the build check both call computeGrowthVsPeers on the same inputs.
+ * growth of the other members of its peer group. The indicator, source and series
+ * are parameters (see GROWTH_STATS); the compute script and the build check both
+ * call computeGrowthVsPeers on the same inputs.
  */
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -19,6 +20,11 @@ export interface GrowthVsPeers {
   peer_group: string;
   indicator: IndicatorKey;
   source: SourceKey;
+  /**
+   * The country's own series code. Every country in one comparison uses the same
+   * series (for AMECO the code differs only in its country prefix).
+   */
+  source_series: string;
   /** (value[year] / value[year-1] - 1) * 100 */
   own_growth: number;
   /** Unweighted mean of the other members' growth in the same year. */
@@ -89,25 +95,24 @@ interface Series {
 }
 
 /**
- * Selects exactly one series for (indicator, source) from a country's records. The
- * source is chosen explicitly; if that source has several series for the indicator
- * the comparison would be ambiguous, so this fails instead of picking one.
+ * Selects one explicitly named series from a country's records: indicator, source
+ * and source_series must all match. Nothing is taken just because it exists.
  */
 function selectSeries(
   country: string,
   records: ObservationRecord[],
   indicator: IndicatorKey,
   source: SourceKey,
+  sourceSeries: string,
 ): Series {
-  const rows = records.filter((r) => r.country === country && r.indicator === indicator && r.source === source);
-  const seriesCodes = new Set(rows.map((r) => r.source_series));
-  if (seriesCodes.size !== 1) {
-    throw new Error(`${country} ${indicator} ${source}: expected exactly 1 series, found ${[...seriesCodes].join(", ") || "none"}`);
-  }
+  const rows = records.filter(
+    (r) => r.country === country && r.indicator === indicator && r.source === source && r.source_series === sourceSeries,
+  );
+  if (rows.length === 0) throw new Error(`${country} ${indicator} ${source} ${sourceSeries}: no records`);
   const values = new Map<number, number>();
   const vintages = new Map<number, string>();
   for (const r of rows) {
-    if (r.forecast) continue; // growth versus peers uses actual values only
+    if (r.forecast) continue; // actual values only
     values.set(r.year, r.value);
     vintages.set(r.year, r.vintage);
   }
@@ -126,17 +131,19 @@ export function computeGrowthVsPeers(args: {
   members: string[];
   indicator: IndicatorKey;
   source: SourceKey;
+  /** The series code for each country; one series per comparison, never mixed. */
+  seriesFor: (country: string) => string;
   recordsByCountry: Map<string, ObservationRecord[]>;
   reconstructed: ReconstructedRange[];
 }): { results: GrowthVsPeers[]; skipped: Skipped[] } {
-  const { peerGroup, members, indicator, source, recordsByCountry, reconstructed } = args;
+  const { peerGroup, members, indicator, source, seriesFor, recordsByCountry, reconstructed } = args;
   if (members.length < 2) throw new Error(`Peer group ${peerGroup} needs at least 2 members`);
 
   const series = new Map<string, Series>();
   for (const c of members) {
     const records = recordsByCountry.get(c);
     if (!records) throw new Error(`No records loaded for ${c}`);
-    series.set(c, selectSeries(c, records, indicator, source));
+    series.set(c, selectSeries(c, records, indicator, source, seriesFor(c)));
   }
 
   const flagged = (c: string, year: number) =>
@@ -171,6 +178,7 @@ export function computeGrowthVsPeers(args: {
         peer_group: peerGroup,
         indicator,
         source,
+        source_series: seriesFor(country),
         own_growth: ownGrowth,
         peer_avg: peerAvg,
         diff_pp: ownGrowth - peerAvg,
@@ -184,19 +192,74 @@ export function computeGrowthVsPeers(args: {
   return { results, skipped };
 }
 
-// ---- The one statistic currently published ------------------------------------
+// ---- Published growth-vs-peers statistics ---------------------------------------
 
-export const GROWTH_VS_PEERS = {
-  peerGroup: "V4",
-  indicator: "gdp_pc_ppp",
-  source: "worldbank",
-} as const satisfies { peerGroup: string; indicator: IndicatorKey; source: SourceKey };
+export interface GrowthStat {
+  peerGroup: string;
+  indicator: IndicatorKey;
+  source: SourceKey;
+  /** Series label shared by all countries (for AMECO, the code without the country prefix). */
+  series: string;
+  seriesFor: (country: string) => string;
+  /** The series shown by default when an indicator has several. One per indicator. */
+  isDefault: boolean;
+  file: string;
+}
 
 export const GROWTH_VS_PEERS_FILE = join(COMPUTED_DIR, "growth_vs_peers.json");
+export const GROWTH_STATS_INDEX_FILE = join(COMPUTED_DIR, "growth_vs_peers.index.json");
 
-/** Loads the manual files and the members' processed records, then computes. */
-export async function computeFromDisk(): Promise<{ results: GrowthVsPeers[]; skipped: Skipped[] }> {
-  const { peerGroup, indicator, source } = GROWTH_VS_PEERS;
+const ameco = (suffix: string) => (country: string) => `${country}.${suffix}`;
+
+export const GROWTH_STATS: GrowthStat[] = [
+  {
+    peerGroup: "V4",
+    indicator: "gdp_pc_ppp",
+    source: "worldbank",
+    series: "NY.GDP.PCAP.PP.KD",
+    seriesFor: () => "NY.GDP.PCAP.PP.KD",
+    isDefault: true,
+    file: GROWTH_VS_PEERS_FILE, // name kept from before the statistic was parameterised
+  },
+  {
+    peerGroup: "V4",
+    indicator: "real_compensation_per_employee",
+    source: "ameco",
+    series: "3.1.0.0.RWCDC",
+    seriesFor: ameco("3.1.0.0.RWCDC"),
+    isDefault: true,
+    file: join(COMPUTED_DIR, "growth_vs_peers.real_compensation_per_employee.RWCDC.json"),
+  },
+  {
+    peerGroup: "V4",
+    indicator: "real_compensation_per_employee",
+    source: "ameco",
+    series: "3.1.0.0.RWCDV",
+    seriesFor: ameco("3.1.0.0.RWCDV"),
+    isDefault: false,
+    file: join(COMPUTED_DIR, "growth_vs_peers.real_compensation_per_employee.RWCDV.json"),
+  },
+];
+
+/** The index written next to the statistic files: which file holds what, and the default series. */
+export function growthStatsIndex(): object {
+  for (const ind of new Set(GROWTH_STATS.map((s) => s.indicator))) {
+    const defaults = GROWTH_STATS.filter((s) => s.indicator === ind && s.isDefault).length;
+    if (defaults !== 1) throw new Error(`GROWTH_STATS: ${ind} has ${defaults} default series, expected 1`);
+  }
+  return GROWTH_STATS.map((s) => ({
+    file: s.file.split("/").pop(),
+    peer_group: s.peerGroup,
+    indicator: s.indicator,
+    source: s.source,
+    series: s.series,
+    default: s.isDefault,
+  }));
+}
+
+/** Loads the manual files and the members' processed records, then computes one statistic. */
+export async function computeFromDisk(stat: GrowthStat): Promise<{ results: GrowthVsPeers[]; skipped: Skipped[] }> {
+  const { peerGroup, indicator, source, seriesFor } = stat;
   const groups = parsePeerGroups(await readFile(join(MANUAL_DIR, "peer_groups.csv"), "utf-8"));
   const members = groups.get(peerGroup);
   if (!members) throw new Error(`peer_groups.csv has no group ${peerGroup}`);
@@ -204,10 +267,10 @@ export async function computeFromDisk(): Promise<{ results: GrowthVsPeers[]; ski
 
   const recordsByCountry = new Map<string, ObservationRecord[]>();
   for (const c of members) {
-    // Processed files are one per (country, source); the source still gets selected
-    // explicitly inside selectSeries.
+    // Processed files are one per (country, source); indicator, source and series
+    // are still selected explicitly inside selectSeries.
     const text = await readFile(join(PROCESSED_DIR, c, `${source}.json`), "utf-8");
     recordsByCountry.set(c, JSON.parse(text) as ObservationRecord[]);
   }
-  return computeGrowthVsPeers({ peerGroup, members, indicator, source, recordsByCountry, reconstructed });
+  return computeGrowthVsPeers({ peerGroup, members, indicator, source, seriesFor, recordsByCountry, reconstructed });
 }

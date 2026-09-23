@@ -14,7 +14,15 @@ import {
   summariseCabinets,
   type CabinetYearsFile,
 } from "./lib/cabinet-summary.ts";
-import { GROWTH_VS_PEERS_FILE, MANUAL_DIR, computeFromDisk } from "./lib/growth.ts";
+import {
+  GROWTH_STATS,
+  GROWTH_STATS_INDEX_FILE,
+  GROWTH_VS_PEERS_FILE,
+  MANUAL_DIR,
+  computeFromDisk,
+  growthStatsIndex,
+  type GrowthVsPeers,
+} from "./lib/growth.ts";
 import { PROCESSED_DIR, type ObservationRecord } from "./lib/records.ts";
 
 const failures: string[] = [];
@@ -40,8 +48,15 @@ function requireClose(label: string, actual: number | null | undefined, expected
 
 // ---- growth vs peers ----------------------------------------------------------
 
-const { results: growth } = await computeFromDisk();
-await requireFresh(GROWTH_VS_PEERS_FILE, growth, "npm run compute:growth-vs-peers");
+// Every statistic in GROWTH_STATS, plus the index, must match a fresh computation.
+const fresh = new Map<string, GrowthVsPeers[]>(); // stat file -> freshly computed results
+for (const stat of GROWTH_STATS) {
+  const { results } = await computeFromDisk(stat);
+  await requireFresh(stat.file, results, "npm run compute:growth-vs-peers");
+  fresh.set(stat.file, results);
+}
+const growth = fresh.get(GROWTH_VS_PEERS_FILE) ?? []; // the GDP statistic, used by the cabinet summary below
+await requireFresh(GROWTH_STATS_INDEX_FILE, growthStatsIndex(), "npm run compute:growth-vs-peers");
 
 // Known value: Hungary, 2015, V4 peer group, diff_pp = -0.7439 (tolerance 0.0001).
 // Provenance: computed by hand by the Strategist from the four countries' gdp_pc_ppp
@@ -54,6 +69,24 @@ requireClose(
   -0.7439,
   0.0001,
 );
+
+// Known value: Hungary, 2015, V4, real_compensation_per_employee, AMECO series RWCDC,
+// diff_pp = -1.4421 (tolerance 0.0001).
+// Provenance: computed by hand by the Strategist from the four countries' RWCDC levels
+// for 2014 and 2015 as reported verbatim from the processed AMECO files (HUN 85.43653 /
+// 86.77419, CZE 80.92465 / 83.01292, POL 80.00087 / 82.21802, SVK 81.98419 / 84.99423),
+// before this check existed. It checks the arithmetic, not the data.
+{
+  const rwcdc = GROWTH_STATS.find((s) => s.indicator === "real_compensation_per_employee" && s.series === "3.1.0.0.RWCDC");
+  requireClose(
+    "growth_vs_peers real_compensation_per_employee RWCDC HUN 2015 V4 diff_pp",
+    (rwcdc ? fresh.get(rwcdc.file) : undefined)?.find(
+      (r) => r.country === "HUN" && r.year === 2015 && r.peer_group === "V4" && r.source_series === "HUN.3.1.0.0.RWCDC",
+    )?.diff_pp,
+    -1.4421,
+    0.0001,
+  );
+}
 
 // ---- provisional average vs V4 per cabinet --------------------------------------
 
