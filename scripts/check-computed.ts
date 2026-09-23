@@ -86,6 +86,26 @@ requireClose(
   0.01,
 );
 
+// Expected unqualified cabinets (fewer than QUALIFYING_DAYS days covered), per lag.
+// Provenance: derived by the Strategist from the days-covered figures in the earlier
+// two-lag report (lag 0: Németh 0, Boross 206, Magyar 0; lag 1: Németh 142, Boross 206,
+// Magyar 0), not from any external artifact. It checks the threshold logic.
+const EXPECTED_UNQUALIFIED = {
+  lag0: ["HUN-1988-nemeth", "HUN-1993-boross", "HUN-2026-magyar"],
+  lag1: ["HUN-1988-nemeth", "HUN-1993-boross", "HUN-2026-magyar"],
+};
+for (const [lag, expected] of Object.entries(EXPECTED_UNQUALIFIED)) {
+  const actual = summary.records
+    .filter((r) => !(lag === "lag0" ? r.qualified : r.lag1.qualified))
+    .map((r) => r.cabinet_key)
+    .sort();
+  if (JSON.stringify(actual) !== JSON.stringify([...expected].sort())) {
+    failures.push(`unqualified cabinets (${lag}): ${actual.join(", ")}; expected ${expected.join(", ")}`);
+  } else {
+    console.log(`check: unqualified cabinets (${lag}) = ${actual.join(", ")} OK`);
+  }
+}
+
 if (failures.length > 0) {
   console.error(`Computed-data checks failed:\n  ${failures.join("\n  ")}`);
   process.exit(1);

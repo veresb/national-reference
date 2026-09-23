@@ -7,12 +7,19 @@
  */
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
-import { CABINET_SUMMARY_FILE, CABINET_YEARS_FILE, type CabinetSummaryFile, type CabinetYearsFile } from "./lib/cabinet-summary.ts";
+import {
+  CABINET_SUMMARY_FILE,
+  CABINET_YEARS_FILE,
+  QUALIFYING_DAYS,
+  type CabinetSummaryFile,
+  type CabinetYearsFile,
+} from "./lib/cabinet-summary.ts";
 import { GROWTH_VS_PEERS_FILE, type GrowthVsPeers } from "./lib/growth.ts";
 import { ROOT, writeFileAtomic } from "./lib/records.ts";
 
 const OUT = join(ROOT, "preview", "hungary.html");
 const RECON = "†";
+const UNQUALIFIED = "‡";
 
 function esc(s: string): string {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -63,10 +70,14 @@ async function main(): Promise<void> {
 </tr>`;
   });
 
-  const avgCell = (avg: number | null, recon: boolean) =>
-    avg === null
-      ? '<td class="num na">—</td>'
-      : `<td class="num ${signClass(avg)}">${signed(avg)}${recon ? ` <span class="mark" title="uses reconstructed input">${RECON}</span>` : ""}</td>`;
+  // No days covered: "—". Unqualified: italic with a marker. Otherwise plain.
+  const avgCell = (avg: number | null, recon: boolean, qualified: boolean) => {
+    if (avg === null) return '<td class="num na">—</td>';
+    const marks =
+      (qualified ? "" : ` <span class="mark" title="fewer than ${QUALIFYING_DAYS} days covered">${UNQUALIFIED}</span>`) +
+      (recon ? ` <span class="mark" title="uses reconstructed input">${RECON}</span>` : "");
+    return `<td class="num ${signClass(avg)}${qualified ? "" : " unq"}">${signed(avg)}${marks}</td>`;
+  };
 
   const cabinetRows = summary.records.map((c) => {
     return `<tr>
@@ -74,9 +85,9 @@ async function main(): Promise<void> {
   <td>${esc(c.prime_minister)}</td>
   <td>${c.formation_date}</td>
   <td>${c.end_date ?? "in office"}</td>
-  ${avgCell(c.provisional_avg_vs_v4, c.flags.includes("reconstructed"))}
+  ${avgCell(c.provisional_avg_vs_v4, c.flags.includes("reconstructed"), c.qualified)}
   <td class="num">${c.days_covered} of ${c.days_total}</td>
-  ${avgCell(c.lag1.provisional_avg_vs_v4, c.lag1.flags.includes("reconstructed"))}
+  ${avgCell(c.lag1.provisional_avg_vs_v4, c.lag1.flags.includes("reconstructed"), c.lag1.qualified)}
   <td class="num">${c.lag1.days_covered} of ${c.days_total}</td>
 </tr>`;
   });
@@ -107,6 +118,7 @@ async function main(): Promise<void> {
   .neg { color: var(--neg); }
   .na { color: var(--muted); }
   .mark { color: var(--muted); }
+  .unq { font-style: italic; }
   .note { font-size: 13px; color: var(--muted); }
 </style>
 </head>
@@ -145,6 +157,8 @@ Diff year (1991–2025) has a value; "Days covered" is those days out of the cab
 not causal: they say how Hungary's growth compared with its neighbours' around a cabinet's time in office, not what the cabinet
 caused. They are not the final cumulative statistic, which is not yet specified. ${RECON} marks averages that use a
 reconstructed year.</p>
+<p class="note">${UNQUALIFIED} <em>Italic</em>: fewer than ${QUALIFYING_DAYS} days covered under this rule; shown for completeness,
+not comparable with full terms.</p>
 </body>
 </html>
 `;

@@ -13,6 +13,7 @@
       "provisional_avg_vs_v4": null,
       "years_used": [],
       "flags": [],
+      "qualified": false,
       "lag1": {
         "lag": 1,
         "days_covered": 142,
@@ -25,7 +26,8 @@
         ],
         "flags": [
           "reconstructed"
-        ]
+        ],
+        "qualified": false
       }
     },
     {
@@ -46,6 +48,7 @@
       "flags": [
         "reconstructed"
       ],
+      "qualified": true,
       "lag1": {
         "lag": 1,
         "days_covered": 1308,
@@ -64,7 +67,8 @@
         ],
         "flags": [
           "reconstructed"
-        ]
+        ],
+        "qualified": true
       }
     },
     {
@@ -84,6 +88,7 @@
       "flags": [
         "reconstructed"
       ],
+      "qualified": false,
       "lag1": {
         "lag": 1,
         "days_covered": 206,
@@ -96,7 +101,8 @@
           1994,
           1995
         ],
-        "flags": []
+        "flags": [],
+        "qualified": false
       }
     },
     {
@@ -117,6 +123,7 @@
         1998
       ],
       "flags": [],
+      "qualified": true,
       "lag1": {
         "lag": 1,
         "days_covered": 1454,
@@ -135,7 +142,8 @@
           1998,
           1999
         ],
-        "flags": []
+        "flags": [],
+        "qualified": true
       }
     },
     {
@@ -156,6 +164,7 @@
         2002
       ],
       "flags": [],
+      "qualified": true,
       "lag1": {
         "lag": 1,
         "days_covered": 1419,
@@ -174,7 +183,8 @@
           2002,
           2003
         ],
-        "flags": []
+        "flags": [],
+        "qualified": true
       }
     },
     {
@@ -193,6 +203,7 @@
         2004
       ],
       "flags": [],
+      "qualified": true,
       "lag1": {
         "lag": 1,
         "days_covered": 861,
@@ -207,7 +218,8 @@
           2004,
           2005
         ],
-        "flags": []
+        "flags": [],
+        "qualified": true
       }
     },
     {
@@ -226,6 +238,7 @@
         2006
       ],
       "flags": [],
+      "qualified": true,
       "lag1": {
         "lag": 1,
         "days_covered": 613,
@@ -240,7 +253,8 @@
           2006,
           2007
         ],
-        "flags": []
+        "flags": [],
+        "qualified": true
       }
     },
     {
@@ -260,6 +274,7 @@
         2009
       ],
       "flags": [],
+      "qualified": true,
       "lag1": {
         "lag": 1,
         "days_covered": 1042,
@@ -276,7 +291,8 @@
           2009,
           2010
         ],
-        "flags": []
+        "flags": [],
+        "qualified": true
       }
     },
     {
@@ -294,6 +310,7 @@
         2010
       ],
       "flags": [],
+      "qualified": true,
       "lag1": {
         "lag": 1,
         "days_covered": 408,
@@ -306,7 +323,8 @@
           2010,
           2011
         ],
-        "flags": []
+        "flags": [],
+        "qualified": true
       }
     },
     {
@@ -327,6 +345,7 @@
         2014
       ],
       "flags": [],
+      "qualified": true,
       "lag1": {
         "lag": 1,
         "days_covered": 1469,
@@ -345,7 +364,8 @@
           2014,
           2015
         ],
-        "flags": []
+        "flags": [],
+        "qualified": true
       }
     },
     {
@@ -366,6 +386,7 @@
         2018
       ],
       "flags": [],
+      "qualified": true,
       "lag1": {
         "lag": 1,
         "days_covered": 1442,
@@ -384,7 +405,8 @@
           2018,
           2019
         ],
-        "flags": []
+        "flags": [],
+        "qualified": true
       }
     },
     {
@@ -405,6 +427,7 @@
         2022
       ],
       "flags": [],
+      "qualified": true,
       "lag1": {
         "lag": 1,
         "days_covered": 1467,
@@ -423,7 +446,8 @@
           2022,
           2023
         ],
-        "flags": []
+        "flags": [],
+        "qualified": true
       }
     },
     {
@@ -443,6 +467,7 @@
         2025
       ],
       "flags": [],
+      "qualified": true,
       "lag1": {
         "lag": 1,
         "days_covered": 953,
@@ -457,7 +482,8 @@
           2024,
           2025
         ],
-        "flags": []
+        "flags": [],
+        "qualified": true
       }
     },
     {
@@ -472,13 +498,15 @@
       "provisional_avg_vs_v4": null,
       "years_used": [],
       "flags": [],
+      "qualified": false,
       "lag1": {
         "lag": 1,
         "days_covered": 0,
         "provisional_avg_vs_v4": null,
         "years_used": [],
         "diff_years_used": [],
-        "flags": []
+        "flags": [],
+        "qualified": false
       }
     }
   ]

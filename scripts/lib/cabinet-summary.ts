@@ -18,6 +18,13 @@ export const PEER_GROUP = "V4";
 export const CABINET_SUMMARY_FILE = join(COMPUTED_DIR, "cabinet_summary_vs_peers.json");
 export const CABINET_YEARS_FILE = join(PROCESSED_DIR, COUNTRY, "cabinet_years.json");
 
+/**
+ * Minimum days covered for an average to be "qualified", like the minimum plate
+ * appearances baseball-reference requires before ranking a rate stat. Unqualified
+ * averages are still computed and stored; they are just not comparable with full terms.
+ */
+export const QUALIFYING_DAYS = 365;
+
 export interface CabinetYear {
   country: string;
   year: number;
@@ -51,6 +58,8 @@ export interface CabinetSummary {
   provisional_avg_vs_v4: number | null;
   years_used: number[];
   flags: Flag[];
+  /** days_covered >= QUALIFYING_DAYS */
+  qualified: boolean;
   /** Lag 1 ("t+1"): days in year y weighted by diff_pp of year y+1. */
   lag1: LaggedAverage;
 }
@@ -66,6 +75,8 @@ export interface LaggedAverage {
   diff_years_used: number[];
   /** Flags of the diff_pp values actually used. */
   flags: Flag[];
+  /** days_covered >= QUALIFYING_DAYS */
+  qualified: boolean;
 }
 
 export interface CabinetSummaryFile {
@@ -98,6 +109,7 @@ function weigh(years: CabinetYear[], diffs: Map<number, GrowthVsPeers>, lag: num
     years_used: used,
     diff_years_used: used.map((y) => y + lag),
     flags: [...flags].sort(),
+    qualified: daysCovered >= QUALIFYING_DAYS,
   };
 }
 
@@ -146,6 +158,7 @@ export function summariseCabinets(args: {
       provisional_avg_vs_v4: lag0.provisional_avg_vs_v4,
       years_used: lag0.years_used,
       flags: lag0.flags,
+      qualified: lag0.qualified,
       lag1: weigh(years, diffs, 1),
     };
   });

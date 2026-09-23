@@ -311,7 +311,17 @@ average fields are lag 0; lag 1 is nested under `lag1`:
 | `provisional_avg_vs_v4` | The weighted average in pp, full precision; `null` if no day is covered (Németh, Magyar) |
 | `years_used` | Years that contributed |
 | `flags` | `["reconstructed"]` if any year used carries that flag |
-| `lag1` | The same average under the t+1 rule: `lag` (1), `days_covered`, `provisional_avg_vs_v4`, `years_used` (years whose days were counted), `diff_years_used` (years whose `diff_pp` was used, i.e. `years_used` + 1), and `flags` (flags of the `diff_pp` values actually used) |
+| `qualified` | Lag 0: `days_covered` ≥ `QUALIFYING_DAYS` (365) |
+| `lag1` | The same average under the t+1 rule: `lag` (1), `days_covered`, `provisional_avg_vs_v4`, `years_used` (years whose days were counted), `diff_years_used` (years whose `diff_pp` was used, i.e. `years_used` + 1), `flags` (flags of the `diff_pp` values actually used) and `qualified` |
+
+**Qualification.** A short cabinet's average is dominated by one or two years, so it should
+not be read on the same footing as a full term's. This works like baseball-reference's rate
+stats, which need a minimum number of plate appearances before a player qualifies. Here an
+average is `qualified` when its rule's `days_covered` is at least `QUALIFYING_DAYS` = 365, a
+single named constant in `scripts/lib/cabinet-summary.ts`. Each rule has its own flag.
+Unqualified averages are still computed and stored. The preview shows them in italics with a
+‡ marker. As of 2026-09-23 the unqualified cabinets are Németh, Boross and Magyar under both
+rules.
 
 The average is descriptive, not causal: it shows how Hungary's growth compared with the other
 V4 countries while a cabinet was in office, not what the cabinet caused.
@@ -324,7 +334,9 @@ from the two-decimal figures in the growth-vs-peers report (2009: 260 days, −3
 value checks the lag: Bajnai under lag 1 must give −2.15 (tolerance 0.01). The Strategist
 computed it by hand from the same two-decimal figures (days in 2009: 260, weighted by the 2010
 diff of −2.89; days in 2010: 148, weighted by the 2011 diff of −0.86). It checks the lag logic,
-not the data.
+not the data. A third check asserts the exact sets of unqualified cabinets (lag 0 and lag 1:
+Németh, Boross, Magyar). The Strategist derived them from the days-covered figures in the
+two-lag report, not from any external artifact.
 
 ## Preview page
 
