@@ -8,7 +8,8 @@
     "ingest:worldbank": "tsx scripts/ingest-worldbank.ts",
     "ingest:ameco": "tsx scripts/ingest-ameco.ts",
     "ingest:ksh": "tsx scripts/ingest-ksh.ts",
-    "ingest": "npm run ingest:worldbank && npm run ingest:ameco && npm run ingest:ksh"
+    "ingest": "npm run ingest:worldbank && npm run ingest:ameco && npm run ingest:ksh",
+    "build:cabinet-years": "tsx scripts/build-cabinet-years.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.2",

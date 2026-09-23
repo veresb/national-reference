@@ -7,8 +7,13 @@ data/raw/          unmodified source payloads, exactly as downloaded
                    AMECO7.TXT          extracted from ameco7.zip, byte-for-byte; refreshed with it
   ksh/             mun0191.csv         KSH STADAT table 20.1.1.63, CSV export (ISO-8859-2)
                    mun0191.html        the table's web page, kept for its "last updated" date
+  magyarkozlony/    MK_<year>_<issue>.pdf  Magyar Közlöny issues cited by data/manual/cabinets.csv
+  wikipedia/       <article>.rev<id>.json  hu.wikipedia API responses (wikitext) pinned to a revision
+data/manual/       hand-maintained, reviewed by hand; not produced by any script
+  cabinets.csv                         Hungarian cabinets in office since 1990, with formation-date provenance
 data/processed/    normalised records
   <ISO3>/<source>.json                 e.g. HUN/worldbank.json, HUN/ameco.json, HUN/ksh.json
+  HUN/cabinet_years.json               days in office per cabinet per year (from data/manual/cabinets.csv)
 ```
 
 Regenerate with `npm run ingest` (or `npm run ingest:worldbank` / `ingest:ameco` / `ingest:ksh`).
@@ -108,3 +113,93 @@ wage costs ("Csak a bérköltség terhére kifizetett összegeket tartalmazza").
 
 Source of the earnings data, per KSH: the institutional labour statistics data collection
 system (intézményi munkaügy-statisztikai adatgyűjtési rendszer).
+
+## Hand-maintained data (`data/manual/`)
+
+Files here are written and reviewed by hand. No ingest script produces or overwrites them.
+Each row cites the source it came from, and that source is saved unmodified under `data/raw/`.
+
+### `cabinets.csv`: Hungarian cabinets since 1990
+
+One row per cabinet. It holds formation dates only. End dates are **not** stored; they are
+derived later from the next cabinet's formation date.
+
+**Boundary rule**
+
+- A cabinet starts on the day it is formed, which is the day its ministers are appointed, not
+  the day parliament elects the prime minister. This follows the Hungarian constitution: the
+  government is formed by the appointment of the ministers.
+- A cabinet ends on the day before the next cabinet is formed. Days between a new PM's
+  election and the new cabinet's formation belong to the outgoing cabinet, which serves as a
+  caretaker in that interval.
+- The current cabinet has an open end.
+- Scope: every cabinet in office on or after 1990-01-01. No cabinet is attributed to any day
+  before 1990-01-01.
+
+Infobox end dates on Wikipedia (e.g. 2026-05-13 for the Ötödik Orbán-kormány) are ignored,
+because end dates come from the rule above.
+
+**Source tiers.** For each cabinet the tiers are tried in this order, and `tier` records which
+one supplied `formation_date`:
+
+| Tier | Source | Citation columns |
+|---|---|---|
+| `official` | Magyar Közlöny: the President's decision (KE határozat) appointing the cabinet's ministers. The formation date is the decision's stated effective date ("… hatállyal"), not its signing date. | `decision_number`, `kozlony_issue`, `kozlony_issue_date`, `effective_date_stated`, `signed_date`, `quote` (the effective-date phrase, verbatim) |
+| `stated` | A Wikipedia sentence that explicitly states the ministers' appointment or swearing-in date. | `wp_article`, `wp_revid`, `quote` |
+| `derived` | **Inference.** The most common "Hivatal kezdete" (start of office) date among the ministers in the Wikipedia members table, excluding the PM row. | `wp_article`, `wp_revid`, `derived_share` (ministers sharing that date / ministers listed) |
+
+Every row also has `raw_file` (the saved copy in `data/raw/`), `source_url`, `retrieved`
+(retrieval date) and free-text `notes`. ParlGov's `start_date` is never used as a fallback.
+
+The online Magyar Közlöny archive (magyarkozlony.hu) starts with 1998 issue no. 1. Cabinets
+formed before 1998 therefore cannot reach the `official` tier.
+
+**`effective_date_basis`** is set on every `official` row and left empty on `stated` and
+`derived` rows:
+
+- `stated`: the KE decision states an effective date ("… hatállyal"); `formation_date` is that
+  date.
+- `signing`: the decision states no effective date, so the appointment takes effect on
+  signing. `formation_date` is the signing date, which is also the date in the decision number
+  and the issue date. This applies to 2006, 2009 and 2010.
+
+**`cabinet_note`** is free text describing the cabinet itself. It is currently set only on
+the Németh cabinet: `pre-election transitional cabinet`.
+
+**The Németh cabinet (1988-11-24).** It was formed before 1990 and governed until the Antall
+cabinet was formed. Its formation date is stored as-is. The day allocation clips it to start at
+1990-01-01, so it is attributed 1990-01-01 to 1990-05-22 and nothing earlier. In 1988 the
+ministers were elected by parliament rather than appointed, so the formation rule's wording
+does not strictly apply to this cabinet; because it is clipped to 1990-01-01, this has no
+effect on the allocation.
+
+**No "Gyurcsány III" cabinet.** ParlGov lists a separate cabinet from 2008-05-02, when the SZDSZ
+left the coalition. Under the rule above, a new cabinet requires a new appointment of the
+ministers, and there was none in 2008. The coalition change will be handled as a time-varying
+attribute (governing parties) of the Második Gyurcsány-kormány when ParlGov party composition
+is added.
+
+### `processed/HUN/cabinet_years.json`: days in office per year
+
+Built by `npm run build:cabinet-years -- --as-of=YYYY-MM-DD` from `data/manual/cabinets.csv`.
+The as-of date is the cut-off; without `--as-of` it defaults to today. The file is an object:
+`as_of` (the cut-off used) and `records`. There is one record per (year, cabinet) for every
+calendar year from 1990 to the as-of year:
+
+| Field | Meaning |
+|---|---|
+| `country` | `HUN` |
+| `year` | Calendar year |
+| `cabinet_key`, `cabinet_name` | From `cabinets.csv` |
+| `days` | Days in office within that year, counting both ends |
+| `from`, `to` | The in-year span that was counted, both inclusive |
+| `partial` | `true` when the as-of date cuts the year off before 31 December; that year is counted only through `as_of` |
+
+End date of each cabinet = the day before the next cabinet's formation date. The last cabinet
+is open-ended and runs through the as-of date. The script fails, and writes nothing, unless all of
+these hold:
+- every day from 1990-01-01 through the as-of date belongs to exactly one cabinet (no overlaps, no gaps);
+- every complete year's days sum to the length of that year (365 or 366).
+
+The same as-of date always produces a byte-identical file. The committed file uses
+`as_of` 2026-09-23.

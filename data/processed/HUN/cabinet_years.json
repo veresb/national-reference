@@ -1,0 +1,505 @@
+{
+  "as_of": "2026-09-23",
+  "records": [
+    {
+      "country": "HUN",
+      "year": 1990,
+      "cabinet_key": "HUN-1988-nemeth",
+      "cabinet_name": "Németh-kormány",
+      "days": 142,
+      "from": "1990-01-01",
+      "to": "1990-05-22",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1990,
+      "cabinet_key": "HUN-1990-antall",
+      "cabinet_name": "Antall-kormány",
+      "days": 223,
+      "from": "1990-05-23",
+      "to": "1990-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1991,
+      "cabinet_key": "HUN-1990-antall",
+      "cabinet_name": "Antall-kormány",
+      "days": 365,
+      "from": "1991-01-01",
+      "to": "1991-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1992,
+      "cabinet_key": "HUN-1990-antall",
+      "cabinet_name": "Antall-kormány",
+      "days": 366,
+      "from": "1992-01-01",
+      "to": "1992-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1993,
+      "cabinet_key": "HUN-1990-antall",
+      "cabinet_name": "Antall-kormány",
+      "days": 354,
+      "from": "1993-01-01",
+      "to": "1993-12-20",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1993,
+      "cabinet_key": "HUN-1993-boross",
+      "cabinet_name": "Boross-kormány",
+      "days": 11,
+      "from": "1993-12-21",
+      "to": "1993-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1994,
+      "cabinet_key": "HUN-1993-boross",
+      "cabinet_name": "Boross-kormány",
+      "days": 195,
+      "from": "1994-01-01",
+      "to": "1994-07-14",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1994,
+      "cabinet_key": "HUN-1994-horn",
+      "cabinet_name": "Horn-kormány",
+      "days": 170,
+      "from": "1994-07-15",
+      "to": "1994-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1995,
+      "cabinet_key": "HUN-1994-horn",
+      "cabinet_name": "Horn-kormány",
+      "days": 365,
+      "from": "1995-01-01",
+      "to": "1995-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1996,
+      "cabinet_key": "HUN-1994-horn",
+      "cabinet_name": "Horn-kormány",
+      "days": 366,
+      "from": "1996-01-01",
+      "to": "1996-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1997,
+      "cabinet_key": "HUN-1994-horn",
+      "cabinet_name": "Horn-kormány",
+      "days": 365,
+      "from": "1997-01-01",
+      "to": "1997-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1998,
+      "cabinet_key": "HUN-1994-horn",
+      "cabinet_name": "Horn-kormány",
+      "days": 188,
+      "from": "1998-01-01",
+      "to": "1998-07-07",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1998,
+      "cabinet_key": "HUN-1998-orban-1",
+      "cabinet_name": "Első Orbán-kormány",
+      "days": 177,
+      "from": "1998-07-08",
+      "to": "1998-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 1999,
+      "cabinet_key": "HUN-1998-orban-1",
+      "cabinet_name": "Első Orbán-kormány",
+      "days": 365,
+      "from": "1999-01-01",
+      "to": "1999-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2000,
+      "cabinet_key": "HUN-1998-orban-1",
+      "cabinet_name": "Első Orbán-kormány",
+      "days": 366,
+      "from": "2000-01-01",
+      "to": "2000-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2001,
+      "cabinet_key": "HUN-1998-orban-1",
+      "cabinet_name": "Első Orbán-kormány",
+      "days": 365,
+      "from": "2001-01-01",
+      "to": "2001-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2002,
+      "cabinet_key": "HUN-1998-orban-1",
+      "cabinet_name": "Első Orbán-kormány",
+      "days": 146,
+      "from": "2002-01-01",
+      "to": "2002-05-26",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2002,
+      "cabinet_key": "HUN-2002-medgyessy",
+      "cabinet_name": "Medgyessy-kormány",
+      "days": 219,
+      "from": "2002-05-27",
+      "to": "2002-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2003,
+      "cabinet_key": "HUN-2002-medgyessy",
+      "cabinet_name": "Medgyessy-kormány",
+      "days": 365,
+      "from": "2003-01-01",
+      "to": "2003-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2004,
+      "cabinet_key": "HUN-2002-medgyessy",
+      "cabinet_name": "Medgyessy-kormány",
+      "days": 277,
+      "from": "2004-01-01",
+      "to": "2004-10-03",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2004,
+      "cabinet_key": "HUN-2004-gyurcsany-1",
+      "cabinet_name": "Első Gyurcsány-kormány",
+      "days": 89,
+      "from": "2004-10-04",
+      "to": "2004-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2005,
+      "cabinet_key": "HUN-2004-gyurcsany-1",
+      "cabinet_name": "Első Gyurcsány-kormány",
+      "days": 365,
+      "from": "2005-01-01",
+      "to": "2005-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2006,
+      "cabinet_key": "HUN-2004-gyurcsany-1",
+      "cabinet_name": "Első Gyurcsány-kormány",
+      "days": 159,
+      "from": "2006-01-01",
+      "to": "2006-06-08",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2006,
+      "cabinet_key": "HUN-2006-gyurcsany-2",
+      "cabinet_name": "Második Gyurcsány-kormány",
+      "days": 206,
+      "from": "2006-06-09",
+      "to": "2006-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2007,
+      "cabinet_key": "HUN-2006-gyurcsany-2",
+      "cabinet_name": "Második Gyurcsány-kormány",
+      "days": 365,
+      "from": "2007-01-01",
+      "to": "2007-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2008,
+      "cabinet_key": "HUN-2006-gyurcsany-2",
+      "cabinet_name": "Második Gyurcsány-kormány",
+      "days": 366,
+      "from": "2008-01-01",
+      "to": "2008-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2009,
+      "cabinet_key": "HUN-2006-gyurcsany-2",
+      "cabinet_name": "Második Gyurcsány-kormány",
+      "days": 105,
+      "from": "2009-01-01",
+      "to": "2009-04-15",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2009,
+      "cabinet_key": "HUN-2009-bajnai",
+      "cabinet_name": "Bajnai-kormány",
+      "days": 260,
+      "from": "2009-04-16",
+      "to": "2009-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2010,
+      "cabinet_key": "HUN-2009-bajnai",
+      "cabinet_name": "Bajnai-kormány",
+      "days": 148,
+      "from": "2010-01-01",
+      "to": "2010-05-28",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2010,
+      "cabinet_key": "HUN-2010-orban-2",
+      "cabinet_name": "Második Orbán-kormány",
+      "days": 217,
+      "from": "2010-05-29",
+      "to": "2010-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2011,
+      "cabinet_key": "HUN-2010-orban-2",
+      "cabinet_name": "Második Orbán-kormány",
+      "days": 365,
+      "from": "2011-01-01",
+      "to": "2011-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2012,
+      "cabinet_key": "HUN-2010-orban-2",
+      "cabinet_name": "Második Orbán-kormány",
+      "days": 366,
+      "from": "2012-01-01",
+      "to": "2012-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2013,
+      "cabinet_key": "HUN-2010-orban-2",
+      "cabinet_name": "Második Orbán-kormány",
+      "days": 365,
+      "from": "2013-01-01",
+      "to": "2013-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2014,
+      "cabinet_key": "HUN-2010-orban-2",
+      "cabinet_name": "Második Orbán-kormány",
+      "days": 156,
+      "from": "2014-01-01",
+      "to": "2014-06-05",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2014,
+      "cabinet_key": "HUN-2014-orban-3",
+      "cabinet_name": "Harmadik Orbán-kormány",
+      "days": 209,
+      "from": "2014-06-06",
+      "to": "2014-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2015,
+      "cabinet_key": "HUN-2014-orban-3",
+      "cabinet_name": "Harmadik Orbán-kormány",
+      "days": 365,
+      "from": "2015-01-01",
+      "to": "2015-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2016,
+      "cabinet_key": "HUN-2014-orban-3",
+      "cabinet_name": "Harmadik Orbán-kormány",
+      "days": 366,
+      "from": "2016-01-01",
+      "to": "2016-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2017,
+      "cabinet_key": "HUN-2014-orban-3",
+      "cabinet_name": "Harmadik Orbán-kormány",
+      "days": 365,
+      "from": "2017-01-01",
+      "to": "2017-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2018,
+      "cabinet_key": "HUN-2014-orban-3",
+      "cabinet_name": "Harmadik Orbán-kormány",
+      "days": 137,
+      "from": "2018-01-01",
+      "to": "2018-05-17",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2018,
+      "cabinet_key": "HUN-2018-orban-4",
+      "cabinet_name": "Negyedik Orbán-kormány",
+      "days": 228,
+      "from": "2018-05-18",
+      "to": "2018-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2019,
+      "cabinet_key": "HUN-2018-orban-4",
+      "cabinet_name": "Negyedik Orbán-kormány",
+      "days": 365,
+      "from": "2019-01-01",
+      "to": "2019-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2020,
+      "cabinet_key": "HUN-2018-orban-4",
+      "cabinet_name": "Negyedik Orbán-kormány",
+      "days": 366,
+      "from": "2020-01-01",
+      "to": "2020-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2021,
+      "cabinet_key": "HUN-2018-orban-4",
+      "cabinet_name": "Negyedik Orbán-kormány",
+      "days": 365,
+      "from": "2021-01-01",
+      "to": "2021-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2022,
+      "cabinet_key": "HUN-2018-orban-4",
+      "cabinet_name": "Negyedik Orbán-kormány",
+      "days": 143,
+      "from": "2022-01-01",
+      "to": "2022-05-23",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2022,
+      "cabinet_key": "HUN-2022-orban-5",
+      "cabinet_name": "Ötödik Orbán-kormány",
+      "days": 222,
+      "from": "2022-05-24",
+      "to": "2022-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2023,
+      "cabinet_key": "HUN-2022-orban-5",
+      "cabinet_name": "Ötödik Orbán-kormány",
+      "days": 365,
+      "from": "2023-01-01",
+      "to": "2023-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2024,
+      "cabinet_key": "HUN-2022-orban-5",
+      "cabinet_name": "Ötödik Orbán-kormány",
+      "days": 366,
+      "from": "2024-01-01",
+      "to": "2024-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2025,
+      "cabinet_key": "HUN-2022-orban-5",
+      "cabinet_name": "Ötödik Orbán-kormány",
+      "days": 365,
+      "from": "2025-01-01",
+      "to": "2025-12-31",
+      "partial": false
+    },
+    {
+      "country": "HUN",
+      "year": 2026,
+      "cabinet_key": "HUN-2022-orban-5",
+      "cabinet_name": "Ötödik Orbán-kormány",
+      "days": 132,
+      "from": "2026-01-01",
+      "to": "2026-05-12",
+      "partial": true
+    },
+    {
+      "country": "HUN",
+      "year": 2026,
+      "cabinet_key": "HUN-2026-magyar",
+      "cabinet_name": "Magyar-kormány",
+      "days": 134,
+      "from": "2026-05-13",
+      "to": "2026-09-23",
+      "partial": true
+    }
+  ]
+}
