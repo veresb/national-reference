@@ -1,9 +1,10 @@
 /**
- * Build-time checks for computed statistics (run by `npm run build`).
+ * Build-time checks (run by `npm run build`).
  *
  * 1. Recomputes each computed file from its inputs and requires the committed file
  *    to match exactly, so a stale output fails the build.
  * 2. Known-value checks on the arithmetic (below).
+ * 3. Known-annotation checks on the ingested data (source footnotes).
  */
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -14,6 +15,7 @@ import {
   type CabinetYearsFile,
 } from "./lib/cabinet-summary.ts";
 import { GROWTH_VS_PEERS_FILE, MANUAL_DIR, computeFromDisk } from "./lib/growth.ts";
+import { PROCESSED_DIR, type ObservationRecord } from "./lib/records.ts";
 
 const failures: string[] = [];
 
@@ -103,6 +105,22 @@ for (const [lag, expected] of Object.entries(EXPECTED_UNQUALIFIED)) {
     failures.push(`unqualified cabinets (${lag}): ${actual.join(", ")}; expected ${expected.join(", ")}`);
   } else {
     console.log(`check: unqualified cabinets (${lag}) = ${actual.join(", ")} OK`);
+  }
+}
+
+// ---- ingested data: source footnotes ---------------------------------------------
+
+// Known note: Hungary, tfr (World Bank SP.DYN.TFRT.IN), 2012 carries a
+// break_in_series note. Provenance: from the diagnostic's reading of WDIfootnote.csv
+// (row "HUN","SP.DYN.TFRT.IN","YR2012","Break in series."); not independently
+// verified by hand.
+{
+  const hun = JSON.parse(await readFile(join(PROCESSED_DIR, "HUN", "worldbank.json"), "utf-8")) as ObservationRecord[];
+  const rec = hun.find((r) => r.indicator === "tfr" && r.source === "worldbank" && r.year === 2012);
+  if (!rec?.notes?.some((n) => n.codes.includes("break_in_series"))) {
+    failures.push(`HUN tfr 2012 (worldbank) has no break_in_series note: ${JSON.stringify(rec?.notes)}`);
+  } else {
+    console.log(`check: HUN tfr 2012 worldbank notes = ${JSON.stringify(rec.notes)} OK`);
   }
 }
 

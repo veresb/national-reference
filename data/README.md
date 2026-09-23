@@ -3,6 +3,8 @@
 ```
 data/raw/          unmodified source payloads, exactly as downloaded
   worldbank/       <ISO3>_<series>.json  one World Bank v2 API response per country and series
+                   WDIfootnote_extract.csv            FILTERED EXTRACT of WDIfootnote.csv (see below)
+                   WDIfootnote_extract.manifest.json  where the extract came from and how it was filtered
   ameco/           ameco7.zip          AMECO bulk archive, chapter 7 (contains AMECO7.TXT; all countries)
                    AMECO7.TXT          extracted from ameco7.zip, byte-for-byte; refreshed with it
   ksh/             mun0191.csv         KSH STADAT table 20.1.1.63, CSV export (ISO-8859-2)
@@ -21,6 +23,8 @@ data/processed/    normalised records
 ```
 
 Regenerate with `npm run ingest` (or `npm run ingest:worldbank` / `ingest:ameco` / `ingest:ksh`).
+World Bank footnotes are refreshed separately with `npm run fetch:wdi-footnotes`, followed by
+`npm run ingest:worldbank`.
 Each script replaces its own raw files and its own processed files and touches nothing else.
 
 The World Bank and AMECO ingests take ISO3 country codes as arguments and default to the V4
@@ -58,6 +62,7 @@ Each file is a JSON array of records sorted by indicator, source, source_series 
 | `unit` | string | Human-readable unit. When the source's unit field is empty (World Bank), it comes from the trailing parenthetical of the series name, which is the only place the base year appears. |
 | `vintage` | string | The source's own last-updated date (YYYY-MM-DD). World Bank: the response header's `lastupdated`. AMECO: the modification date of `AMECO7.TXT` inside the archive. KSH: the "Utolsó frissítés" (last updated) date stated on the table's web page. |
 | `forecast` | boolean | `true` for projections rather than outturns. Only AMECO sets this; see below. |
+| `notes` | array, optional | Source footnotes on this observation. It is present only when there is at least one; records without footnotes have no `notes` field (never an empty array). Each entry is `{ "text": <the footnote verbatim>, "codes": [...] }`. Currently only World Bank records carry notes; AMECO and KSH records never do. |
 
 **Uniqueness key:** (`country`, `indicator`, `year`, `source`, `source_series`).
 `source_series` is part of the key because one indicator can have several series from one
@@ -73,6 +78,36 @@ collapses, averages or picks between series.
 | `NY.GDP.PCAP.PP.KD` | `gdp_pc_ppp` | GDP per capita at purchasing power parity, constant prices | `constant 2021 international $` |
 | `SP.DYN.TFRT.IN` | `tfr` | Total fertility rate: children a woman would bear at current age-specific fertility rates | `births per woman` |
 | `SP.DYN.LE00.IN` | `life_expectancy` | Life expectancy at birth, both sexes | `years` |
+
+**Footnotes (`notes`).** The World Bank publishes per-year footnotes, such as a break in series
+or an estimated value. A break in series means values before and after it are not directly
+comparable, so the data keeps that information instead of dropping it at ingest.
+
+- *Source.* The footnote API endpoint returns "Data not found", so footnotes come from
+  `WDIfootnote.csv` in the full WDI bulk download
+  (`https://databank.worldbank.org/data/download/WDI_CSV.zip`). That file is read with HTTP
+  range requests, fetching only this member.
+- *The raw file is a filtered extract.* The full download (≈283 MB) and even
+  `WDIfootnote.csv` alone (≈77 MB, ~846,000 rows) are too large to commit.
+  `data/raw/worldbank/WDIfootnote_extract.csv` keeps the original header and every record for
+  our countries (HUN, CZE, POL, SVK) and our three series, each copied byte for byte from the
+  original in original order. Records are split quote-aware, since some descriptions in the
+  file contain line breaks.
+- *Manifest.* `WDIfootnote_extract.manifest.json` records the source URL, retrieval date, the
+  archive's size, `Last-Modified` and ETag, and the original `WDIfootnote.csv`'s size, SHA-256,
+  CRC-32 and date. It also records the filter applied and the number of rows kept.
+- *Codes.* Each footnote text is split into sentences. A sentence that is exactly "Break in
+  series.", "Estimated." or "Preliminary." (ignoring case) gets `break_in_series`,
+  `estimated` or `preliminary`; any other sentence adds `other`. A footnote can carry several
+  codes, e.g. "Estimated. Preliminary." gets `["estimated", "preliminary"]`. The text is
+  always kept verbatim.
+- The ingest fails if the extract does not cover every country and series it ingests, so a
+  missing note cannot be mistaken for "no footnote". It prints any footnote it could not
+  attach because the year has no value.
+- *Not yet propagated.* Notes live on the ingested records only. Carrying them into computed
+  statistics, e.g. flagging a growth rate that spans a break in series, is deferred.
+- *Build check.* Hungary `tfr` 2012 must carry a `break_in_series` note. Provenance: the
+  diagnostic's reading of `WDIfootnote.csv`; not independently verified by hand.
 
 ### AMECO (European Commission, DG ECFIN)
 

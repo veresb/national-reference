@@ -31,6 +31,15 @@ export type IndicatorKey =
 /** Identifier of the providing body. */
 export type SourceKey = "worldbank" | "ameco" | "ksh";
 
+/** Normalised footnote codes; "other" when a footnote fits none of the named ones. */
+export type NoteCode = "break_in_series" | "estimated" | "preliminary" | "other";
+
+/** A source footnote attached to one observation: original text verbatim plus codes. */
+export interface Note {
+  text: string;
+  codes: NoteCode[];
+}
+
 /** One observation. See data/README.md for field semantics. */
 export interface ObservationRecord {
   country: string;
@@ -42,6 +51,8 @@ export interface ObservationRecord {
   unit: string;
   vintage: string;
   forecast: boolean;
+  /** Source footnotes for this observation; absent (never empty) when there are none. */
+  notes?: Note[];
 }
 
 /**
@@ -61,6 +72,7 @@ function validate(records: ObservationRecord[]): void {
     if (!Number.isFinite(r.value)) throw new Error(`Non-finite value: ${key}`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(r.vintage)) throw new Error(`Bad vintage "${r.vintage}": ${key}`);
     if (r.unit.trim() === "") throw new Error(`Empty unit: ${key}`);
+    if (r.notes !== undefined && r.notes.length === 0) throw new Error(`Empty notes array: ${key}`);
     if (seen.has(key)) throw new Error(`Duplicate record: ${key}`);
     seen.add(key);
   }

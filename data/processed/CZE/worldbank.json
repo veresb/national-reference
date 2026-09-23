@@ -1779,7 +1779,15 @@
     "source_series": "SP.DYN.TFRT.IN",
     "unit": "births per woman",
     "vintage": "2026-07-13",
-    "forecast": false
+    "forecast": false,
+    "notes": [
+      {
+        "text": "Break in series.",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
   },
   {
     "country": "CZE",

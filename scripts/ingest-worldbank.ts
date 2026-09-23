@@ -1,10 +1,13 @@
 /**
  * World Bank WDI ingest: fetches each series for each country, saves the raw
  * responses unmodified, and writes normalised records, one file per country.
+ * Per-year footnotes are attached as `notes` from the committed extract of
+ * WDIfootnote.csv (refresh it with `npm run fetch:wdi-footnotes`).
  *
  *   npm run ingest:worldbank              # the V4: HUN CZE POL SVK
  *   npm run ingest:worldbank -- CZE POL   # a subset
  */
+import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
   PROCESSED_DIR,
@@ -17,12 +20,16 @@ import {
   type IndicatorKey,
   type ObservationRecord,
 } from "./lib/records.ts";
+import {
+  FOOTNOTE_EXTRACT_FILE,
+  FOOTNOTE_MANIFEST_FILE,
+  WB_SERIES,
+  parseFootnotes,
+  toNote,
+  type FootnoteManifest,
+} from "./lib/worldbank.ts";
 
-const SERIES: { code: string; indicator: IndicatorKey }[] = [
-  { code: "NY.GDP.PCAP.PP.KD", indicator: "gdp_pc_ppp" },
-  { code: "SP.DYN.TFRT.IN", indicator: "tfr" },
-  { code: "SP.DYN.LE00.IN", indicator: "life_expectancy" },
-];
+const SERIES = WB_SERIES;
 
 interface WbHeader {
   page: number;
@@ -96,6 +103,7 @@ function normalise(
   indicator: IndicatorKey,
   header: WbHeader,
   rows: WbRow[],
+  footnotes: Map<string, string[]>,
 ): ObservationRecord[] {
   const vintage = header.lastupdated;
   if (!vintage) throw new Error(`World Bank ${code}: header has no lastupdated`);
@@ -108,16 +116,19 @@ function normalise(
     if (!/^\d{4}$/.test(row.date)) throw new Error(`World Bank ${code}: non-annual date "${row.date}"`);
     if (row.value === null) continue; // missing: omit, never write 0
 
+    const year = Number(row.date);
+    const texts = footnotes.get(`${country}|${code}|${year}`);
     records.push({
       country,
       indicator,
-      year: Number(row.date),
+      year,
       value: row.value,
       source: "worldbank",
       source_series: code,
       unit: deriveUnit(row),
       vintage,
       forecast: false,
+      ...(texts ? { notes: texts.map(toNote) } : {}),
     });
   }
   return records;
@@ -126,6 +137,17 @@ function normalise(
 async function main(): Promise<void> {
   const countries = countriesFromArgs(process.argv.slice(2));
 
+  // Footnotes: the extract must cover every country and series being ingested, or a
+  // missing note would be indistinguishable from "no footnote".
+  const manifest = JSON.parse(await readFile(FOOTNOTE_MANIFEST_FILE, "utf-8")) as FootnoteManifest;
+  for (const c of countries) {
+    if (!manifest.filter.countries.includes(c)) throw new Error(`Footnote extract does not cover ${c}; run npm run fetch:wdi-footnotes`);
+  }
+  for (const { code } of SERIES) {
+    if (!manifest.filter.series.includes(code)) throw new Error(`Footnote extract does not cover ${code}; run npm run fetch:wdi-footnotes`);
+  }
+  const footnotes = parseFootnotes(await readFile(FOOTNOTE_EXTRACT_FILE, "utf-8"));
+
   // Fetch and validate everything, for every country, before writing anything, so a
   // failure part-way leaves the previous raw and processed files consistent.
   const fetched: { country: string; code: string; text: string; records: ObservationRecord[] }[] = [];
@@ -133,13 +155,22 @@ async function main(): Promise<void> {
     for (const { code, indicator } of SERIES) {
       const text = await (await fetchOk(seriesUrl(country, code))).text();
       const { header, rows } = parseEnvelope(text, `${country} ${code}`);
-      fetched.push({ country, code, text, records: normalise(country, code, indicator, header, rows) });
+      fetched.push({ country, code, text, records: normalise(country, code, indicator, header, rows, footnotes) });
     }
   }
 
   for (const { country, code, text } of fetched) {
     await writeFileAtomic(join(RAW_DIR, "worldbank", `${country}_${code}.json`), text);
   }
+  // Footnotes for a year with no record (null value) cannot be attached; report them.
+  const attached = new Set(
+    fetched.flatMap((f) => f.records.filter((r) => r.notes).map((r) => `${r.country}|${r.source_series}|${r.year}`)),
+  );
+  for (const [key, texts] of footnotes) {
+    const [c] = key.split("|");
+    if (countries.includes(c!) && !attached.has(key)) console.log(`Footnote not attached (no value that year): ${key} ${JSON.stringify(texts)}`);
+  }
+
   for (const country of countries) {
     const records = fetched.filter((f) => f.country === country).flatMap((f) => f.records);
     const out = join(PROCESSED_DIR, country, "worldbank.json");

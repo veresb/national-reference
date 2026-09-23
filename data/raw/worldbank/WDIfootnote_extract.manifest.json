@@ -1,0 +1,31 @@
+{
+  "source_url": "https://databank.worldbank.org/data/download/WDI_CSV.zip",
+  "entry": "WDIfootnote.csv",
+  "retrieved": "2026-09-23",
+  "archive": {
+    "size": 282845220,
+    "last_modified": "Wed, 15 Jul 2026 02:19:16 GMT",
+    "etag": "0x8DEE217785F9F41"
+  },
+  "original_file": {
+    "size": 76824428,
+    "sha256": "bb84c95ce40eb365fda65a5fcd799664f433e56dc89223ba35cb217c27a60d94",
+    "crc32": "6fa3f021",
+    "modified": "2026-07-15"
+  },
+  "filter": {
+    "countries": [
+      "HUN",
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "series": [
+      "NY.GDP.PCAP.PP.KD",
+      "SP.DYN.TFRT.IN",
+      "SP.DYN.LE00.IN"
+    ],
+    "rule": "header kept; every record whose CountryCode is in countries and SeriesCode is in series, copied byte for byte in original order"
+  },
+  "rows_kept": 11
+}

@@ -50,3 +50,25 @@ export function parseCsv(text: string): Record<string, string>[] {
     return Object.fromEntries(header.map((h, i) => [h, cells[i]!]));
   });
 }
+
+/**
+ * Splits CSV text into raw records, each exactly as written (terminator included).
+ * Quote-aware, so a quoted field containing line breaks stays in one record.
+ */
+export function splitCsvRecords(text: string): string[] {
+  const records: string[] = [];
+  let start = 0;
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (ch === '"') {
+      quoted = !quoted; // an escaped "" toggles twice, leaving the state unchanged
+    } else if (!quoted && ch === "\n") {
+      records.push(text.slice(start, i + 1));
+      start = i + 1;
+    }
+  }
+  if (quoted) throw new Error("CSV: unterminated quoted field");
+  if (start < text.length) records.push(text.slice(start));
+  return records;
+}
