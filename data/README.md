@@ -4,6 +4,7 @@
 data/raw/          unmodified source payloads, exactly as downloaded
   worldbank/       HUN_<series>.json   one World Bank v2 API response per series
   ameco/           ameco7.zip          AMECO bulk archive, chapter 7 (contains AMECO7.TXT)
+                   AMECO7.TXT          extracted from ameco7.zip, byte-for-byte; refreshed with it
   ksh/             mun0191.csv         KSH STADAT table 20.1.1.63, CSV export (ISO-8859-2)
                    mun0191.html        the table's web page, kept for its "last updated" date
 data/processed/    normalised records
@@ -77,8 +78,8 @@ flagged `forecast: true` when `year >= year(vintage)`. With the 2026-06-02 vinta
 
 Source page: https://www.ksh.hu/stadat_files/mun/hu/mun0191.html. The CSV export is
 `mun0191.csv` in the same directory. It is semicolon-separated, ISO-8859-2, CRLF, with a space
-as the thousands separator and a decimal comma. The table starts in 1992; only 1995 onwards is
-ingested.
+as the thousands separator and a decimal comma. The whole table is ingested,
+from 1992 onwards.
 
 | Column (as published) | Indicator | Measures | Unit |
 |---|---|---|---|

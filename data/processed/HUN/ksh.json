@@ -2,6 +2,39 @@
   {
     "country": "HUN",
     "indicator": "cpi_yoy",
+    "year": 1992,
+    "value": 123,
+    "source": "ksh",
+    "source_series": "20.1.1.63",
+    "unit": "Index, previous year = 100 (year-on-year, not a level index)",
+    "vintage": "2026-02-27",
+    "forecast": false
+  },
+  {
+    "country": "HUN",
+    "indicator": "cpi_yoy",
+    "year": 1993,
+    "value": 122.5,
+    "source": "ksh",
+    "source_series": "20.1.1.63",
+    "unit": "Index, previous year = 100 (year-on-year, not a level index)",
+    "vintage": "2026-02-27",
+    "forecast": false
+  },
+  {
+    "country": "HUN",
+    "indicator": "cpi_yoy",
+    "year": 1994,
+    "value": 118.8,
+    "source": "ksh",
+    "source_series": "20.1.1.63",
+    "unit": "Index, previous year = 100 (year-on-year, not a level index)",
+    "vintage": "2026-02-27",
+    "forecast": false
+  },
+  {
+    "country": "HUN",
+    "indicator": "cpi_yoy",
     "year": 1995,
     "value": 128.2,
     "source": "ksh",
@@ -343,6 +376,39 @@
   {
     "country": "HUN",
     "indicator": "gross_earnings_monthly",
+    "year": 1992,
+    "value": 22294,
+    "source": "ksh",
+    "source_series": "20.1.1.63",
+    "unit": "HUF per person per month",
+    "vintage": "2026-02-27",
+    "forecast": false
+  },
+  {
+    "country": "HUN",
+    "indicator": "gross_earnings_monthly",
+    "year": 1993,
+    "value": 27173,
+    "source": "ksh",
+    "source_series": "20.1.1.63",
+    "unit": "HUF per person per month",
+    "vintage": "2026-02-27",
+    "forecast": false
+  },
+  {
+    "country": "HUN",
+    "indicator": "gross_earnings_monthly",
+    "year": 1994,
+    "value": 33939,
+    "source": "ksh",
+    "source_series": "20.1.1.63",
+    "unit": "HUF per person per month",
+    "vintage": "2026-02-27",
+    "forecast": false
+  },
+  {
+    "country": "HUN",
+    "indicator": "gross_earnings_monthly",
     "year": 1995,
     "value": 38900,
     "source": "ksh",
@@ -678,6 +744,39 @@
     "source": "ksh",
     "source_series": "20.1.1.63",
     "unit": "HUF per person per month",
+    "vintage": "2026-02-27",
+    "forecast": false
+  },
+  {
+    "country": "HUN",
+    "indicator": "real_earnings_index_yoy",
+    "year": 1992,
+    "value": 101.7,
+    "source": "ksh",
+    "source_series": "20.1.1.63",
+    "unit": "Index, previous year = 100 (year-on-year, not a level index)",
+    "vintage": "2026-02-27",
+    "forecast": false
+  },
+  {
+    "country": "HUN",
+    "indicator": "real_earnings_index_yoy",
+    "year": 1993,
+    "value": 99.5,
+    "source": "ksh",
+    "source_series": "20.1.1.63",
+    "unit": "Index, previous year = 100 (year-on-year, not a level index)",
+    "vintage": "2026-02-27",
+    "forecast": false
+  },
+  {
+    "country": "HUN",
+    "indicator": "real_earnings_index_yoy",
+    "year": 1994,
+    "value": 105.1,
+    "source": "ksh",
+    "source_series": "20.1.1.63",
+    "unit": "Index, previous year = 100 (year-on-year, not a level index)",
     "vintage": "2026-02-27",
     "forecast": false
   },

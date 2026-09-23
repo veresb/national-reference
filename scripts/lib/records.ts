@@ -6,8 +6,6 @@ export const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 export const RAW_DIR = join(ROOT, "data", "raw");
 export const PROCESSED_DIR = join(ROOT, "data", "processed");
 
-export const START_YEAR = 1995;
-
 /** Our own stable indicator keys, independent of any source's series codes. */
 export type IndicatorKey =
   | "gdp_pc_ppp"

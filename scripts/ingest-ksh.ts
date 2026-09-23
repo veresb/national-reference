@@ -9,7 +9,6 @@ import { join } from "node:path";
 import {
   PROCESSED_DIR,
   RAW_DIR,
-  START_YEAR,
   fetchOk,
   summarise,
   writeFileAtomic,
@@ -93,7 +92,6 @@ function normalise(csv: string, vintage: string): ObservationRecord[] {
     const yearCell = cells[0] ?? "";
     if (!/^\d{4}$/.test(yearCell)) throw new Error(`KSH ${TABLE_ID}: unexpected row "${row}"`);
     const year = Number(yearCell);
-    if (year < START_YEAR) continue;
 
     for (const { indicator, unit, i } of columns) {
       const value = parseCell(cells[i] ?? "", `${year} ${indicator}`);

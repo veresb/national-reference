@@ -1,6 +1,7 @@
 /**
- * AMECO ingest: downloads the chapter-7 bulk archive, saves it unmodified,
- * extracts AMECO7.TXT in memory, and writes normalised records.
+ * AMECO ingest: downloads the chapter-7 bulk archive, saves it and the extracted
+ * AMECO7.TXT unmodified, and writes normalised records. The archive URL is
+ * overwritten on each AMECO release, so both raw files are refreshed together.
  *
  *   npm run ingest:ameco
  */
@@ -8,7 +9,6 @@ import { join } from "node:path";
 import {
   PROCESSED_DIR,
   RAW_DIR,
-  START_YEAR,
   fetchOk,
   summarise,
   writeFileAtomic,
@@ -43,8 +43,7 @@ function normalise(text: string, vintage: string): ObservationRecord[] {
   const yearCols = header
     .map((h, i) => ({ h: h.trim(), i }))
     .filter(({ h }) => /^\d{4}$/.test(h))
-    .map(({ h, i }) => ({ year: Number(h), i }))
-    .filter(({ year }) => year >= START_YEAR);
+    .map(({ h, i }) => ({ year: Number(h), i }));
 
   // AMECO publishes the current year onward as Commission forecasts, so with a
   // vintage dated 2026 the years 2026+ are forecasts and 2025 is the last actual.
@@ -85,6 +84,7 @@ async function main(): Promise<void> {
   const records = normalise(entry.data.toString("latin1"), entry.modified);
 
   await writeFileAtomic(join(RAW_DIR, "ameco", "ameco7.zip"), zip);
+  await writeFileAtomic(join(RAW_DIR, "ameco", ENTRY), entry.data);
   const out = join(PROCESSED_DIR, COUNTRY, "ameco.json");
   await writeRecords(out, records);
 

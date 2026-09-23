@@ -8,7 +8,6 @@ import { join } from "node:path";
 import {
   PROCESSED_DIR,
   RAW_DIR,
-  START_YEAR,
   fetchOk,
   summarise,
   writeFileAtomic,
@@ -49,12 +48,9 @@ interface WbErrorBody {
   message?: { id: string; key: string; value: string }[];
 }
 
+// No date filter: take every year the API returns.
 function seriesUrl(code: string): string {
-  const endYear = new Date().getUTCFullYear();
-  return (
-    `https://api.worldbank.org/v2/country/${COUNTRY}/indicator/${code}` +
-    `?format=json&date=${START_YEAR}:${endYear}&per_page=1000`
-  );
+  return `https://api.worldbank.org/v2/country/${COUNTRY}/indicator/${code}?format=json&per_page=1000`;
 }
 
 /**
