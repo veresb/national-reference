@@ -405,7 +405,13 @@ two-lag report, not from any external artifact.
 
 ## Preview page
 
-`npm run preview` writes `preview/hungary.html`: a single self-contained static page with
-Hungary's yearly growth, the V4 average and the difference, the cabinet(s) in office each year,
-and the per-cabinet provisional average under both rules (t and t+1), each with its own days
-covered. `preview/` is generated output and is git-ignored.
+`npm run preview` writes `preview/hungary.html`, a single self-contained static page. It has
+two yearly tables, each showing Hungary's growth, the V4 average, the difference and the
+cabinet(s) in office:
+- GDP per capita (World Bank), 1991–2025;
+- real compensation per employee, AMECO series RWCDC (private consumption deflator),
+  1996–2025.
+
+Below them is the per-cabinet provisional average, for GDP only, under both rules (t and t+1),
+each with its own days covered. There is no cabinet summary for real compensation yet.
+`preview/` is generated output and is git-ignored.

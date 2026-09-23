@@ -1,7 +1,7 @@
 /**
- * Crude preview: one self-contained HTML page of Hungary's GDP per capita growth
- * vs the V4 average by year, with the cabinet(s) in office. Generated output, not
- * committed (preview/ is git-ignored).
+ * Crude preview: one self-contained HTML page of Hungary's growth vs the V4 average
+ * by year (GDP per capita; real compensation per employee, RWCDC), with the
+ * cabinet(s) in office. Generated output, not committed (preview/ is git-ignored).
  *
  *   npm run preview   ->  preview/hungary.html
  */
@@ -14,7 +14,7 @@ import {
   type CabinetSummaryFile,
   type CabinetYearsFile,
 } from "./lib/cabinet-summary.ts";
-import { GROWTH_VS_PEERS_FILE, type GrowthVsPeers } from "./lib/growth.ts";
+import { GROWTH_STATS, GROWTH_VS_PEERS_FILE, type GrowthVsPeers } from "./lib/growth.ts";
 import { ROOT, writeFileAtomic } from "./lib/records.ts";
 
 const OUT = join(ROOT, "preview", "hungary.html");
@@ -51,10 +51,21 @@ async function main(): Promise<void> {
   const cabinetYears = JSON.parse(await readFile(CABINET_YEARS_FILE, "utf-8")) as CabinetYearsFile;
   const summary = JSON.parse(await readFile(CABINET_SUMMARY_FILE, "utf-8")) as CabinetSummaryFile;
 
-  const hun = growth.filter((g) => g.country === "HUN" && g.peer_group === "V4").sort((a, b) => a.year - b.year);
-  const vintage = [...new Set(hun.map((g) => g.vintage))].join(", ");
+  const rwcdcStat = GROWTH_STATS.find((s) => s.indicator === "real_compensation_per_employee" && s.series === "3.1.0.0.RWCDC");
+  if (!rwcdcStat) throw new Error("GROWTH_STATS has no real_compensation_per_employee RWCDC statistic");
+  const compensation = JSON.parse(await readFile(rwcdcStat.file, "utf-8")) as GrowthVsPeers[];
 
-  const yearRows = hun.map((g) => {
+  const hunRows = (records: GrowthVsPeers[]) =>
+    records.filter((g) => g.country === "HUN" && g.peer_group === "V4").sort((a, b) => a.year - b.year);
+  const vintageOf = (records: GrowthVsPeers[]) => [...new Set(records.map((g) => g.vintage))].join(", ");
+
+  const hun = hunRows(growth);
+  const vintage = vintageOf(hun);
+  const hunComp = hunRows(compensation);
+  const compYears = hunComp.length > 0 ? `${hunComp[0]!.year}–${hunComp[hunComp.length - 1]!.year}` : "";
+
+  const yearTable = (records: GrowthVsPeers[]) => {
+    const rows = records.map((g) => {
     const cabinets = cabinetYears.records
       .filter((r) => r.year === g.year)
       .sort((a, b) => a.from.localeCompare(b.from))
@@ -68,7 +79,16 @@ async function main(): Promise<void> {
   ${numCell(g.peer_avg)}
   ${numCell(g.diff_pp)}
 </tr>`;
-  });
+    });
+    return `<div class="scroll">
+<table>
+<thead><tr><th>Year</th><th>Cabinet</th><th class="num">HU growth (%)</th><th class="num">V4 avg excl. HU (%)</th><th class="num">Diff (pp)</th></tr></thead>
+<tbody>
+${rows.join("\n")}
+</tbody>
+</table>
+</div>`;
+  };
 
   // No days covered: "—". Unqualified: italic with a marker. Otherwise plain.
   const avgCell = (avg: number | null, recon: boolean, qualified: boolean) => {
@@ -123,24 +143,26 @@ async function main(): Promise<void> {
 </style>
 </head>
 <body>
-<h1>Hungary: GDP per capita growth vs the V4 average</h1>
-<p class="muted">GDP per capita, PPP (constant 2021 international $), World Bank, vintage ${esc(vintage)}.
-V4 average = unweighted mean growth of Czechia, Poland and Slovakia (Hungary excluded).
+<h1>Hungary vs the V4 average</h1>
+<p class="muted">V4 average = unweighted mean growth of Czechia, Poland and Slovakia (Hungary excluded).
 Diff = Hungary minus the V4 average, in percentage points. Cabinet days as of ${esc(cabinetYears.as_of)}.</p>
 
-<div class="scroll">
-<table>
-<thead><tr><th>Year</th><th>Cabinet</th><th class="num">HU growth (%)</th><th class="num">V4 avg excl. HU (%)</th><th class="num">Diff (pp)</th></tr></thead>
-<tbody>
-${yearRows.join("\n")}
-</tbody>
-</table>
-</div>
+<h2>GDP per capita growth</h2>
+<p class="muted">GDP per capita, PPP (constant 2021 international $), World Bank, vintage ${esc(vintage)}.</p>
+${yearTable(hun)}
 <p class="note">${RECON} Reconstructed input: the year's comparison uses Czech or Slovak GDP per capita for 1990–1992,
 published separately by the World Bank for the Czechoslovak successor states. How those pre-1993 values were constructed
 is undocumented. They are shown, not excluded.</p>
 
-<h2>By cabinet</h2>
+<h2>Real compensation per employee growth, ${esc(compYears)}</h2>
+<p class="muted">Real compensation per employee, total economy, deflated by the private consumption deflator:
+AMECO series RWCDC (index, 2020 = 100), vintage ${esc(vintageOf(hunComp))}. This is compensation per employee, not wages.</p>
+${yearTable(hunComp)}
+<p class="note">Compensation per employee includes employers' social contributions, so changes in the employer contribution
+rate move it, notably from 2017. It is not the same measure as KSH gross real earnings (average gross earnings of full-time
+employees deflated by the consumer price index).</p>
+
+<h2>By cabinet (GDP per capita)</h2>
 <div class="scroll">
 <table>
 <thead><tr><th>Cabinet</th><th>PM</th><th>From</th><th>To</th><th class="num">Average vs V4, same year (t), pp</th><th class="num">Days covered (t)</th><th class="num">Average vs V4, following year (t+1), pp</th><th class="num">Days covered (t+1)</th></tr></thead>
