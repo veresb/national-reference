@@ -1,47 +1,92 @@
 /**
  * Build-time checks for computed statistics (run by `npm run build`).
  *
- * 1. Recomputes growth versus peers from the processed inputs and requires the
- *    committed data/processed/computed/growth_vs_peers.json to match exactly, so a
- *    stale output file fails the build.
- * 2. Known-value check on the arithmetic (below).
+ * 1. Recomputes each computed file from its inputs and requires the committed file
+ *    to match exactly, so a stale output fails the build.
+ * 2. Known-value checks on the arithmetic (below).
  */
 import { readFile } from "node:fs/promises";
-import { GROWTH_VS_PEERS_FILE, computeFromDisk } from "./lib/growth.ts";
+import { join } from "node:path";
+import {
+  CABINET_SUMMARY_FILE,
+  CABINET_YEARS_FILE,
+  summariseCabinets,
+  type CabinetYearsFile,
+} from "./lib/cabinet-summary.ts";
+import { GROWTH_VS_PEERS_FILE, MANUAL_DIR, computeFromDisk } from "./lib/growth.ts";
 
 const failures: string[] = [];
 
-const { results } = await computeFromDisk();
-const expectedFile = JSON.stringify(results, null, 2) + "\n";
-const actualFile = await readFile(GROWTH_VS_PEERS_FILE, "utf-8").catch(() => "");
-if (actualFile !== expectedFile) {
-  failures.push(`${GROWTH_VS_PEERS_FILE} is missing or stale; run npm run compute:growth-vs-peers`);
+async function requireFresh(file: string, expected: unknown, command: string): Promise<void> {
+  const actual = await readFile(file, "utf-8").catch(() => "");
+  if (actual !== JSON.stringify(expected, null, 2) + "\n") {
+    failures.push(`${file} is missing or stale; run ${command}`);
+  } else {
+    console.log(`check: ${file.split("/").pop()} matches a fresh computation OK`);
+  }
 }
+
+function requireClose(label: string, actual: number | null | undefined, expected: number, tolerance: number): void {
+  if (actual === null || actual === undefined) {
+    failures.push(`${label}: no value`);
+  } else if (Math.abs(actual - expected) > tolerance) {
+    failures.push(`${label}: ${actual}, expected ${expected} ± ${tolerance}`);
+  } else {
+    console.log(`check: ${label} = ${actual} (expected ${expected} ± ${tolerance}) OK`);
+  }
+}
+
+// ---- growth vs peers ----------------------------------------------------------
+
+const { results: growth } = await computeFromDisk();
+await requireFresh(GROWTH_VS_PEERS_FILE, growth, "npm run compute:growth-vs-peers");
 
 // Known value: Hungary, 2015, V4 peer group, diff_pp = -0.7439 (tolerance 0.0001).
 // Provenance: computed by hand by the Strategist from the four countries' gdp_pc_ppp
 // values for 2014 and 2015 as stored in the processed files. It checks the
 // arithmetic, not the data; the Coordinator is separately checking those input values
 // against the World Bank website.
-const EXPECTED = { country: "HUN", year: 2015, peer_group: "V4", diff_pp: -0.7439, tolerance: 0.0001 };
-const row = results.find(
-  (r) => r.country === EXPECTED.country && r.year === EXPECTED.year && r.peer_group === EXPECTED.peer_group,
+requireClose(
+  "growth_vs_peers HUN 2015 V4 diff_pp",
+  growth.find((r) => r.country === "HUN" && r.year === 2015 && r.peer_group === "V4")?.diff_pp,
+  -0.7439,
+  0.0001,
 );
-if (!row) {
-  failures.push(`no growth_vs_peers record for ${EXPECTED.country} ${EXPECTED.year} ${EXPECTED.peer_group}`);
-} else if (Math.abs(row.diff_pp - EXPECTED.diff_pp) > EXPECTED.tolerance) {
-  failures.push(
-    `${EXPECTED.country} ${EXPECTED.year} ${EXPECTED.peer_group}: diff_pp ${row.diff_pp}, expected ${EXPECTED.diff_pp} ± ${EXPECTED.tolerance}`,
-  );
-} else {
-  console.log(
-    `check: ${EXPECTED.country} ${EXPECTED.year} ${EXPECTED.peer_group} diff_pp = ${row.diff_pp} ` +
-      `(expected ${EXPECTED.diff_pp} ± ${EXPECTED.tolerance}) OK`,
-  );
-}
+
+// ---- provisional average vs V4 per cabinet --------------------------------------
+
+// Built from the fresh growth results, so a stale growth file cannot hide here.
+const summary = summariseCabinets({
+  cabinetsCsv: await readFile(join(MANUAL_DIR, "cabinets.csv"), "utf-8"),
+  cabinetYears: JSON.parse(await readFile(CABINET_YEARS_FILE, "utf-8")) as CabinetYearsFile,
+  growth,
+});
+await requireFresh(CABINET_SUMMARY_FILE, summary, "npm run compute:cabinet-summary");
+
+// Known value: Bajnai cabinet, provisional average vs V4 = -3.46 (tolerance 0.01).
+// Provenance: computed by hand by the Strategist from the two-decimal values in the
+// growth-vs-peers report (2009: 260 days, -3.79; 2010: 148 days, -2.89). It checks
+// the day-weighting logic, not the underlying data.
+requireClose(
+  "cabinet summary HUN-2009-bajnai provisional_avg_vs_v4",
+  summary.records.find((r) => r.cabinet_key === "HUN-2009-bajnai")?.provisional_avg_vs_v4,
+  -3.46,
+  0.01,
+);
+
+// Known value: Bajnai cabinet, lag 1 ("t+1"), provisional average vs V4 = -2.15
+// (tolerance 0.01). Provenance: computed by hand by the Strategist from the two-decimal
+// diff_pp values in the growth-vs-peers report (days in 2009: 260, weighted by the 2010
+// diff of -2.89; days in 2010: 148, weighted by the 2011 diff of -0.86). It checks the
+// lag logic, not the underlying data.
+requireClose(
+  "cabinet summary HUN-2009-bajnai lag1.provisional_avg_vs_v4",
+  summary.records.find((r) => r.cabinet_key === "HUN-2009-bajnai")?.lag1.provisional_avg_vs_v4,
+  -2.15,
+  0.01,
+);
 
 if (failures.length > 0) {
   console.error(`Computed-data checks failed:\n  ${failures.join("\n  ")}`);
   process.exit(1);
 }
-console.log("check: growth_vs_peers.json matches a fresh computation OK");

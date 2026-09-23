@@ -17,6 +17,7 @@ data/processed/    normalised records
   <ISO3>/<source>.json                 worldbank.json and ameco.json for HUN, CZE, POL, SVK; ksh.json for HUN
   HUN/cabinet_years.json               days in office per cabinet per year (from data/manual/cabinets.csv)
   computed/growth_vs_peers.json        GDP per capita growth versus the peer-group average
+  computed/cabinet_summary_vs_peers.json  provisional average vs V4 per Hungarian cabinet
 ```
 
 Regenerate with `npm run ingest` (or `npm run ingest:worldbank` / `ingest:ameco` / `ingest:ksh`).
@@ -270,3 +271,64 @@ from that result (a stale output). It also checks one known value: Hungary, 2015
 the four countries' `gdp_pc_ppp` values for 2014 and 2015 as stored in the processed files. It
 checks the arithmetic, not the data; the input values are being checked separately against the
 World Bank website.
+
+### `cabinet_summary_vs_peers.json`: provisional average vs V4, per cabinet
+
+> **This is not the GAP statistic.** The cumulative GAP statistic is not yet specified. The
+> "provisional average vs V4" is a descriptive placeholder, used so that the numbers can be
+> looked at by cabinet before the real statistic is designed.
+
+Built by `npm run compute:cabinet-summary` from `processed/HUN/cabinet_years.json` (days) and
+`computed/growth_vs_peers.json` (Hungary's `diff_pp` versus V4). For each cabinet:
+
+```
+provisional average vs V4 = sum over years (days in office that year × diff_pp that year)
+                            / sum of those days
+```
+
+A year with no `diff_pp` (1990, and anything after 2025) contributes nothing, and its days are
+excluded from the denominator.
+
+**Two attribution rules, shown side by side.** Neither is presented as correct:
+- **Same year, "t" (lag 0):** days in office in year y are weighted by `diff_pp` of year y.
+  This assumes a cabinet's record shows in the years it governed.
+- **Following year, "t+1" (lag 1):** days in office in year y are weighted by `diff_pp` of year
+  y+1. This assumes economic policy acts with a lag. Days whose y+1 has no `diff_pp`
+  (currently 2025 onwards) are uncovered and excluded from the denominator.
+
+For cabinets that changed around crisis years, the two rules give materially different numbers.
+
+The file is an object, `as_of` (from `cabinet_years.json`) plus `records`. The top-level
+average fields are lag 0; lag 1 is nested under `lag1`:
+
+| Field | Meaning |
+|---|---|
+| `cabinet_key`, `cabinet_name`, `prime_minister`, `formation_date` | From `data/manual/cabinets.csv` |
+| `end_date` | Day before the next cabinet's formation; `null` while in office |
+| `peer_group` | `V4` |
+| `days_total` | Days in office from 1990-01-01 through `as_of` |
+| `days_covered` | Days in years that have a `diff_pp`; only these are weighted |
+| `provisional_avg_vs_v4` | The weighted average in pp, full precision; `null` if no day is covered (Németh, Magyar) |
+| `years_used` | Years that contributed |
+| `flags` | `["reconstructed"]` if any year used carries that flag |
+| `lag1` | The same average under the t+1 rule: `lag` (1), `days_covered`, `provisional_avg_vs_v4`, `years_used` (years whose days were counted), `diff_years_used` (years whose `diff_pp` was used, i.e. `years_used` + 1), and `flags` (flags of the `diff_pp` values actually used) |
+
+The average is descriptive, not causal: it shows how Hungary's growth compared with the other
+V4 countries while a cabinet was in office, not what the cabinet caused.
+
+**Build check.** `scripts/check-computed.ts` recomputes this file (from a fresh growth
+computation) and fails if the committed file is stale. It also checks one known value: the
+Bajnai cabinet must give −3.46 (tolerance 0.01). The Strategist computed that value by hand
+from the two-decimal figures in the growth-vs-peers report (2009: 260 days, −3.79; 2010:
+148 days, −2.89). It checks the day-weighting logic, not the underlying data. A second known
+value checks the lag: Bajnai under lag 1 must give −2.15 (tolerance 0.01). The Strategist
+computed it by hand from the same two-decimal figures (days in 2009: 260, weighted by the 2010
+diff of −2.89; days in 2010: 148, weighted by the 2011 diff of −0.86). It checks the lag logic,
+not the data.
+
+## Preview page
+
+`npm run preview` writes `preview/hungary.html`: a single self-contained static page with
+Hungary's yearly growth, the V4 average and the difference, the cabinet(s) in office each year,
+and the per-cabinet provisional average under both rules (t and t+1), each with its own days
+covered. `preview/` is generated output and is git-ignored.

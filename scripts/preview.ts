@@ -1,0 +1,155 @@
+/**
+ * Crude preview: one self-contained HTML page of Hungary's GDP per capita growth
+ * vs the V4 average by year, with the cabinet(s) in office. Generated output, not
+ * committed (preview/ is git-ignored).
+ *
+ *   npm run preview   ->  preview/hungary.html
+ */
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
+import { CABINET_SUMMARY_FILE, CABINET_YEARS_FILE, type CabinetSummaryFile, type CabinetYearsFile } from "./lib/cabinet-summary.ts";
+import { GROWTH_VS_PEERS_FILE, type GrowthVsPeers } from "./lib/growth.ts";
+import { ROOT, writeFileAtomic } from "./lib/records.ts";
+
+const OUT = join(ROOT, "preview", "hungary.html");
+const RECON = "†";
+
+function esc(s: string): string {
+  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+/** Two decimals with the sign always shown ("+1.23", "−0.74", "0.00"). */
+function signed(n: number): string {
+  const s = Math.abs(n).toFixed(2);
+  if (s === "0.00") return "0.00";
+  return (n > 0 ? "+" : "−") + s;
+}
+
+function signClass(n: number): string {
+  const s = Math.abs(n).toFixed(2);
+  return s === "0.00" ? "zero" : n > 0 ? "pos" : "neg";
+}
+
+/** "Első Gyurcsány-kormány" -> "Első Gyurcsány" */
+function shortName(name: string): string {
+  return name.replace(/-kormány$/, "");
+}
+
+function numCell(n: number): string {
+  return `<td class="num ${signClass(n)}">${signed(n)}</td>`;
+}
+
+async function main(): Promise<void> {
+  const growth = JSON.parse(await readFile(GROWTH_VS_PEERS_FILE, "utf-8")) as GrowthVsPeers[];
+  const cabinetYears = JSON.parse(await readFile(CABINET_YEARS_FILE, "utf-8")) as CabinetYearsFile;
+  const summary = JSON.parse(await readFile(CABINET_SUMMARY_FILE, "utf-8")) as CabinetSummaryFile;
+
+  const hun = growth.filter((g) => g.country === "HUN" && g.peer_group === "V4").sort((a, b) => a.year - b.year);
+  const vintage = [...new Set(hun.map((g) => g.vintage))].join(", ");
+
+  const yearRows = hun.map((g) => {
+    const cabinets = cabinetYears.records
+      .filter((r) => r.year === g.year)
+      .sort((a, b) => a.from.localeCompare(b.from))
+      .map((r) => shortName(r.cabinet_name))
+      .join(" / ");
+    const recon = g.flags.includes("reconstructed");
+    return `<tr${recon ? ' class="recon"' : ""}>
+  <td>${g.year}${recon ? ` <span class="mark" title="reconstructed input">${RECON}</span>` : ""}</td>
+  <td>${esc(cabinets)}</td>
+  ${numCell(g.own_growth)}
+  ${numCell(g.peer_avg)}
+  ${numCell(g.diff_pp)}
+</tr>`;
+  });
+
+  const avgCell = (avg: number | null, recon: boolean) =>
+    avg === null
+      ? '<td class="num na">—</td>'
+      : `<td class="num ${signClass(avg)}">${signed(avg)}${recon ? ` <span class="mark" title="uses reconstructed input">${RECON}</span>` : ""}</td>`;
+
+  const cabinetRows = summary.records.map((c) => {
+    return `<tr>
+  <td>${esc(shortName(c.cabinet_name))}</td>
+  <td>${esc(c.prime_minister)}</td>
+  <td>${c.formation_date}</td>
+  <td>${c.end_date ?? "in office"}</td>
+  ${avgCell(c.provisional_avg_vs_v4, c.flags.includes("reconstructed"))}
+  <td class="num">${c.days_covered} of ${c.days_total}</td>
+  ${avgCell(c.lag1.provisional_avg_vs_v4, c.lag1.flags.includes("reconstructed"))}
+  <td class="num">${c.lag1.days_covered} of ${c.days_total}</td>
+</tr>`;
+  });
+
+  const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hungary vs V4</title>
+<style>
+  :root { --fg: #1a1a1a; --bg: #fff; --muted: #666; --rule: #ddd; --pos: #1a6b2f; --neg: #a3261c; --band: #f6f6f6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #e6e6e6; --bg: #161616; --muted: #9a9a9a; --rule: #333; --pos: #6fcf86; --neg: #f08a80; --band: #1f1f1f; }
+  }
+  body { font: 14px/1.45 system-ui, sans-serif; color: var(--fg); background: var(--bg); max-width: 900px; margin: 24px auto; padding: 0 16px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 32px 0 8px; }
+  p { margin: 6px 0; }
+  .muted { color: var(--muted); }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  th, td { padding: 4px 8px; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+  th { font-weight: 600; border-bottom: 2px solid var(--rule); }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  tr.recon { background: var(--band); }
+  .pos { color: var(--pos); }
+  .neg { color: var(--neg); }
+  .na { color: var(--muted); }
+  .mark { color: var(--muted); }
+  .note { font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<h1>Hungary: GDP per capita growth vs the V4 average</h1>
+<p class="muted">GDP per capita, PPP (constant 2021 international $), World Bank, vintage ${esc(vintage)}.
+V4 average = unweighted mean growth of Czechia, Poland and Slovakia (Hungary excluded).
+Diff = Hungary minus the V4 average, in percentage points. Cabinet days as of ${esc(cabinetYears.as_of)}.</p>
+
+<div class="scroll">
+<table>
+<thead><tr><th>Year</th><th>Cabinet</th><th class="num">HU growth (%)</th><th class="num">V4 avg excl. HU (%)</th><th class="num">Diff (pp)</th></tr></thead>
+<tbody>
+${yearRows.join("\n")}
+</tbody>
+</table>
+</div>
+<p class="note">${RECON} Reconstructed input: the year's comparison uses Czech or Slovak GDP per capita for 1990–1992,
+published separately by the World Bank for the Czechoslovak successor states. How those pre-1993 values were constructed
+is undocumented. They are shown, not excluded.</p>
+
+<h2>By cabinet</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>Cabinet</th><th>PM</th><th>From</th><th>To</th><th class="num">Average vs V4, same year (t), pp</th><th class="num">Days covered (t)</th><th class="num">Average vs V4, following year (t+1), pp</th><th class="num">Days covered (t+1)</th></tr></thead>
+<tbody>
+${cabinetRows.join("\n")}
+</tbody>
+</table>
+</div>
+<p class="note">The same-year rule (t) assumes a cabinet's record is best reflected in the years it governed: each day in
+office in a year is weighted by that year's Diff. The following-year rule (t+1) assumes policy works with a lag: each day in
+office in a year is weighted by the next year's Diff. Neither rule is presented as the correct one; both are shown side by side.</p>
+<p class="note">Both columns are provisional averages vs V4: day-weighted means of the yearly Diff, counting only days whose
+Diff year (1991–2025) has a value; "Days covered" is those days out of the cabinet's days since 1990-01-01. They are descriptive,
+not causal: they say how Hungary's growth compared with its neighbours' around a cabinet's time in office, not what the cabinet
+caused. They are not the final cumulative statistic, which is not yet specified. ${RECON} marks averages that use a
+reconstructed year.</p>
+</body>
+</html>
+`;
+  await writeFileAtomic(OUT, html);
+  console.log(`Wrote ${OUT}`);
+}
+
+await main();

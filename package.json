@@ -10,7 +10,9 @@
     "ingest:ksh": "tsx scripts/ingest-ksh.ts",
     "ingest": "npm run ingest:worldbank && npm run ingest:ameco && npm run ingest:ksh",
     "build:cabinet-years": "tsx scripts/build-cabinet-years.ts",
-    "compute:growth-vs-peers": "tsx scripts/compute-growth-vs-peers.ts"
+    "compute:growth-vs-peers": "tsx scripts/compute-growth-vs-peers.ts",
+    "compute:cabinet-summary": "tsx scripts/compute-cabinet-summary.ts",
+    "preview": "tsx scripts/preview.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.2",
