@@ -2,8 +2,8 @@
 
 ```
 data/raw/          unmodified source payloads, exactly as downloaded
-  worldbank/       HUN_<series>.json   one World Bank v2 API response per series
-  ameco/           ameco7.zip          AMECO bulk archive, chapter 7 (contains AMECO7.TXT)
+  worldbank/       <ISO3>_<series>.json  one World Bank v2 API response per country and series
+  ameco/           ameco7.zip          AMECO bulk archive, chapter 7 (contains AMECO7.TXT; all countries)
                    AMECO7.TXT          extracted from ameco7.zip, byte-for-byte; refreshed with it
   ksh/             mun0191.csv         KSH STADAT table 20.1.1.63, CSV export (ISO-8859-2)
                    mun0191.html        the table's web page, kept for its "last updated" date
@@ -12,19 +12,32 @@ data/raw/          unmodified source payloads, exactly as downloaded
 data/manual/       hand-maintained, reviewed by hand; not produced by any script
   cabinets.csv                         Hungarian cabinets in office since 1990, with formation-date provenance
 data/processed/    normalised records
-  <ISO3>/<source>.json                 e.g. HUN/worldbank.json, HUN/ameco.json, HUN/ksh.json
+  <ISO3>/<source>.json                 worldbank.json and ameco.json for HUN, CZE, POL, SVK; ksh.json for HUN
   HUN/cabinet_years.json               days in office per cabinet per year (from data/manual/cabinets.csv)
 ```
 
 Regenerate with `npm run ingest` (or `npm run ingest:worldbank` / `ingest:ameco` / `ingest:ksh`).
-Each script replaces its own raw files and its own processed file and touches nothing else.
+Each script replaces its own raw files and its own processed files and touches nothing else.
+
+The World Bank and AMECO ingests take ISO3 country codes as arguments and default to the V4
+(HUN, CZE, POL, SVK): `npm run ingest:worldbank -- CZE POL` ingests only those two. They write
+one processed file per country. World Bank raw files are also per country. AMECO has one raw
+archive covering all countries, which is shared. The KSH ingest is Hungary-only, since KSH is
+a national source.
+
+Every country's series is ingested exactly as the source provides it. In particular, the World
+Bank's pre-1993 values for Czechia and Slovakia (GDP per capita from 1990; fertility and life
+expectancy from 1960) are kept. The World Bank publishes no note on how they were constructed.
+Flagging them is left to the computed layer.
 
 ## Processed files
 
 There is one file per (country, source), and each file is written by exactly one ingest
 script. Two sources can therefore supply the same indicator without one overwriting the
 other, and re-running an ingest replaces its whole file, so no stale records are left behind.
-Consumers should glob `processed/<ISO3>/*.json` and concatenate.
+Consumers should read the source files (`processed/<ISO3>/{worldbank,ameco,ksh}.json`) and
+concatenate them. `cabinet_years.json` sits in the same directory but is not a record file (see
+below).
 
 Each file is a JSON array of records sorted by indicator, source, source_series and year.
 

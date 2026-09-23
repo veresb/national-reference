@@ -1,13 +1,15 @@
 /**
- * World Bank WDI ingest: fetches each series for one country, saves the raw
- * response unmodified, and writes normalised records.
+ * World Bank WDI ingest: fetches each series for each country, saves the raw
+ * responses unmodified, and writes normalised records, one file per country.
  *
- *   npm run ingest:worldbank
+ *   npm run ingest:worldbank              # the V4: HUN CZE POL SVK
+ *   npm run ingest:worldbank -- CZE POL   # a subset
  */
 import { join } from "node:path";
 import {
   PROCESSED_DIR,
   RAW_DIR,
+  countriesFromArgs,
   fetchOk,
   summarise,
   writeFileAtomic,
@@ -15,8 +17,6 @@ import {
   type IndicatorKey,
   type ObservationRecord,
 } from "./lib/records.ts";
-
-const COUNTRY = "HUN";
 
 const SERIES: { code: string; indicator: IndicatorKey }[] = [
   { code: "NY.GDP.PCAP.PP.KD", indicator: "gdp_pc_ppp" },
@@ -49,8 +49,8 @@ interface WbErrorBody {
 }
 
 // No date filter: take every year the API returns.
-function seriesUrl(code: string): string {
-  return `https://api.worldbank.org/v2/country/${COUNTRY}/indicator/${code}?format=json&per_page=1000`;
+function seriesUrl(country: string, code: string): string {
+  return `https://api.worldbank.org/v2/country/${country}/indicator/${code}?format=json&per_page=1000`;
 }
 
 /**
@@ -90,7 +90,13 @@ function deriveUnit(row: WbRow): string {
   return m[1].trim();
 }
 
-function normalise(code: string, indicator: IndicatorKey, header: WbHeader, rows: WbRow[]): ObservationRecord[] {
+function normalise(
+  country: string,
+  code: string,
+  indicator: IndicatorKey,
+  header: WbHeader,
+  rows: WbRow[],
+): ObservationRecord[] {
   const vintage = header.lastupdated;
   if (!vintage) throw new Error(`World Bank ${code}: header has no lastupdated`);
 
@@ -98,12 +104,12 @@ function normalise(code: string, indicator: IndicatorKey, header: WbHeader, rows
   // Rows arrive newest-first; order is irrelevant here because writeRecords sorts.
   for (const row of rows) {
     if (row.indicator.id !== code) throw new Error(`World Bank ${code}: row for ${row.indicator.id}`);
-    if (row.countryiso3code !== COUNTRY) throw new Error(`World Bank ${code}: row for ${row.countryiso3code}`);
+    if (row.countryiso3code !== country) throw new Error(`World Bank ${country} ${code}: row for ${row.countryiso3code}`);
     if (!/^\d{4}$/.test(row.date)) throw new Error(`World Bank ${code}: non-annual date "${row.date}"`);
     if (row.value === null) continue; // missing: omit, never write 0
 
     records.push({
-      country: COUNTRY,
+      country,
       indicator,
       year: Number(row.date),
       value: row.value,
@@ -118,23 +124,28 @@ function normalise(code: string, indicator: IndicatorKey, header: WbHeader, rows
 }
 
 async function main(): Promise<void> {
-  // Fetch and validate everything before writing anything, so a failure part-way
-  // leaves the previous raw and processed files consistent with each other.
-  const fetched: { code: string; text: string; records: ObservationRecord[] }[] = [];
-  for (const { code, indicator } of SERIES) {
-    const text = await (await fetchOk(seriesUrl(code))).text();
-    const { header, rows } = parseEnvelope(text, code);
-    fetched.push({ code, text, records: normalise(code, indicator, header, rows) });
+  const countries = countriesFromArgs(process.argv.slice(2));
+
+  // Fetch and validate everything, for every country, before writing anything, so a
+  // failure part-way leaves the previous raw and processed files consistent.
+  const fetched: { country: string; code: string; text: string; records: ObservationRecord[] }[] = [];
+  for (const country of countries) {
+    for (const { code, indicator } of SERIES) {
+      const text = await (await fetchOk(seriesUrl(country, code))).text();
+      const { header, rows } = parseEnvelope(text, `${country} ${code}`);
+      fetched.push({ country, code, text, records: normalise(country, code, indicator, header, rows) });
+    }
   }
 
-  for (const { code, text } of fetched) {
-    await writeFileAtomic(join(RAW_DIR, "worldbank", `${COUNTRY}_${code}.json`), text);
+  for (const { country, code, text } of fetched) {
+    await writeFileAtomic(join(RAW_DIR, "worldbank", `${country}_${code}.json`), text);
   }
-  const records = fetched.flatMap((f) => f.records);
-  const out = join(PROCESSED_DIR, COUNTRY, "worldbank.json");
-  await writeRecords(out, records);
-
-  console.log(`Wrote ${records.length} records to ${out}\n${summarise(records)}`);
+  for (const country of countries) {
+    const records = fetched.filter((f) => f.country === country).flatMap((f) => f.records);
+    const out = join(PROCESSED_DIR, country, "worldbank.json");
+    await writeRecords(out, records);
+    console.log(`Wrote ${records.length} records to ${out}\n${summarise(records)}`);
+  }
 }
 
 await main();

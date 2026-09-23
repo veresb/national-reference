@@ -6,6 +6,18 @@ export const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 export const RAW_DIR = join(ROOT, "data", "raw");
 export const PROCESSED_DIR = join(ROOT, "data", "processed");
 
+/** Default country set for the multi-country ingests: the V4. */
+export const V4_COUNTRIES = ["HUN", "CZE", "POL", "SVK"] as const;
+
+/** ISO3 codes from the command line (e.g. `-- CZE POL`), or the V4 if none are given. */
+export function countriesFromArgs(argv: string[]): string[] {
+  const codes = argv.length > 0 ? argv.map((a) => a.toUpperCase()) : [...V4_COUNTRIES];
+  for (const c of codes) {
+    if (!/^[A-Z]{3}$/.test(c)) throw new Error(`Not an ISO3 country code: "${c}"`);
+  }
+  return [...new Set(codes)];
+}
+
 /** Our own stable indicator keys, independent of any source's series codes. */
 export type IndicatorKey =
   | "gdp_pc_ppp"
