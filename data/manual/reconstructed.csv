@@ -1,0 +1,3 @@
+country,indicator,source,year_from,year_to,reason
+CZE,gdp_pc_ppp,worldbank,1990,1992,pre-1993 values published separately by the World Bank for the Czechoslovak successor states; construction method undocumented
+SVK,gdp_pc_ppp,worldbank,1990,1992,pre-1993 values published separately by the World Bank for the Czechoslovak successor states; construction method undocumented

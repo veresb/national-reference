@@ -1,0 +1,2406 @@
+[
+  {
+    "country": "CZE",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -11.402506025443381,
+    "peer_avg": -11.290598798299719,
+    "diff_pp": -0.11190722714366252,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -0.6082136296194807,
+    "peer_avg": -2.525645449982839,
+    "diff_pp": 1.9174318203633582,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -0.04205310808927942,
+    "peer_avg": 1.5083700373813198,
+    "diff_pp": -1.5504231454705992,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.87214353749472,
+    "peer_avg": 4.648956747259374,
+    "diff_pp": -1.7768132097646534,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 6.2865546187270915,
+    "peer_avg": 4.982802720943572,
+    "diff_pp": 1.3037518977835196,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.289887594421238,
+    "peer_avg": 4.060571328422924,
+    "diff_pp": 0.2293162659983139,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -0.48866001797580605,
+    "peer_avg": 4.922039733448684,
+    "diff_pp": -5.41069975142449,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -0.29873321076271386,
+    "peer_avg": 4.120394251248727,
+    "diff_pp": -4.41912746201144,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.4819978336992001,
+    "peer_avg": 2.503857584216895,
+    "diff_pp": -1.0218597505176947,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.302739522728438,
+    "peer_avg": 3.7872436573012167,
+    "diff_pp": 0.5154958654272215,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.30462712952877,
+    "peer_avg": 2.8921238871976023,
+    "diff_pp": 0.41250324233116764,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.7094695893479006,
+    "peer_avg": 3.8107780629814236,
+    "diff_pp": -2.101308473633523,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.3304063736189438,
+    "peer_avg": 4.251974868717216,
+    "diff_pp": -0.9215684950982723,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.704468200996614,
+    "peer_avg": 5.253025805323734,
+    "diff_pp": -0.5485576043271196,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 6.2279862821613685,
+    "peer_avg": 4.76287434772172,
+    "diff_pp": 1.4651119344396486,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 6.334832682242197,
+    "peer_avg": 6.428669669273593,
+    "diff_pp": -0.09383698703139576,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.875046702443386,
+    "peer_avg": 6.030881272970372,
+    "diff_pp": -1.1558345705269852,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.7647087292548713,
+    "peer_avg": 3.6043421865305327,
+    "diff_pp": -1.8396334572756614,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -5.339173998962988,
+    "peer_avg": -3.2270482351590357,
+    "diff_pp": -2.112125763803952,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.4158294888393606,
+    "peer_avg": 3.817251197455033,
+    "diff_pp": -1.4014217086156724,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.5621861911313317,
+    "peer_avg": 3.2783540513321214,
+    "diff_pp": -1.7161678602007897,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -0.9094183876442674,
+    "peer_avg": 0.6932805229219463,
+    "diff_pp": -1.6026989105662137,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -0.07496299462061984,
+    "peer_avg": 1.2881976365390162,
+    "diff_pp": -1.363160631159636,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.1376275531888256,
+    "peer_avg": 3.787398839375681,
+    "diff_pp": -1.6497712861868554,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.752624064360256,
+    "peer_avg": 4.537155441700369,
+    "diff_pp": 0.21546862265988675,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.3840542545404686,
+    "peer_avg": 2.576478426665433,
+    "diff_pp": -0.19242417212496443,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.894550195120018,
+    "peer_avg": 4.110662733419564,
+    "diff_pp": 0.7838874617004539,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.486987700676191,
+    "peer_avg": 5.3285399294529325,
+    "diff_pp": -2.8415522287767416,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.1587480285197866,
+    "peer_avg": 3.984118704963224,
+    "diff_pp": -0.8253706764434372,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -5.534919698201534,
+    "peer_avg": -2.5425126248175127,
+    "diff_pp": -2.9924070733840216,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.931069689372559,
+    "peer_avg": 7.338238828269161,
+    "diff_pp": -1.4071691388966023,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.2440947319029005,
+    "peer_avg": 3.6588197925770722,
+    "diff_pp": -2.4147250606741717,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -1.719858694782772,
+    "peer_avg": 0.7133174058268595,
+    "diff_pp": -2.4331761006096317,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 0.8707629958599528,
+    "peer_avg": 2.147425375344292,
+    "diff_pp": -1.276662379484339,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.7514832053521454,
+    "peer_avg": 1.9664086598438102,
+    "diff_pp": 0.7850745455083352,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -11.887046598693829,
+    "peer_avg": -11.129085273882902,
+    "diff_pp": -0.7579613248109265,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -3.0262355531472607,
+    "peer_avg": -1.7196381421402454,
+    "diff_pp": -1.3065974110070153,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -0.4626652222310623,
+    "peer_avg": 1.6485740754285807,
+    "diff_pp": -2.111239297659643,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.0881683063400445,
+    "peer_avg": 4.576948490977599,
+    "diff_pp": -1.4887801846375543,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.630917597173842,
+    "peer_avg": 6.534681728127989,
+    "diff_pp": -4.903764130954147,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 0.2733274892910531,
+    "peer_avg": 5.399424696799652,
+    "diff_pp": -5.126097207508599,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.185546317139787,
+    "peer_avg": 3.697304288410153,
+    "diff_pp": -0.5117579712703662,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.090022567171592,
+    "peer_avg": 2.6574756586039583,
+    "diff_pp": 1.4325469085676334,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.378474267794096,
+    "peer_avg": 1.87169877285193,
+    "diff_pp": 1.506775494942166,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.680946506329664,
+    "peer_avg": 3.661174662767474,
+    "diff_pp": 1.0197718435621899,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.300996767649856,
+    "peer_avg": 2.5600006744905737,
+    "diff_pp": 1.7409960931592825,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.028710607868803,
+    "peer_avg": 2.704364390141123,
+    "diff_pp": 2.3243462177276797,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.236919635125402,
+    "peer_avg": 3.9498037815483964,
+    "diff_pp": 0.287115853577006,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.195812589673898,
+    "peer_avg": 5.089244342431306,
+    "diff_pp": 0.10656824724259195,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.507920786498887,
+    "peer_avg": 5.336229512942547,
+    "diff_pp": -0.8283087264436606,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.095899964783611,
+    "peer_avg": 7.174980575093123,
+    "diff_pp": -3.0790806103095116,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 0.4879048177151013,
+    "peer_avg": 7.493261901213134,
+    "diff_pp": -7.0053570834980325,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.1704288438735277,
+    "peer_avg": 3.8024354816576476,
+    "diff_pp": -2.63200663778412,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -6.595586427535583,
+    "peer_avg": -2.808244092301504,
+    "diff_pp": -3.787342335234079,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.2966366075501057,
+    "peer_avg": 4.190315491218118,
+    "diff_pp": -2.893678883668012,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.205910344746065,
+    "peer_avg": 3.0637793334605443,
+    "diff_pp": -0.8578689887144795,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -0.8286465158765965,
+    "peer_avg": 0.666356565666056,
+    "diff_pp": -1.4950030815426527,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.5243930527024894,
+    "peer_avg": 0.4217456207646464,
+    "diff_pp": 2.102647431937843,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.755551698356308,
+    "peer_avg": 2.9147574576531867,
+    "diff_pp": 1.8407942407031217,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.033108739295854,
+    "peer_avg": 4.776993883388503,
+    "diff_pp": -0.7438851440926486,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.8374903978985566,
+    "peer_avg": 2.4253330455460707,
+    "diff_pp": 0.41215735235248596,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.477435682096043,
+    "peer_avg": 4.249700904427556,
+    "diff_pp": 0.22773477766848682,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.821463618036948,
+    "peer_avg": 4.2170479569993455,
+    "diff_pp": 1.6044156610376028,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.208764134307642,
+    "peer_avg": 3.300780003033939,
+    "diff_pp": 1.907984131273703,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -4.097307380338233,
+    "peer_avg": -3.021716730771947,
+    "diff_pp": -1.0755906495662857,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 7.6625317535376825,
+    "peer_avg": 6.761084806880787,
+    "diff_pp": 0.9014469466568951,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.432771156457194,
+    "peer_avg": 2.595927651058975,
+    "diff_pp": 1.8368435053982188,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -0.68384586784771,
+    "peer_avg": 0.36797979684850546,
+    "diff_pp": -1.0518256646962154,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.0263093874985918,
+    "peer_avg": 2.095576578131412,
+    "diff_pp": -1.0692671906328202,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.014654404835258,
+    "peer_avg": 2.5453515933494395,
+    "diff_pp": -1.5306971885141816,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -7.344790996172456,
+    "peer_avg": -12.64317047472336,
+    "diff_pp": 5.298379478550904,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.201065853347073,
+    "peer_avg": -3.4620719443050234,
+    "diff_pp": 5.663137797652096,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.474682759541148,
+    "peer_avg": 0.3361247481711775,
+    "diff_pp": 3.1385580113699705,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.070855522545026,
+    "peer_avg": 3.9160527522426047,
+    "diff_pp": 1.154802770302421,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 7.783275672681089,
+    "peer_avg": 4.483895702958907,
+    "diff_pp": 3.2993799697221826,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 6.013198116000584,
+    "peer_avg": 3.486134487896475,
+    "diff_pp": 2.5270636281041092,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 6.289311514500806,
+    "peer_avg": 2.662715889289813,
+    "diff_pp": 3.626595625210993,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.584212343711758,
+    "peer_avg": 2.4927457330905693,
+    "diff_pp": 2.0914666106211883,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.707878067334326,
+    "peer_avg": 1.4285641730051868,
+    "diff_pp": 3.279313894329139,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.755022676619537,
+    "peer_avg": 3.3031492726708507,
+    "diff_pp": 2.451873403948686,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.2616759759541685,
+    "peer_avg": 3.573107605055803,
+    "diff_pp": -2.3114316291016346,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.948404862820663,
+    "peer_avg": 3.731132971823836,
+    "diff_pp": -1.7827281090031732,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.5932654765116423,
+    "peer_avg": 4.164355167752983,
+    "diff_pp": -0.5710896912413403,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.152304956576814,
+    "peer_avg": 5.103746886797,
+    "diff_pp": 0.048558069779813806,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.3062147715209322,
+    "peer_avg": 5.736798184601866,
+    "diff_pp": -2.4305834130809334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 6.269429323513798,
+    "peer_avg": 6.450470788849728,
+    "diff_pp": -0.18104146533593024,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 6.818439881045912,
+    "peer_avg": 5.383083546769529,
+    "diff_pp": 1.435356334276383,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.369536452220135,
+    "peer_avg": 2.7360662788754446,
+    "diff_pp": 1.6334701733446906,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.545616824738861,
+    "peer_avg": -5.855311843059653,
+    "diff_pp": 8.400928667798514,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.464008538678587,
+    "peer_avg": 3.467858180841958,
+    "diff_pp": -0.0038496421633711364,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.198882223234014,
+    "peer_avg": 2.0661220406312277,
+    "diff_pp": 3.132760182602786,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.512024367046516,
+    "peer_avg": -0.11386706197498153,
+    "diff_pp": 1.6258914290214976,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 0.7450319772714264,
+    "peer_avg": 1.0148659792416674,
+    "diff_pp": -0.269834001970241,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.998318321245975,
+    "peer_avg": 3.167168583356631,
+    "diff_pp": 0.8311497378893438,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.501384676349196,
+    "peer_avg": 4.620901904370722,
+    "diff_pp": -0.1195172280215262,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.075475282523854,
+    "peer_avg": 2.3460047506709714,
+    "diff_pp": 0.7294705318528827,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.1393354217255105,
+    "peer_avg": 4.0290676578844,
+    "diff_pp": 1.1102677638411107,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 6.246071105400275,
+    "peer_avg": 4.075512127878238,
+    "diff_pp": 2.1705589775220373,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.606007273410961,
+    "peer_avg": 3.5016989566661656,
+    "diff_pp": 1.1043083167447958,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -0.8612020023789246,
+    "peer_avg": -4.100418523425049,
+    "diff_pp": 3.239216521046125,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 8.471717999834016,
+    "peer_avg": 6.491356058115342,
+    "diff_pp": 1.980361941718674,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.71227597447308,
+    "peer_avg": 2.1694260450536795,
+    "diff_pp": 3.5428499294194005,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 0.6168531013366785,
+    "peer_avg": -0.06558652621295735,
+    "diff_pp": 0.6824396275496358,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.3894742290127677,
+    "peer_avg": 1.3078549642933535,
+    "diff_pp": 2.0816192647194143,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.923422778116814,
+    "peer_avg": 1.5757621355889206,
+    "diff_pp": 2.3476606425278934,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -14.63995880003287,
+    "peer_avg": -10.211447873436555,
+    "diff_pp": -4.428510926596315,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -6.751766650148328,
+    "peer_avg": -0.4777944431398895,
+    "diff_pp": -6.2739722070084385,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.5130925748338742,
+    "peer_avg": 0.9899881430736021,
+    "diff_pp": 0.5231044317602721,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [
+      "reconstructed"
+    ],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.78784641289305,
+    "peer_avg": 3.6770557887932633,
+    "diff_pp": 2.1107906240997862,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.534214892975786,
+    "peer_avg": 5.233582629527341,
+    "diff_pp": 0.3006322634484455,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.895188379977134,
+    "peer_avg": 3.525471066570958,
+    "diff_pp": 2.369717313406176,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.291261368705458,
+    "peer_avg": 2.9953992712215958,
+    "diff_pp": 2.295862097483862,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.686947842862831,
+    "peer_avg": 2.7918339000402117,
+    "diff_pp": 0.8951139428226194,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -0.5747795824777358,
+    "peer_avg": 3.1894500562758736,
+    "diff_pp": -3.7642296387536094,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 0.9257617889544489,
+    "peer_avg": 4.912902901892546,
+    "diff_pp": -3.9871411129380974,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.113698917988783,
+    "peer_avg": 2.9557666243775977,
+    "diff_pp": 0.15793229361118533,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.455218718254805,
+    "peer_avg": 2.8955283533457887,
+    "diff_pp": 1.5596903649090166,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 4.925739494514603,
+    "peer_avg": 3.720197161751996,
+    "diff_pp": 1.2055423327626067,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.410959869720489,
+    "peer_avg": 5.017528582415776,
+    "diff_pp": 0.393431287304713,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 6.474487485145342,
+    "peer_avg": 4.680707280060396,
+    "diff_pp": 1.7937802050849454,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 8.920679719523372,
+    "peer_avg": 5.5667206568465355,
+    "diff_pp": 3.3539590626768367,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 10.786299120150101,
+    "peer_avg": 4.060463800401467,
+    "diff_pp": 6.725835319748634,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.273061263497936,
+    "peer_avg": 2.4348913417828446,
+    "diff_pp": 2.838169921715091,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -5.631175102680386,
+    "peer_avg": -3.1297145339199033,
+    "diff_pp": -2.5014605687604825,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 6.691108446136407,
+    "peer_avg": 2.392158211689351,
+    "diff_pp": 4.298950234447055,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.430269586016287,
+    "peer_avg": 2.988992919703803,
+    "diff_pp": -0.5587233336875159,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.3964637175959194,
+    "peer_avg": -0.07534684549144928,
+    "diff_pp": 1.4718105630873686,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 0.5951678796431326,
+    "peer_avg": 1.0648206784510987,
+    "diff_pp": -0.4696527988079662,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.60832649852476,
+    "peer_avg": 3.63049919093037,
+    "diff_pp": -1.02217269240561,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.076972909456057,
+    "peer_avg": 4.429039160001769,
+    "diff_pp": 0.647933749454288,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 1.8164695995738889,
+    "peer_avg": 2.765673311654293,
+    "diff_pp": -0.9492037120804042,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.715217096437139,
+    "peer_avg": 4.8371070996471905,
+    "diff_pp": -2.1218900032100514,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 3.9180850649215726,
+    "peer_avg": 4.851507474704472,
+    "diff_pp": -0.9334224097828994,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.1375847071710696,
+    "peer_avg": 4.324506478746129,
+    "diff_pp": -2.1869217715750597,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": -2.6690284917353813,
+    "peer_avg": -3.4978096936395637,
+    "diff_pp": 0.8287812019041825,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 5.880466731435785,
+    "peer_avg": 7.355106480914753,
+    "diff_pp": -1.4746397494789676,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 0.8314122468009444,
+    "peer_avg": 3.7963806209443915,
+    "diff_pp": -2.964968374143447,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.20694498399161,
+    "peer_avg": -0.5956171537646012,
+    "diff_pp": 2.8025621377562113,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 2.026492509521516,
+    "peer_avg": 1.7621822041237707,
+    "diff_pp": 0.26431030539774514,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "own_growth": 0.9611487965793586,
+    "peer_avg": 2.5631867961014057,
+    "diff_pp": -1.602037999522047,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  }
+]
