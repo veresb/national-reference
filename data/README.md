@@ -222,6 +222,11 @@ formed before 1998 therefore cannot reach the `official` tier.
   signing. `formation_date` is the signing date, which is also the date in the decision number
   and the issue date. This applies to 2006, 2009 and 2010.
 
+**English names** are for display on the site; no computed file uses them.
+- `display_name_en`: the compact form, the PM's surname plus a Roman numeral when the PM led more
+  than one cabinet, with diacritics kept (`Horn`, `Orbán V`, `Gyurcsány II`).
+- `full_name_en`: the full form (`Horn Government`, `Fifth Orbán Government`).
+
 **`cabinet_note`** is free text describing the cabinet itself. It is currently set only on
 the Németh cabinet: `pre-election transitional cabinet`.
 

@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+:root {
+  --fg: #1a1a1a;
+  --bg: #ffffff;
+  --muted: #666666;
+  --rule: #dddddd;
+  --head: #f2f2f2;
+  --band: #fafafa;
+  --pos: #1a6b2f;
+  --neg: #a3261c;
+  --accent: #1f4e79;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #e6e6e6;
+    --bg: #161616;
+    --muted: #9a9a9a;
+    --rule: #333333;
+    --head: #222222;
+    --band: #1c1c1c;
+    --pos: #6fcf86;
+    --neg: #f08a80;
+    --accent: #8cb8e6;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+/* Dense statistics tables, in the style of a sports-reference table. */
+.stats {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+  width: 100%;
+}
+.stats th,
+.stats td {
+  padding: 3px 7px;
+  border-bottom: 1px solid var(--rule);
+  white-space: nowrap;
+  text-align: left;
+  background: var(--bg);
+}
+.stats thead th {
+  background: var(--head);
+  font-weight: 600;
+  border-bottom: 2px solid var(--rule);
+  vertical-align: bottom;
+}
+.stats tbody tr:nth-child(even) td,
+.stats tbody tr:nth-child(even) th {
+  background: var(--band);
+}
+.stats .num {
+  text-align: right;
+}
+.stats .sticky-col {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  border-right: 1px solid var(--rule);
+}
+.stats thead .sticky-col {
+  z-index: 2;
+}
+.pos { color: var(--pos); }
+.neg { color: var(--neg); }
+.na, .mark { color: var(--muted); }
+.unq { font-style: italic; }

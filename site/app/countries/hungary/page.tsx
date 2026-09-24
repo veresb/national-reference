@@ -1,0 +1,86 @@
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { EconomyTab } from "../../../components/EconomyTab.tsx";
+import { Tabs } from "../../../components/Tabs.tsx";
+import { cabinetYears, cabinets, gdpVsPeers, peerGroupsOf, vintages } from "../../../lib/data.ts";
+import { COUNTRY_NAMES, SOURCE_NAMES, fixed2, longDate } from "../../../lib/format.ts";
+
+const COUNTRY = "HUN";
+const PEER_GROUP = "V4";
+
+export const metadata: Metadata = {
+  title: "Hungary",
+  description: "Hungary compared with the other Visegrád countries: GDP per capita growth and level, by year and by cabinet.",
+};
+
+function ComingSoon() {
+  return <p className="text-sm text-[var(--muted)]">Coming soon.</p>;
+}
+
+export default function HungaryPage() {
+  const cabs = cabinets();
+  const years = cabinetYears(COUNTRY);
+  const groups = peerGroupsOf(COUNTRY);
+  const group = groups.find((g) => g.key === PEER_GROUP);
+  if (!group) throw new Error(`${COUNTRY} is not in peer group ${PEER_GROUP}`);
+  const gdp = gdpVsPeers(COUNTRY, PEER_GROUP);
+
+  const current = gdp.growthByCabinet.records.find((c) => c.end_date === null);
+  const currentCabinet = current ? cabs.get(current.cabinet_key) : undefined;
+  if (!currentCabinet) throw new Error("No cabinet in office");
+  const latestLevel = gdp.level[gdp.level.length - 1];
+  if (!latestLevel) throw new Error("No GDP per capita level index");
+
+  const facts: [string, ReactNode][] = [
+    [
+      "Peer groups",
+      groups.map((g) => `${g.key} (${g.members.map((m) => COUNTRY_NAMES[m] ?? m).join(", ")})`).join("; "),
+    ],
+    [
+      "Current cabinet",
+      <span key="c" title={currentCabinet.fullName}>
+        {currentCabinet.displayName}, formed {longDate(currentCabinet.formationDate)}
+      </span>,
+    ],
+    [
+      `GDP per capita level vs ${PEER_GROUP}`,
+      <span key="l" data-cell="header-level">
+        {fixed2(latestLevel.index)} in {latestLevel.year} ({PEER_GROUP} excl. Hungary = 100)
+      </span>,
+    ],
+    [
+      "Data vintages",
+      vintages(COUNTRY)
+        .map((v) => `${SOURCE_NAMES[v.source] ?? v.source} ${v.vintages.map(longDate).join(", ")}`)
+        .join(" · "),
+    ],
+  ];
+
+  return (
+    <div>
+      <div className="mb-5 rounded border border-[var(--rule)] bg-[var(--band)] px-4 py-3">
+        <h1 className="mb-2 text-2xl font-bold">Hungary</h1>
+        <dl className="grid grid-cols-[max-content_1fr] gap-x-4 gap-y-0.5 text-sm">
+          {facts.map(([k, v]) => (
+            <div key={k} className="contents">
+              <dt className="font-semibold">{k}</dt>
+              <dd>{v}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+      <Tabs
+        tabs={[
+          {
+            id: "economy",
+            label: "Economy",
+            content: <EconomyTab data={gdp} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />,
+          },
+          { id: "labour", label: "Labour", content: <ComingSoon /> },
+          { id: "demography", label: "Demography", content: <ComingSoon /> },
+          { id: "cabinets", label: "Cabinets", content: <ComingSoon /> },
+        ]}
+      />
+    </div>
+  );
+}

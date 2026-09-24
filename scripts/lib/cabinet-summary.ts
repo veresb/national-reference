@@ -29,19 +29,14 @@ import {
   type LevelVsPeers,
   type PeerStat,
 } from "./vs-peers.ts";
+import { QUALIFYING_DAYS } from "./qualification.ts";
 import { PROCESSED_DIR } from "./records.ts";
 
 /** Cabinets are Hungarian; the statistic (and its peer group) comes from PEER_STATS. */
 export const COUNTRY = "HUN";
 export { CABINET_SUMMARY_FILE };
 export const CABINET_YEARS_FILE = join(PROCESSED_DIR, COUNTRY, "cabinet_years.json");
-
-/**
- * Minimum days covered for an average to be "qualified", like the minimum plate
- * appearances baseball-reference requires before ranking a rate stat. Unqualified
- * averages are still computed and stored; they are just not comparable with full terms.
- */
-export const QUALIFYING_DAYS = 365;
+export { QUALIFYING_DAYS };
 
 export interface CabinetYear {
   country: string;
