@@ -295,7 +295,9 @@ the same country and year, as `numerator / denominator`, with a `justification`.
 footnotes only the inputs, not the derived series, so a note on an input also applies to the
 derived value. Every computed statistic that uses a derived series therefore inherits the notes
 of its inputs' records for the same country-year (and for the year before in growth
-statistics), in `notes_inherited`, alongside the record's own notes. It changes no values.
+statistics), in `notes_inherited`, alongside the record's own notes. Those entries carry
+`via`, the input indicator the note is on (e.g. `"via": "population"`), so a note is never
+attributed to the derived series itself. It changes no values.
 
 | indicator | source | numerator | denominator | justification |
 |---|---|---|---|---|
@@ -358,7 +360,7 @@ Built from the processed files of the peer group's members, `peer_groups.csv` an
 | `diff_pp` | `own_growth - peer_avg`, in percentage points |
 | `peers_used` | The members averaged in `peer_avg` |
 | `flags` | `["reconstructed"]` if the country's own growth or any peer growth used touches a year listed in `reconstructed.csv` for this indicator and source (either year of a growth rate counts); otherwise `[]` |
-| `notes_inherited` | Optional. The source note codes of every input value used (own and peers, both the year and the year before), as a list of `{ "country", "codes" }`, one entry per country that has any. Absent (never empty) when no input carries a note. GDP per capita records inherit the notes on population and GDP (see `derived_series.csv`); AMECO inputs carry no notes. |
+| `notes_inherited` | Optional. The source note codes of every input value used (own and peers, both the year and the year before), as a list of `{ "country", "codes", "via"? }`, one entry per country and `via`, codes sorted. `via` names the input indicator the notes are on when it is not the statistic's own (e.g. `population` for GDP per capita, see `derived_series.csv`); it is omitted for notes on the statistic's own indicator. Absent (never empty) when no input carries a note. AMECO inputs carry no notes. |
 | `vintage` | The source vintage of every input value used (all inputs must share one vintage, or the computation fails) |
 
 Values are stored at full precision. Rules:
@@ -412,7 +414,7 @@ mixed vintages fail. One record per (country, year, peer group):
 | `index` | `own_value / peer_avg * 100` |
 | `peers_used` | The members averaged in `peer_avg` |
 | `flags` | `["reconstructed"]` if the country's or any peer's value for the year is listed in `reconstructed.csv`; otherwise `[]` |
-| `notes_inherited` | Optional. The note codes of every input value used that year (own and peers), as a list of `{ "country", "codes" }`. Absent (never empty) when none. Fertility inputs carry notes of their own; GDP per capita inherits those of population and GDP (see `derived_series.csv`). |
+| `notes_inherited` | Optional. The note codes of every input value used that year (own and peers), as a list of `{ "country", "codes", "via"? }`, as for growth. Absent (never empty) when none. Fertility inputs carry notes of their own (no `via`); GDP per capita inherits those of population and GDP (`via` set; see `derived_series.csv`). |
 | `vintage` | The shared source vintage of every input |
 
 **Czechia and Slovakia before 1993: demographic values are not flagged.** For these years the
@@ -454,7 +456,8 @@ output:
 `growth_vs_peers.index.json` also lists each statistic's `cabinet_summary_file`. Each summary is
 built from `processed/HUN/cabinet_years.json` (days) and its statistic's file (Hungary's
 `diff_pp` versus V4). The same rules apply to every statistic: day weighting, uncovered days
-excluded from the denominator, 365-day qualification, and inherited reconstructed flags. Since
+excluded from the denominator, 365-day qualification, and inherited reconstructed flags and
+source notes. Since
 real compensation starts in 1996, Németh, Antall and Boross have no covered days for it. For
 each cabinet:
 
@@ -489,14 +492,15 @@ average fields are lag 0; lag 1 is nested under `lag1`:
 | `provisional_avg_vs_v4` | The weighted average in pp, full precision; `null` if no day is covered (Németh, Magyar) |
 | `years_used` | Years that contributed |
 | `flags` | `["reconstructed"]` if any year used carries that flag |
+| `notes_inherited` | Optional. The `notes_inherited` of every growth record whose `diff_pp` was used, merged per country and `via`, codes sorted; absent (never empty) when none |
 | `qualified` | Lag 0: `days_covered` ≥ `QUALIFYING_DAYS` (365) |
-| `lag1` | The same average under the t+1 rule: `lag` (1), `days_covered`, `provisional_avg_vs_v4`, `years_used` (years whose days were counted), `diff_years_used` (years whose `diff_pp` was used, i.e. `years_used` + 1), `flags` (flags of the `diff_pp` values actually used) and `qualified` |
+| `lag1` | The same average under the t+1 rule: `lag` (1), `days_covered`, `provisional_avg_vs_v4`, `years_used` (years whose days were counted), `diff_years_used` (years whose `diff_pp` was used, i.e. `years_used` + 1), `flags` (flags of the `diff_pp` values actually used), `notes_inherited` (likewise, optional) and `qualified` |
 
 **Qualification.** A short cabinet's average is dominated by one or two years, so it should
 not be read on the same footing as a full term's. This works like baseball-reference's rate
 stats, which need a minimum number of plate appearances before a player qualifies. Here an
 average is `qualified` when its rule's `days_covered` is at least `QUALIFYING_DAYS` = 365, a
-single named constant in `scripts/lib/cabinet-summary.ts`. Each rule has its own flag.
+single named constant in `scripts/lib/qualification.ts`. Each rule has its own flag.
 Unqualified averages are still computed and stored. The preview shows them in italics with a
 ‡ marker. As of 2026-09-23 the unqualified cabinets are Németh, Boross and Magyar under both
 rules.
@@ -523,6 +527,11 @@ Antall, Boross, Magyar. The Strategist computed them by hand from the two-decima
 days 260 in 2009 and 148 in 2010) and from the series' start year (1996). They check the
 weighting, lag and qualification logic, not the data. Every summary file must also match a
 fresh computation.
+
+A known annotation checks note inheritance: the GDP summary for the Fifth Orbán cabinet, lag
+0, must carry `POL` `estimated` via `population`. Provenance: it follows from the year-level
+notes on Polish population for 2022–2025, the `diff_pp` years this summary uses; not
+independently verified.
 
 ### `cabinet_summary_level_vs_peers*.json`: entry and exit index, per cabinet
 
@@ -571,7 +580,7 @@ There are two records per cabinet, one for each lag:
 | `change` | `exit_index − entry_index`, or `null` unless both exist |
 | `qualified` | The cabinet's total days in office since 1990-01-01 ≥ 365 (the same `QUALIFYING_DAYS` as above). Unqualified cabinets keep their values. |
 | `flags` | Flags of the entry and exit years' level records |
-| `notes_inherited` | Optional. Notes of the entry and exit years' level records, merged per country; absent (never empty) when none. |
+| `notes_inherited` | Optional. Notes of the entry and exit years' level records, merged per country and `via`, codes sorted; absent (never empty) when none. |
 
 The file is `{ "as_of": ..., "records": [...] }`, like the growth summaries.
 

@@ -63,9 +63,25 @@ const NOTE_LABELS: Record<string, string> = {
   other: "other note",
 };
 
-/** [{country: "POL", codes: ["estimated", "preliminary"]}] -> "PL GDP per capita: estimated, preliminary" */
-export function notesText(notes: { country: string; codes: string[] }[], label: string): string {
+/**
+ * Inherited notes as text, naming the input each came from. `label` is the statistic's
+ * own indicator; `year` is given when the notes are on that single year's inputs.
+ *   [{country: "POL", codes: ["estimated", "preliminary"]}], "fertility"
+ *     -> "PL fertility: estimated, preliminary"
+ *   [{country: "POL", codes: ["estimated"], via: "population"}], "GDP per capita", 2025
+ *     -> "PL population 2025: estimated, inherited by GDP per capita"
+ */
+export function notesText(
+  notes: { country: string; codes: string[]; via?: string }[],
+  label: string,
+  year?: number,
+): string {
   return notes
-    .map((n) => `${COUNTRY_SHORT[n.country] ?? n.country} ${label}: ${n.codes.map((c) => NOTE_LABELS[c] ?? c).join(", ")}`)
+    .map((n) => {
+      const input = n.via ? (INDICATOR_LABELS[n.via] ?? n.via) : label;
+      const codes = n.codes.map((c) => NOTE_LABELS[c] ?? c).join(", ");
+      const where = `${COUNTRY_SHORT[n.country] ?? n.country} ${input}${year === undefined ? "" : ` ${year}`}`;
+      return `${where}: ${codes}${n.via ? `, inherited by ${label}` : ""}`;
+    })
     .join("; ");
 }

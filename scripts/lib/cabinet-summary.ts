@@ -21,6 +21,7 @@ import { parseCsv } from "./csv.ts";
 import {
   CABINET_SUMMARY_FILE,
   MANUAL_DIR,
+  mergeInheritedNotes,
   type Flag,
   type GrowthStat,
   type GrowthVsPeers,
@@ -73,6 +74,8 @@ export interface CabinetSummary {
   provisional_avg_vs_v4: number | null;
   years_used: number[];
   flags: Flag[];
+  /** Notes inherited by the diff_pp values actually used; absent (never empty) when none. */
+  notes_inherited?: InheritedNotes[];
   /** days_covered >= QUALIFYING_DAYS */
   qualified: boolean;
   /** Lag 1 ("t+1"): days in year y weighted by diff_pp of year y+1. */
@@ -90,6 +93,8 @@ export interface LaggedAverage {
   diff_years_used: number[];
   /** Flags of the diff_pp values actually used. */
   flags: Flag[];
+  /** Notes inherited by the diff_pp values actually used; absent (never empty) when none. */
+  notes_inherited?: InheritedNotes[];
   /** days_covered >= QUALIFYING_DAYS */
   qualified: boolean;
 }
@@ -109,6 +114,7 @@ function weigh(years: CabinetYear[], diffs: Map<number, GrowthVsPeers>, lag: num
   let weighted = 0;
   const used: number[] = [];
   const flags = new Set<Flag>();
+  const notes: InheritedNotes[] = [];
   for (const y of years) {
     const g = diffs.get(y.year + lag);
     if (!g) continue;
@@ -116,7 +122,9 @@ function weigh(years: CabinetYear[], diffs: Map<number, GrowthVsPeers>, lag: num
     weighted += y.days * g.diff_pp;
     used.push(y.year);
     for (const f of g.flags) flags.add(f);
+    notes.push(...(g.notes_inherited ?? []));
   }
+  const notesInherited = mergeInheritedNotes(notes);
   return {
     lag,
     days_covered: daysCovered,
@@ -124,6 +132,7 @@ function weigh(years: CabinetYear[], diffs: Map<number, GrowthVsPeers>, lag: num
     years_used: used,
     diff_years_used: used.map((y) => y + lag),
     flags: [...flags].sort(),
+    ...(notesInherited.length > 0 ? { notes_inherited: notesInherited } : {}),
     qualified: daysCovered >= QUALIFYING_DAYS,
   };
 }
@@ -209,6 +218,7 @@ export function summariseCabinets(args: {
       provisional_avg_vs_v4: lag0.provisional_avg_vs_v4,
       years_used: lag0.years_used,
       flags: lag0.flags,
+      ...(lag0.notes_inherited ? { notes_inherited: lag0.notes_inherited } : {}),
       qualified: lag0.qualified,
       lag1: weigh(years, diffs, 1),
     };
@@ -265,18 +275,6 @@ export function majorityCabinets(cabinetYears: CabinetYearsFile): Map<number, st
   return majority;
 }
 
-function mergeNotes(records: LevelVsPeers[]): InheritedNotes[] {
-  const byCountry = new Map<string, Set<string>>();
-  for (const r of records) {
-    for (const n of r.notes_inherited ?? []) {
-      const codes = byCountry.get(n.country) ?? new Set<string>();
-      for (const c of n.codes) codes.add(c);
-      byCountry.set(n.country, codes);
-    }
-  }
-  return [...byCountry].map(([country, codes]) => ({ country, codes: [...codes].sort() }) as InheritedNotes);
-}
-
 export function summariseCabinetLevels(args: {
   stat: LevelStat;
   cabinetsCsv: string;
@@ -321,7 +319,7 @@ export function summariseCabinetLevels(args: {
       const entry = index.get(entryYear);
       const exit = index.get(exitYear);
       const used = [entry, exit].filter((r): r is LevelVsPeers => r !== undefined);
-      const notes = mergeNotes(used);
+      const notes = mergeInheritedNotes(used.flatMap((r) => r.notes_inherited ?? []));
       records.push({
         cabinet_key: c.key,
         lag,

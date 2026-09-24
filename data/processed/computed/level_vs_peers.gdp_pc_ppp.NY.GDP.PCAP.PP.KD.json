@@ -206,7 +206,8 @@
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -394,7 +395,8 @@
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -438,7 +440,8 @@
         "country": "HUN",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -554,7 +557,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -580,7 +584,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -607,7 +612,8 @@
         "codes": [
           "break_in_series",
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -633,13 +639,15 @@
         "country": "CZE",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       },
       {
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -719,7 +727,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -931,7 +940,8 @@
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -1119,7 +1129,8 @@
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -1163,7 +1174,8 @@
         "country": "HUN",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -1279,7 +1291,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -1305,7 +1318,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -1332,7 +1346,8 @@
         "codes": [
           "break_in_series",
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -1358,13 +1373,15 @@
         "country": "CZE",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       },
       {
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -1444,7 +1461,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -1656,7 +1674,8 @@
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -1844,7 +1863,8 @@
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -1888,7 +1908,8 @@
         "country": "HUN",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2004,7 +2025,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2030,7 +2052,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2057,7 +2080,8 @@
         "codes": [
           "break_in_series",
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2083,13 +2107,15 @@
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       },
       {
         "country": "CZE",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2169,7 +2195,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2381,7 +2408,8 @@
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2569,7 +2597,8 @@
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2613,7 +2642,8 @@
         "country": "HUN",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2729,7 +2759,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2755,7 +2786,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2782,7 +2814,8 @@
         "codes": [
           "break_in_series",
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2808,13 +2841,15 @@
         "country": "CZE",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       },
       {
         "country": "POL",
         "codes": [
           "break_in_series"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"
@@ -2894,7 +2929,8 @@
         "country": "POL",
         "codes": [
           "estimated"
-        ]
+        ],
+        "via": "population"
       }
     ],
     "vintage": "2026-07-13"

@@ -14,9 +14,9 @@ import type {
   CabinetYearsFile,
 } from "../../scripts/lib/cabinet-summary.ts";
 import type { ObservationRecord, SourceKey } from "../../scripts/lib/records.ts";
-import type { GrowthVsPeers, LevelVsPeers } from "../../scripts/lib/vs-peers.ts";
+import type { GrowthVsPeers, InheritedNotes, LevelVsPeers } from "../../scripts/lib/vs-peers.ts";
 
-export type { CabinetLevelSummary, CabinetSummary, GrowthVsPeers, LevelVsPeers, ObservationRecord };
+export type { CabinetLevelSummary, CabinetSummary, GrowthVsPeers, InheritedNotes, LevelVsPeers, ObservationRecord };
 
 // `next build` runs in site/, one level below the repo root.
 const DATA_DIR = join(process.cwd(), "..", "data");

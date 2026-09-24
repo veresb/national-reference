@@ -169,6 +169,15 @@
         2002
       ],
       "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series"
+          ],
+          "via": "population"
+        }
+      ],
       "qualified": true,
       "lag1": {
         "lag": 1,
@@ -189,6 +198,15 @@
           2003
         ],
         "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "break_in_series"
+            ],
+            "via": "population"
+          }
+        ],
         "qualified": true
       }
     },
@@ -300,6 +318,15 @@
           2010
         ],
         "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "break_in_series"
+            ],
+            "via": "population"
+          }
+        ],
         "qualified": true
       }
     },
@@ -319,6 +346,15 @@
         2010
       ],
       "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series"
+          ],
+          "via": "population"
+        }
+      ],
       "qualified": true,
       "lag1": {
         "lag": 1,
@@ -333,6 +369,15 @@
           2011
         ],
         "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "break_in_series"
+            ],
+            "via": "population"
+          }
+        ],
         "qualified": true
       }
     },
@@ -355,6 +400,22 @@
         2014
       ],
       "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series"
+          ],
+          "via": "population"
+        },
+        {
+          "country": "HUN",
+          "codes": [
+            "break_in_series"
+          ],
+          "via": "population"
+        }
+      ],
       "qualified": true,
       "lag1": {
         "lag": 1,
@@ -375,6 +436,22 @@
           2015
         ],
         "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "break_in_series"
+            ],
+            "via": "population"
+          },
+          {
+            "country": "HUN",
+            "codes": [
+              "break_in_series"
+            ],
+            "via": "population"
+          }
+        ],
         "qualified": true
       }
     },
@@ -397,6 +474,15 @@
         2018
       ],
       "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "estimated"
+          ],
+          "via": "population"
+        }
+      ],
       "qualified": true,
       "lag1": {
         "lag": 1,
@@ -417,6 +503,15 @@
           2019
         ],
         "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "estimated"
+            ],
+            "via": "population"
+          }
+        ],
         "qualified": true
       }
     },
@@ -439,6 +534,23 @@
         2022
       ],
       "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series",
+            "estimated"
+          ],
+          "via": "population"
+        },
+        {
+          "country": "CZE",
+          "codes": [
+            "break_in_series"
+          ],
+          "via": "population"
+        }
+      ],
       "qualified": true,
       "lag1": {
         "lag": 1,
@@ -459,6 +571,23 @@
           2023
         ],
         "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "break_in_series",
+              "estimated"
+            ],
+            "via": "population"
+          },
+          {
+            "country": "CZE",
+            "codes": [
+              "break_in_series"
+            ],
+            "via": "population"
+          }
+        ],
         "qualified": true
       }
     },
@@ -480,6 +609,23 @@
         2025
       ],
       "flags": [],
+      "notes_inherited": [
+        {
+          "country": "CZE",
+          "codes": [
+            "break_in_series"
+          ],
+          "via": "population"
+        },
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series",
+            "estimated"
+          ],
+          "via": "population"
+        }
+      ],
       "qualified": true,
       "lag1": {
         "lag": 1,
@@ -496,6 +642,15 @@
           2025
         ],
         "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "estimated"
+            ],
+            "via": "population"
+          }
+        ],
         "qualified": true
       }
     },

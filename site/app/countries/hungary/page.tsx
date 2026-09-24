@@ -47,7 +47,7 @@ export default function HungaryPage() {
       <span key="l" data-cell="header-level">
         {fixed2(latestLevel.index)}
         {latestLevel.notes_inherited && (
-          <span className="mark" title={`Inherited source notes: ${notesText(latestLevel.notes_inherited, "GDP per capita")}`}>
+          <span className="mark" title={`Inherited source notes: ${notesText(latestLevel.notes_inherited, "GDP per capita", latestLevel.year)}`}>
             {" "}
             {MARK.notes}
           </span>

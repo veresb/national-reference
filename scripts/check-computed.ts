@@ -145,7 +145,7 @@ for (const [indicator, series, expected] of [
 
 // Known annotation: the 2025 Hungary gdp_pc_ppp level-index record inherits an
 // "estimated" code from Poland's 2025 population, via derived_series.csv (GDP per capita
-// = GDP / population). Provenance: from the footnote extract as reported in an earlier
+// = GDP / population), recorded as via = "population". Provenance: from the footnote extract as reported in an earlier
 // step (POL SP.POP.TOTL 2025, "Extrapolated assuming the same growth rate as previous 6
 // months."); not independently verified.
 {
@@ -153,8 +153,8 @@ for (const [indicator, series, expected] of [
   const rec = (gdpLevel ? levels.get(gdpLevel.file) : undefined)?.find(
     (r) => r.country === "HUN" && r.year === 2025 && r.peer_group === "V4",
   );
-  const label = "level_vs_peers gdp_pc_ppp HUN 2025 V4 inherits POL estimated (population)";
-  if (!rec?.notes_inherited?.some((n) => n.country === "POL" && n.codes.includes("estimated"))) {
+  const label = "level_vs_peers gdp_pc_ppp HUN 2025 V4 inherits POL estimated via population";
+  if (!rec?.notes_inherited?.some((n) => n.country === "POL" && n.via === "population" && n.codes.includes("estimated"))) {
     failures.push(`${label}: notes_inherited = ${JSON.stringify(rec?.notes_inherited)}`);
   } else {
     console.log(`check: ${label}: ${JSON.stringify(rec.notes_inherited)} OK`);
@@ -213,6 +213,20 @@ requireClose(
   -2.15,
   0.01,
 );
+
+// Known annotation: the GDP growth summary for the Fifth Orbán cabinet, lag 0, inherits
+// notes including POL estimated via population. Provenance: follows from the year-level
+// notes listed in an earlier report (Polish population 2022–2025, in the diff_pp years
+// 2022–2025 this summary uses); not independently verified.
+{
+  const orban5 = summary?.records.find((r) => r.cabinet_key === "HUN-2022-orban-5");
+  const label = "cabinet summary HUN-2022-orban-5 lag 0 inherits POL estimated via population";
+  if (!orban5?.notes_inherited?.some((n) => n.country === "POL" && n.via === "population" && n.codes.includes("estimated"))) {
+    failures.push(`${label}: notes_inherited = ${JSON.stringify(orban5?.notes_inherited)}`);
+  } else {
+    console.log(`check: ${label}: ${JSON.stringify(orban5.notes_inherited)} OK`);
+  }
+}
 
 // Expected unqualified cabinets (fewer than QUALIFYING_DAYS days covered), per lag.
 // Provenance: derived by the Strategist from the days-covered figures in the earlier

@@ -32,6 +32,32 @@ export type Flag = "reconstructed";
 export interface InheritedNotes {
   country: string;
   codes: NoteCode[];
+  /**
+   * The indicator of the input record the notes are on, when it is not the statistic's
+   * own indicator: e.g. "population" for gdp_pc_ppp (see derived_series.csv). Absent
+   * for notes on the statistic's own input indicator.
+   */
+  via?: IndicatorKey;
+}
+
+/**
+ * Merges note entries into one per (country, via), in order of first appearance,
+ * with the union of their codes, sorted. Shared by every statistic and summary that
+ * inherits notes.
+ */
+export function mergeInheritedNotes(entries: InheritedNotes[]): InheritedNotes[] {
+  const merged = new Map<string, { country: string; via?: IndicatorKey; codes: Set<NoteCode> }>();
+  for (const e of entries) {
+    const key = `${e.country}|${e.via ?? ""}`;
+    const m = merged.get(key) ?? { country: e.country, ...(e.via ? { via: e.via } : {}), codes: new Set<NoteCode>() };
+    for (const c of e.codes) m.codes.add(c);
+    merged.set(key, m);
+  }
+  return [...merged.values()].map((m) => ({
+    country: m.country,
+    codes: [...m.codes].sort(),
+    ...(m.via ? { via: m.via } : {}),
+  }));
 }
 
 export interface GrowthVsPeers {
@@ -157,7 +183,8 @@ export function parseDerivedSeries(text: string): DerivedSeries[] {
 interface Series {
   values: Map<number, number>;
   vintages: Map<number, string>;
-  notes: Map<number, NoteCode[]>;
+  /** year -> notes on that year's record, and on the inputs' records for a derived series */
+  notes: Map<number, { codes: NoteCode[]; via?: IndicatorKey }[]>;
 }
 
 /**
@@ -182,13 +209,13 @@ function selectSeries(
   if (rows.length === 0) throw new Error(`${country} ${indicator} ${source} ${sourceSeries}: no records`);
   const values = new Map<number, number>();
   const vintages = new Map<number, string>();
-  const notes = new Map<number, NoteCode[]>();
+  const notes = new Map<number, { codes: NoteCode[]; via?: IndicatorKey }[]>();
   for (const r of rows) {
     if (r.forecast) continue; // actual values only
     values.set(r.year, r.value);
     vintages.set(r.year, r.vintage);
     const codes = (r.notes ?? []).flatMap((n) => n.codes);
-    if (codes.length > 0) notes.set(r.year, codes);
+    if (codes.length > 0) notes.set(r.year, [{ codes }]);
   }
 
   for (const input of derivedFrom) {
@@ -199,7 +226,7 @@ function selectSeries(
     }
     for (const r of inputRows) {
       if (!values.has(r.year) || !r.notes) continue;
-      notes.set(r.year, [...(notes.get(r.year) ?? []), ...r.notes.flatMap((n) => n.codes)]);
+      notes.set(r.year, [...(notes.get(r.year) ?? []), { codes: r.notes.flatMap((n) => n.codes), via: input }]);
     }
   }
   return { values, vintages, notes };
@@ -287,10 +314,9 @@ function compareWithPeers(inputs: PeerInputs, measure: Measure): { comparisons: 
       const reconstructedInput = used.some((c) =>
         years.some((y) => isReconstructed(reconstructed, c, indicator, source, y)),
       );
-      const notesInherited = used.flatMap((c) => {
-        const codes = new Set(years.flatMap((y) => series.get(c)!.notes.get(y) ?? []));
-        return codes.size > 0 ? [{ country: c, codes: [...codes].sort() }] : [];
-      });
+      const notesInherited = mergeInheritedNotes(
+        used.flatMap((c) => years.flatMap((y) => (series.get(c)!.notes.get(y) ?? []).map((n) => ({ country: c, ...n })))),
+      );
 
       comparisons.push({
         country,

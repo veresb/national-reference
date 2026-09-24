@@ -1,6 +1,13 @@
 import type { ReactNode } from "react";
 import { QUALIFYING_DAYS } from "../../scripts/lib/qualification.ts";
-import type { Cabinet, CabinetLevelSummary, CabinetYears, EconomyData, ObservationRecord } from "../lib/data.ts";
+import type {
+  Cabinet,
+  CabinetLevelSummary,
+  CabinetYears,
+  EconomyData,
+  InheritedNotes,
+  ObservationRecord,
+} from "../lib/data.ts";
 import { COUNTRY_SHORT, INDICATOR_LABELS, MARK, billions1, fixed2, millions2, notesText, sign, signed, whole } from "../lib/format.ts";
 import { Th } from "./Th.tsx";
 
@@ -82,8 +89,10 @@ export function EconomyTab({
     const l = levelByYear.get(year);
     const g = growthByYear.get(year);
     return [
-      ...(g?.notes_inherited ? [`${year} growth: ${notesText(g.notes_inherited, "GDP per capita")}`] : []),
-      ...(l?.notes_inherited ? [`${year} level: ${notesText(l.notes_inherited, "GDP per capita")}`] : []),
+      ...(l?.notes_inherited ? [`Level ${year}: ${notesText(l.notes_inherited, "GDP per capita", year)}`] : []),
+      ...(g?.notes_inherited
+        ? [`Growth ${year} (inputs ${year - 1}–${year}): ${notesText(g.notes_inherited, "GDP per capita")}`]
+        : []),
     ];
   });
   const vintageOf = (rows: { vintage: string }[]) => [...new Set(rows.map((r) => r.vintage))].join(", ");
@@ -138,11 +147,17 @@ export function EconomyTab({
     if (r.lag === 1) e.lag1 = r;
     levelRows.set(r.cabinet_key, e);
   }
-  const cabinetNotes = data.levelByCabinet.records.flatMap((r) =>
-    r.lag === 0 && r.notes_inherited
-      ? [`${cabinets.get(r.cabinet_key)?.displayName ?? r.cabinet_key}: ${notesText(r.notes_inherited, "GDP per capita")}`]
-      : [],
-  );
+  // Per cabinet, in table order: growth t and t+1 (both shown as columns), then the level
+  // under lag 0 (lag 1 is in the cell's tooltip).
+  const cabinetNotes = data.growthByCabinet.records.flatMap((c) => {
+    const name = cabinets.get(c.cabinet_key)?.displayName ?? c.cabinet_key;
+    const level = levelRows.get(c.cabinet_key)?.lag0?.notes_inherited;
+    return [
+      ...(c.notes_inherited ? [`${name}, growth t: ${notesText(c.notes_inherited, "GDP per capita")}`] : []),
+      ...(c.lag1.notes_inherited ? [`${name}, growth t+1: ${notesText(c.lag1.notes_inherited, "GDP per capita")}`] : []),
+      ...(level ? [`${name}, level: ${notesText(level, "GDP per capita")}`] : []),
+    ];
+  });
   const levelText = (r: CabinetLevelSummary) =>
     `${r.entry_index === null ? "—" : fixed2(r.entry_index)} → ${r.exit_index === null ? "—" : fixed2(r.exit_index)} (${
       r.change === null ? "—" : signed(r.change)
@@ -155,8 +170,11 @@ export function EconomyTab({
     qualified: boolean,
     daysCovered: number,
     daysTotal: number,
+    notes: InheritedNotes[] | undefined,
   ) => {
-    const title = `${daysCovered} of ${daysTotal} days covered`;
+    const title =
+      `${daysCovered} of ${daysTotal} days covered` +
+      (notes ? `. Inherited source notes: ${notesText(notes, "GDP per capita")}` : "");
     if (avg === null)
       return (
         <td className="num" data-cell={col}>
@@ -168,6 +186,7 @@ export function EconomyTab({
         <Signed n={avg} />
         {!qualified && <Mark kind="unqualified" />}
         {reconstructed && <Mark kind="reconstructed" />}
+        {notes && <Mark kind="notes" />}
       </td>
     );
   };
@@ -417,6 +436,7 @@ export function EconomyTab({
                     c.qualified,
                     c.days_covered,
                     c.days_total,
+                    c.notes_inherited,
                   )}
                   {avgCell(
                     "growth-t1",
@@ -425,6 +445,7 @@ export function EconomyTab({
                     c.lag1.qualified,
                     c.lag1.days_covered,
                     c.days_total,
+                    c.lag1.notes_inherited,
                   )}
                   <td className={`num${lag0.qualified ? "" : " unq"}`} title={levelTitle} data-cell="level">
                     {lag0.majority_years.length === 0 ? (
