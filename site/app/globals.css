@@ -56,6 +56,9 @@ body {
   font-weight: 600;
   border-bottom: 2px solid var(--rule);
   vertical-align: bottom;
+  /* Long headers wrap so a wide table still fits; data cells stay on one line. */
+  white-space: normal;
+  min-width: 4.5em;
 }
 .stats tbody tr:nth-child(even) td,
 .stats tbody tr:nth-child(even) th {
@@ -77,3 +80,8 @@ body {
 .neg { color: var(--neg); }
 .na, .mark { color: var(--muted); }
 .unq { font-style: italic; }
+
+/* Rows before a tab's default start year, until "Show earlier years" is pressed. */
+.hide-early tr[data-early] {
+  display: none;
+}

@@ -30,6 +30,27 @@ export function billions1(n: number): string {
   return (n / 1e9).toLocaleString("en-GB", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 }
 
+/** One decimal with the sign always shown: "+4.4", "−0.1", "0.0". */
+export function signed1(n: number): string {
+  const s = Math.abs(n).toFixed(1);
+  if (s === "0.0") return "0.0";
+  return (n > 0 ? "+" : MINUS) + s;
+}
+
+/**
+ * A "previous year = 100" index shown as a percentage change, as KSH publishes it:
+ * 104.4 -> "+4.4", 99.9 -> "−0.1". A display transform only.
+ */
+export function yoyChange(index: number): string {
+  return signed1(index - 100);
+}
+
+/** One decimal, no sign: life expectancy in years. */
+export function fixed1(n: number): string {
+  const s = Math.abs(n).toFixed(1);
+  return n < 0 && s !== "0.0" ? MINUS + s : s;
+}
+
 /** "pos" | "neg" | "zero", by the value as displayed. */
 export function sign(n: number): "pos" | "neg" | "zero" {
   const s = Math.abs(n).toFixed(2);

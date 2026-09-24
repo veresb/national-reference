@@ -16,6 +16,7 @@ data/manual/       hand-maintained, reviewed by hand; not produced by any script
   peer_groups.csv                      peer group membership (V4)
   reconstructed.csv                    input values flagged as reconstructed
   derived_series.csv                   series the source computes from others (for note inheritance)
+  source_notes.csv                     notes a source shows only on its web page, attached at ingest
 data/processed/    normalised records
   <ISO3>/<source>.json                 worldbank.json and ameco.json for HUN, CZE, POL, SVK; ksh.json for HUN
   HUN/cabinet_years.json               days in office per cabinet per year (from data/manual/cabinets.csv)
@@ -69,7 +70,7 @@ Each file is a JSON array of records sorted by indicator, source, source_series 
 | `unit` | string | Human-readable unit. When the source's unit field is empty (World Bank), it comes from the trailing parenthetical of the series name, which is the only place the base year appears. A World Bank series whose name has no parenthetical (`SP.POP.TOTL`, "Population, total") has its unit stated in `WB_SERIES` instead (`people`); the ingest fails if a series has both. |
 | `vintage` | string | The source's own last-updated date (YYYY-MM-DD). World Bank: the response header's `lastupdated`. AMECO: the modification date of `AMECO7.TXT` inside the archive. KSH: the "Utolsó frissítés" (last updated) date stated on the table's web page. |
 | `forecast` | boolean | `true` for projections rather than outturns. Only AMECO sets this; see below. |
-| `notes` | array, optional | Source footnotes on this observation. It is present only when there is at least one; records without footnotes have no `notes` field (never an empty array). Each entry is `{ "text": <the footnote verbatim>, "codes": [...] }`. Currently only World Bank records carry notes; AMECO and KSH records never do. |
+| `notes` | array, optional | Source footnotes on this observation. It is present only when there is at least one; records without footnotes have no `notes` field (never an empty array). Each entry is `{ "text": <the footnote verbatim>, "codes": [...] }`. World Bank notes come from its footnote file; KSH notes come from `data/manual/source_notes.csv` (see there); AMECO records carry none. |
 
 **Uniqueness key:** (`country`, `indicator`, `year`, `source`, `source_series`).
 `source_series` is part of the key because one indicator can have several series from one
@@ -179,7 +180,13 @@ year = 100. They are a different kind of quantity from a level index such as AME
 - The page draws a comparability line ("data separated by a line have limited
   comparability") on the gross and net *level* columns above 2018 **and** above 2019. That
   puts breaks between 2017/2018 and between 2018/2019, not only at 2019. The CSV export
-  carries no break markers.
+  carries no break markers, so `data/manual/source_notes.csv` supplies them: the
+  `gross_earnings_monthly` records for 2018 and 2019 carry a `break_in_series` note whose
+  text is the page's legend verbatim ("A vonallal elválasztott adatok összehasonlíthatósága
+  korlátozott."). The net column is not ingested.
+- Footnote "b" (only amounts paid out of wage costs) defines the real earnings index; it is
+  not an event in any year, so it is not attached to records. The site shows it in the real
+  earnings column's tooltip.
 
 Footnote "b", on the real earnings index columns: the index covers only amounts paid out of
 wage costs ("Csak a bérköltség terhére kifizetett összegeket tartalmazza").
@@ -287,6 +294,21 @@ The same as-of date always produces a byte-identical file. The committed file us
 Hand-maintained. There is one row per (`peer_group`, `country`). The only group is `V4`: HUN,
 CZE, POL, SVK. Membership is static; time-varying membership (members joining or leaving in a
 given year) is deferred.
+
+### `source_notes.csv`: notes a source shows but does not export
+
+Hand-maintained. Each row attaches a note to one record, identified by (`country`,
+`indicator`, `source`, `source_series`, `year`), for a note the source shows in a form the
+ingest cannot read. `codes` holds space-separated note codes; `text` is the source's own
+wording, verbatim; `evidence` says where the note is shown and cites the saved raw file.
+The source's ingest attaches the rows for that source as `notes`, just like source footnotes,
+and fails if a row matches no record. A build check requires every row to be on its processed
+record.
+
+| Record | Codes | Evidence |
+|---|---|---|
+| HUN `gross_earnings_monthly` `ksh` 2018 | `break_in_series` | KSH STADAT 20.1.1.63 page (https://www.ksh.hu/stadat_files/mun/hu/mun0191.html, saved as `data/raw/ksh/mun0191.html`): a comparability line above the 2018 row in the gross and net earnings level columns (a top border on those cells); the legend says data separated by a line have limited comparability |
+| HUN `gross_earnings_monthly` `ksh` 2019 | `break_in_series` | The same, for the line above the 2019 row; from 2019 the data cover all employers (KSH footnote a) |
 
 ### `derived_series.csv`: series the source derives from others
 

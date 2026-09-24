@@ -33,6 +33,8 @@ function text(fragment: string): string {
 
 /** A number with an optional sign (+ or true minus) and two decimals. */
 const DECIMAL2 = /[+−]?\d+\.\d{2}/;
+/** A number with an optional sign and one decimal, e.g. "+4.4". */
+const DECIMAL1 = /[+\u2212]?\d+\.\d(?!\d)/;
 /** A whole number with thousands separators, e.g. "31,486". */
 const WHOLE = /[+−]?\d{1,3}(?:,\d{3})*(?![\d.])/;
 
@@ -48,7 +50,7 @@ function check(label: string, fragment: string | undefined, expected: string, fo
 
 const table = (id: string) => inner(html, "table", "id", id) ?? "";
 const yearRow = (tableId: string, year: number) => inner(table(tableId), "tr", "data-year", String(year)) ?? "";
-const cabinetRow = (key: string) => inner(table("economy-cabinets"), "tr", "data-cabinet", key) ?? "";
+const cabinetRow = (key: string, tableId = "economy-cabinets") => inner(table(tableId), "tr", "data-cabinet", key) ?? "";
 const cell = (row: string, name: string) => inner(row, "td", "data-cell", name);
 
 // Economy, Standard table.
@@ -62,6 +64,37 @@ check("Horn growth vs V4, t", cell(cabinetRow("HUN-1994-horn"), "growth-t"), "�
 check("Horn growth vs V4, t+1", cell(cabinetRow("HUN-1994-horn"), "growth-t1"), "−1.43");
 check("Bajnai growth vs V4, t", cell(cabinetRow("HUN-2009-bajnai"), "growth-t"), "−3.46");
 check("Horn GDP level change", inner(cabinetRow("HUN-1994-horn"), "span", "data-cell", "level-change"), "−7.22");
+
+// Labour.
+check("Labour Standard 2015 gross monthly earnings", cell(yearRow("labour-standard", 2015), "ls-gross"), "247,924", WHOLE);
+check("Labour Standard 2015 real earnings change", cell(yearRow("labour-standard", 2015), "ls-real"), "+4.4", DECIMAL1);
+check("Labour Standard 2015 consumer prices change", cell(yearRow("labour-standard", 2015), "ls-cpi"), "\u22120.1", DECIMAL1);
+check("Labour Advanced 2015 Diff RWCDC", cell(yearRow("labour-advanced", 2015), "la-diff-RWCDC"), "\u22121.44");
+check("Labour cabinet Bajnai t", cell(cabinetRow("HUN-2009-bajnai", "labour-cabinets"), "comp-t"), "\u22127.03");
+// Demography.
+check("Demography Standard 2015 fertility", cell(yearRow("demography-standard", 2015), "ds-tfr"), "1.46");
+check("Demography Standard 2015 fertility vs V4", cell(yearRow("demography-standard", 2015), "ds-tfr-idx"), "102.10");
+check("Demography Standard 2015 life expectancy vs V4", cell(yearRow("demography-standard", 2015), "ds-le-idx"), "97.47");
+check(
+  "Demography cabinet Orbán II fertility change",
+  inner(cabinetRow("HUN-2010-orban-2", "demography-cabinets"), "span", "data-cell", "tfr-level-change"),
+  "+8.72",
+);
+// The 1960 row is in the exported HTML, marked as an earlier year, inside the wrapper that hides
+// earlier years by default.
+{
+  const label = "Demography 1960 row exported and hidden by default";
+  const standard = table("demography-standard");
+  const row1960 = /<tr\b[^>]*\bdata-year="1960"[^>]*>/.exec(standard)?.[0];
+  const tableAt = html.indexOf('id="demography-standard"');
+  const wrapperAt = html.lastIndexOf('<div class="hide-early">', tableAt);
+  const panelAt = html.lastIndexOf('id="panel-demography"', tableAt);
+  if (!row1960 || !/\bdata-early=""/.test(row1960) || wrapperAt < 0 || wrapperAt < panelAt) {
+    failures.push(`${label}: row ${JSON.stringify(row1960)}, hide-early wrapper at ${wrapperAt}, panel at ${panelAt}`);
+  } else {
+    console.log(`check: ${label} OK`);
+  }
+}
 
 if (failures.length > 0) {
   console.error(`Rendering checks failed (${PAGE}):\n  ${failures.join("\n  ")}`);

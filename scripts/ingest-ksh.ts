@@ -1,7 +1,8 @@
 /**
  * KSH ingest: STADAT table 20.1.1.63 (Reálkeresetek alakulása). Downloads the
- * table's CSV export and its HTML page (only for the "last updated" date), saves
- * both unmodified, and writes normalised records.
+ * table's CSV export and its HTML page (for the "last updated" date), saves both
+ * unmodified, and writes normalised records. Notes the page shows but the CSV does not
+ * carry (comparability lines) come from data/manual/source_notes.csv.
  *
  *   npm run ingest:ksh
  */
@@ -16,6 +17,7 @@ import {
   type IndicatorKey,
   type ObservationRecord,
 } from "./lib/records.ts";
+import { applySourceNotes } from "./lib/source-notes.ts";
 
 const COUNTRY = "HUN";
 const TABLE_ID = "20.1.1.63";
@@ -119,6 +121,7 @@ async function main(): Promise<void> {
   // Both files are ISO-8859-2.
   const vintage = parseVintage(latin2.decode(pageBytes));
   const records = normalise(latin2.decode(csvBytes), vintage);
+  applySourceNotes(records, "ksh");
 
   await writeFileAtomic(join(RAW_DIR, "ksh", "mun0191.csv"), csvBytes);
   await writeFileAtomic(join(RAW_DIR, "ksh", "mun0191.html"), pageBytes);

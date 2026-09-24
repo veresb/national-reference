@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { DemographyTab } from "../../../components/DemographyTab.tsx";
 import { EconomyTab } from "../../../components/EconomyTab.tsx";
+import { LabourTab } from "../../../components/LabourTab.tsx";
 import { Tabs } from "../../../components/Tabs.tsx";
-import { cabinetYears, cabinets, gdpVsPeers, peerGroupsOf, vintages } from "../../../lib/data.ts";
+import { cabinetYears, cabinets, demographyData, gdpVsPeers, labourData, peerGroupsOf, vintages } from "../../../lib/data.ts";
 import { COUNTRY_NAMES, MARK, SOURCE_NAMES, fixed2, longDate, notesText } from "../../../lib/format.ts";
 
 const COUNTRY = "HUN";
@@ -10,7 +12,8 @@ const PEER_GROUP = "V4";
 
 export const metadata: Metadata = {
   title: "Hungary",
-  description: "Hungary compared with the other Visegrád countries: GDP per capita growth and level, by year and by cabinet.",
+  description:
+    "Hungary compared with the other Visegrád countries: economy, labour and demography, by year and by cabinet.",
 };
 
 function ComingSoon() {
@@ -83,8 +86,27 @@ export default function HungaryPage() {
             label: "Economy",
             content: <EconomyTab data={gdp} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />,
           },
-          { id: "labour", label: "Labour", content: <ComingSoon /> },
-          { id: "demography", label: "Demography", content: <ComingSoon /> },
+          {
+            id: "labour",
+            label: "Labour",
+            content: (
+              <LabourTab data={labourData(COUNTRY, PEER_GROUP)} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />
+            ),
+          },
+          {
+            id: "demography",
+            label: "Demography",
+            content: (
+              <DemographyTab
+                data={demographyData(COUNTRY, PEER_GROUP)}
+                cabinets={cabs}
+                cabinetYears={years}
+                terms={gdp.growthByCabinet.records}
+                peerGroup={group}
+                country={COUNTRY}
+              />
+            ),
+          },
           { id: "cabinets", label: "Cabinets", content: <ComingSoon /> },
         ]}
       />

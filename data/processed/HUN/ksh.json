@@ -668,7 +668,15 @@
     "source_series": "20.1.1.63",
     "unit": "HUF per person per month",
     "vintage": "2026-02-27",
-    "forecast": false
+    "forecast": false,
+    "notes": [
+      {
+        "text": "A vonallal elválasztott adatok összehasonlíthatósága korlátozott.",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
   },
   {
     "country": "HUN",
@@ -679,7 +687,15 @@
     "source_series": "20.1.1.63",
     "unit": "HUF per person per month",
     "vintage": "2026-02-27",
-    "forecast": false
+    "forecast": false,
+    "notes": [
+      {
+        "text": "A vonallal elválasztott adatok összehasonlíthatósága korlátozott.",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
   },
   {
     "country": "HUN",

@@ -36,12 +36,62 @@ interface IndexEntry {
   cabinet_summary_file: string;
 }
 
-/** The default statistic for an indicator and peer group, located through the published index file. */
-function defaultStat(indexFile: string, indicator: string, peerGroup: string): IndexEntry {
+/**
+ * A statistic for an indicator and peer group, located through the published index
+ * file: the one with the given series label, or the default series if none is given.
+ */
+function findStat(indexFile: string, indicator: string, peerGroup: string, series?: string): IndexEntry {
   const entries = readJson<IndexEntry[]>(join(COMPUTED_DIR, indexFile));
-  const matches = entries.filter((e) => e.indicator === indicator && e.peer_group === peerGroup && e.default);
-  if (matches.length !== 1) throw new Error(`${indexFile}: expected one default ${indicator} ${peerGroup}, found ${matches.length}`);
+  const matches = entries.filter(
+    (e) => e.indicator === indicator && e.peer_group === peerGroup && (series === undefined ? e.default : e.series === series),
+  );
+  const what = `${indicator} ${peerGroup} ${series ?? "(default)"}`;
+  if (matches.length !== 1) throw new Error(`${indexFile}: expected one ${what}, found ${matches.length}`);
   return matches[0]!;
+}
+
+const defaultStat = (indexFile: string, indicator: string, peerGroup: string) => findStat(indexFile, indicator, peerGroup);
+
+const mine =
+  (country: string, peerGroup: string) =>
+  <T extends { country: string; peer_group: string; year: number }>(rows: T[]) =>
+    rows.filter((r) => r.country === country && r.peer_group === peerGroup).sort((a, b) => a.year - b.year);
+
+export interface GrowthStatData {
+  /** The index's series label, e.g. "3.1.0.0.RWCDC". */
+  series: string;
+  isDefault: boolean;
+  records: GrowthVsPeers[];
+  byCabinet: CabinetSummaryFile;
+}
+
+/** One growth-vs-peers statistic for a country: its yearly records and its cabinet summary. */
+export function growthStat(country: string, peerGroup: string, indicator: string, series?: string): GrowthStatData {
+  const stat = findStat("growth_vs_peers.index.json", indicator, peerGroup, series);
+  return {
+    series: stat.series,
+    isDefault: stat.default,
+    records: mine(country, peerGroup)(readJson<GrowthVsPeers[]>(join(COMPUTED_DIR, stat.file))),
+    byCabinet: readJson<CabinetSummaryFile>(join(COMPUTED_DIR, stat.cabinet_summary_file)),
+  };
+}
+
+export interface LevelStatData {
+  source: SourceKey;
+  series: string;
+  records: LevelVsPeers[];
+  byCabinet: CabinetLevelSummaryFile;
+}
+
+/** The default level-index statistic for an indicator: its yearly records and its cabinet summary. */
+export function levelStat(country: string, peerGroup: string, indicator: string): LevelStatData {
+  const stat = defaultStat("level_vs_peers.index.json", indicator, peerGroup);
+  return {
+    source: stat.source as SourceKey,
+    series: stat.series,
+    records: mine(country, peerGroup)(readJson<LevelVsPeers[]>(join(COMPUTED_DIR, stat.file))),
+    byCabinet: readJson<CabinetLevelSummaryFile>(join(COMPUTED_DIR, stat.cabinet_summary_file)),
+  };
 }
 
 export interface Cabinet {
@@ -150,7 +200,7 @@ export function derivedFrom(indicator: string, source: SourceKey): string[] {
 }
 
 /** The one series of an indicator from a source, when the indicator (not a series code) is what is named. */
-function onlySeries(country: string, source: SourceKey, indicator: string): Map<number, ObservationRecord> {
+export function onlySeries(country: string, source: SourceKey, indicator: string): Map<number, ObservationRecord> {
   const records = readJson<ObservationRecord[]>(join(DATA_DIR, "processed", country, `${source}.json`));
   const codes = new Set(records.filter((r) => r.indicator === indicator).map((r) => r.source_series));
   if (codes.size !== 1) throw new Error(`${country} ${source} ${indicator}: expected one series, found ${codes.size}`);
@@ -177,8 +227,7 @@ export interface EconomyData {
 export function gdpVsPeers(country: string, peerGroup: string): EconomyData {
   const growthStat = defaultStat("growth_vs_peers.index.json", "gdp_pc_ppp", peerGroup);
   const levelStat = defaultStat("level_vs_peers.index.json", "gdp_pc_ppp", peerGroup);
-  const mine = <T extends { country: string; peer_group: string; year: number }>(rows: T[]) =>
-    rows.filter((r) => r.country === country && r.peer_group === peerGroup).sort((a, b) => a.year - b.year);
+  const own = mine(country, peerGroup);
   return {
     population: rawSeries(country, "worldbank", "population", "SP.POP.TOTL"),
     gdp: rawSeries(country, "worldbank", "gdp_ppp", "NY.GDP.MKTP.PP.KD"),
@@ -188,9 +237,59 @@ export function gdpVsPeers(country: string, peerGroup: string): EconomyData {
       indicator,
       series: onlySeries(country, levelStat.source as SourceKey, indicator),
     })),
-    growth: mine(readJson<GrowthVsPeers[]>(join(COMPUTED_DIR, growthStat.file))),
-    level: mine(readJson<LevelVsPeers[]>(join(COMPUTED_DIR, levelStat.file))),
+    growth: own(readJson<GrowthVsPeers[]>(join(COMPUTED_DIR, growthStat.file))),
+    level: own(readJson<LevelVsPeers[]>(join(COMPUTED_DIR, levelStat.file))),
     growthByCabinet: readJson<CabinetSummaryFile>(join(COMPUTED_DIR, growthStat.cabinet_summary_file)),
     levelByCabinet: readJson<CabinetLevelSummaryFile>(join(COMPUTED_DIR, levelStat.cabinet_summary_file)),
+  };
+}
+
+export interface LabourData {
+  /** KSH table 20.1.1.63, year -> record. */
+  grossEarnings: Map<number, ObservationRecord>;
+  realEarningsIndex: Map<number, ObservationRecord>;
+  cpiIndex: Map<number, ObservationRecord>;
+  /** AMECO real compensation per employee, the default series (RWCDC), level, year -> record. */
+  realCompensation: Map<number, ObservationRecord>;
+  /** Growth vs peers: the default series (RWCDC) first, then the others (RWCDV). */
+  compensation: GrowthStatData[];
+}
+
+export function labourData(country: string, peerGroup: string): LabourData {
+  const ksh = (indicator: string) => onlySeries(country, "ksh", indicator);
+  const def = growthStat(country, peerGroup, "real_compensation_per_employee");
+  const others = readJson<IndexEntry[]>(join(COMPUTED_DIR, "growth_vs_peers.index.json"))
+    .filter((e) => e.indicator === "real_compensation_per_employee" && e.peer_group === peerGroup && !e.default)
+    .map((e) => growthStat(country, peerGroup, e.indicator, e.series));
+  // The country's own code for the default series, as the statistic used it (e.g. HUN.3.1.0.0.RWCDC).
+  const ownSeries = def.records[0]?.source_series;
+  if (!ownSeries) throw new Error(`No ${country} real compensation growth records`);
+  return {
+    grossEarnings: ksh("gross_earnings_monthly"),
+    realEarningsIndex: ksh("real_earnings_index_yoy"),
+    cpiIndex: ksh("cpi_yoy"),
+    realCompensation: rawSeries(country, "ameco", "real_compensation_per_employee", ownSeries),
+    compensation: [def, ...others],
+  };
+}
+
+export interface DemographyData {
+  population: Map<number, ObservationRecord>;
+  fertility: Map<number, ObservationRecord>;
+  lifeExpectancy: Map<number, ObservationRecord>;
+  fertilityVsPeers: LevelStatData;
+  lifeExpectancyVsPeers: LevelStatData;
+}
+
+export function demographyData(country: string, peerGroup: string): DemographyData {
+  const tfr = levelStat(country, peerGroup, "tfr");
+  const le = levelStat(country, peerGroup, "life_expectancy");
+  return {
+    population: onlySeries(country, "worldbank", "population"),
+    // The same series the level statistics use, as named in their index.
+    fertility: rawSeries(country, tfr.source, "tfr", tfr.series),
+    lifeExpectancy: rawSeries(country, le.source, "life_expectancy", le.series),
+    fertilityVsPeers: tfr,
+    lifeExpectancyVsPeers: le,
   };
 }

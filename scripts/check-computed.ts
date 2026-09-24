@@ -29,7 +29,8 @@ import {
   type GrowthVsPeers,
   type LevelVsPeers,
 } from "./lib/vs-peers.ts";
-import { PROCESSED_DIR, V4_COUNTRIES, type ObservationRecord } from "./lib/records.ts";
+import { PROCESSED_DIR, V4_COUNTRIES, recordKey, type ObservationRecord } from "./lib/records.ts";
+import { readSourceNotes, sourceNoteKey } from "./lib/source-notes.ts";
 
 const failures: string[] = [];
 
@@ -380,6 +381,20 @@ for (const stat of LEVEL_STATS) {
   } else {
     console.log(`check: HUN tfr 2012 worldbank notes = ${JSON.stringify(rec.notes)} OK`);
   }
+}
+
+// Hand-maintained source notes (data/manual/source_notes.csv) must be on their records:
+// an ingest that did not apply them would otherwise drop them silently.
+{
+  const notes = readSourceNotes();
+  const missing: string[] = [];
+  for (const n of notes) {
+    const file = JSON.parse(await readFile(join(PROCESSED_DIR, n.country, `${n.source}.json`), "utf-8")) as ObservationRecord[];
+    const rec = file.find((r) => recordKey(r) === sourceNoteKey(n));
+    if (!rec?.notes?.some((x) => x.text === n.text && JSON.stringify(x.codes) === JSON.stringify(n.codes))) missing.push(sourceNoteKey(n));
+  }
+  if (missing.length > 0) failures.push(`source_notes.csv notes missing from processed records: ${missing.join(", ")}`);
+  else console.log(`check: all ${notes.length} source_notes.csv notes are on their processed records OK`);
 }
 
 // Consistency identity: GDP (PPP) / population must match GDP per capita (PPP) within
