@@ -5,7 +5,7 @@
  *   npm run compute:cabinet-summary
  */
 import { summariseFromDisk } from "./lib/cabinet-summary.ts";
-import { GROWTH_STATS } from "./lib/growth.ts";
+import { GROWTH_STATS } from "./lib/vs-peers.ts";
 import { writeFileAtomic } from "./lib/records.ts";
 
 for (const stat of GROWTH_STATS) {

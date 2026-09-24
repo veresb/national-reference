@@ -1,0 +1,477 @@
+/**
+ * Statistics versus peers: a country compared with the unweighted mean of the other
+ * members of its peer group, year by year. Two statistic types share one registry
+ * (PEER_STATS) and one comparison core (compareWithPeers):
+ *
+ *   growth_diff_pp: own year-on-year growth minus the peers' mean growth, in pp;
+ *   level_index:    own value as an index of the peers' mean value (peers = 100).
+ *
+ * The core owns everything the types have in common: explicit source/series
+ * selection, the peer set, the completeness rule, the vintage check, the
+ * reconstructed flag and the inheritance of source notes. The compute script and
+ * the build check both call computeFromDisk on the same inputs.
+ */
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
+import { parseCsv } from "./csv.ts";
+import {
+  PROCESSED_DIR,
+  ROOT,
+  type IndicatorKey,
+  type NoteCode,
+  type ObservationRecord,
+  type SourceKey,
+} from "./records.ts";
+
+export const MANUAL_DIR = join(ROOT, "data", "manual");
+export const COMPUTED_DIR = join(PROCESSED_DIR, "computed");
+
+export type Flag = "reconstructed";
+
+/** The note codes one input country carried on the input values a record used. */
+export interface InheritedNotes {
+  country: string;
+  codes: NoteCode[];
+}
+
+export interface GrowthVsPeers {
+  country: string;
+  year: number;
+  peer_group: string;
+  indicator: IndicatorKey;
+  source: SourceKey;
+  /**
+   * The country's own series code. Every country in one comparison uses the same
+   * series (for AMECO the code differs only in its country prefix).
+   */
+  source_series: string;
+  /** (value[year] / value[year-1] - 1) * 100 */
+  own_growth: number;
+  /** Unweighted mean of the other members' growth in the same year. */
+  peer_avg: number;
+  /** own_growth - peer_avg, in percentage points. */
+  diff_pp: number;
+  peers_used: string[];
+  flags: Flag[];
+  /** Notes on the inputs used (own and peers, year and year-1); absent (never empty) when none. */
+  notes_inherited?: InheritedNotes[];
+  /** Vintage of every input record used (all must agree). */
+  vintage: string;
+}
+
+export interface LevelVsPeers {
+  country: string;
+  year: number;
+  peer_group: string;
+  indicator: IndicatorKey;
+  source: SourceKey;
+  /** As in GrowthVsPeers. */
+  source_series: string;
+  /** value[year] */
+  own_value: number;
+  /** Unweighted mean of the other members' values in the same year. */
+  peer_avg: number;
+  /** own_value / peer_avg * 100 */
+  index: number;
+  peers_used: string[];
+  flags: Flag[];
+  /** Notes on the inputs used (own and peers, this year); absent (never empty) when none. */
+  notes_inherited?: InheritedNotes[];
+  /** Vintage of every input record used (all must agree). */
+  vintage: string;
+}
+
+export interface Skipped {
+  country: string;
+  year: number;
+  reason: string;
+}
+
+interface ReconstructedRange {
+  country: string;
+  indicator: string;
+  source: string;
+  from: number;
+  to: number;
+}
+
+/** peer_groups.csv -> group key -> members (sorted, so peer averages sum in a fixed order). */
+export function parsePeerGroups(text: string): Map<string, string[]> {
+  const groups = new Map<string, string[]>();
+  for (const r of parseCsv(text)) {
+    const group = r["peer_group"] ?? "";
+    const country = r["country"] ?? "";
+    if (!group || !/^[A-Z]{3}$/.test(country)) throw new Error(`peer_groups.csv: bad row ${JSON.stringify(r)}`);
+    const members = groups.get(group) ?? [];
+    if (members.includes(country)) throw new Error(`peer_groups.csv: ${country} listed twice in ${group}`);
+    groups.set(group, [...members, country]);
+  }
+  for (const [g, m] of groups) groups.set(g, [...m].sort());
+  return groups;
+}
+
+export function parseReconstructed(text: string): ReconstructedRange[] {
+  return parseCsv(text).map((r) => {
+    const from = Number(r["year_from"]);
+    const to = Number(r["year_to"]);
+    if (!r["country"] || !r["indicator"] || !r["source"] || !Number.isInteger(from) || !Number.isInteger(to) || from > to) {
+      throw new Error(`reconstructed.csv: bad row ${JSON.stringify(r)}`);
+    }
+    return { country: r["country"], indicator: r["indicator"], source: r["source"], from, to };
+  });
+}
+
+function isReconstructed(
+  ranges: ReconstructedRange[],
+  country: string,
+  indicator: string,
+  source: string,
+  year: number,
+): boolean {
+  return ranges.some(
+    (r) => r.country === country && r.indicator === indicator && r.source === source && year >= r.from && year <= r.to,
+  );
+}
+
+interface Series {
+  values: Map<number, number>;
+  vintages: Map<number, string>;
+  notes: Map<number, NoteCode[]>;
+}
+
+/**
+ * Selects one explicitly named series from a country's records: indicator, source
+ * and source_series must all match. Nothing is taken just because it exists.
+ */
+function selectSeries(
+  country: string,
+  records: ObservationRecord[],
+  indicator: IndicatorKey,
+  source: SourceKey,
+  sourceSeries: string,
+): Series {
+  const rows = records.filter(
+    (r) => r.country === country && r.indicator === indicator && r.source === source && r.source_series === sourceSeries,
+  );
+  if (rows.length === 0) throw new Error(`${country} ${indicator} ${source} ${sourceSeries}: no records`);
+  const values = new Map<number, number>();
+  const vintages = new Map<number, string>();
+  const notes = new Map<number, NoteCode[]>();
+  for (const r of rows) {
+    if (r.forecast) continue; // actual values only
+    values.set(r.year, r.value);
+    vintages.set(r.year, r.vintage);
+    const codes = (r.notes ?? []).flatMap((n) => n.codes);
+    if (codes.length > 0) notes.set(r.year, codes);
+  }
+  return { values, vintages, notes };
+}
+
+interface PeerInputs {
+  peerGroup: string;
+  members: string[];
+  indicator: IndicatorKey;
+  source: SourceKey;
+  /** The series code for each country; one series per comparison, never mixed. */
+  seriesFor: (country: string) => string;
+  recordsByCountry: Map<string, ObservationRecord[]>;
+  reconstructed: ReconstructedRange[];
+}
+
+/** What a statistic type measures per country and year, from which input years. */
+interface Measure {
+  /** The input years a value for `year` is computed from. */
+  inputYears: (year: number) => number[];
+  /** The measure from one country's values for those years, in the same order. */
+  of: (values: number[]) => number;
+}
+
+/** One country-year compared with its peers; the type-independent part of a record. */
+interface Comparison {
+  country: string;
+  year: number;
+  sourceSeries: string;
+  own: number;
+  peerAvg: number;
+  peers: string[];
+  flags: Flag[];
+  notesInherited: InheritedNotes[];
+  vintage: string;
+}
+
+/**
+ * The shared core. A year is computed only if the country and every peer have all
+ * its input years; the inputs must share one vintage; any reconstructed input sets
+ * the flag; every input's note codes are inherited, per country.
+ */
+function compareWithPeers(inputs: PeerInputs, measure: Measure): { comparisons: Comparison[]; skipped: Skipped[] } {
+  const { peerGroup, members, indicator, source, seriesFor, recordsByCountry, reconstructed } = inputs;
+  if (members.length < 2) throw new Error(`Peer group ${peerGroup} needs at least 2 members`);
+
+  const series = new Map<string, Series>();
+  for (const c of members) {
+    const records = recordsByCountry.get(c);
+    if (!records) throw new Error(`No records loaded for ${c}`);
+    series.set(c, selectSeries(c, records, indicator, source, seriesFor(c)));
+  }
+
+  const valueOf = (c: string, years: number[]): number | null => {
+    const vs = years.map((y) => series.get(c)!.values.get(y));
+    return vs.every((v) => v !== undefined) ? measure.of(vs as number[]) : null;
+  };
+
+  const comparisons: Comparison[] = [];
+  const skipped: Skipped[] = [];
+  for (const country of members) {
+    const own = series.get(country)!;
+    const peers = members.filter((m) => m !== country);
+    for (const year of [...own.values.keys()].sort((a, b) => a - b)) {
+      const years = measure.inputYears(year);
+      const used = [country, ...peers];
+      const missing = used.filter((c) => valueOf(c, years) === null);
+      if (missing.length > 0) {
+        skipped.push({ country, year, reason: `no value for ${years.join(" and ")}: ${missing.join(", ")}` });
+        continue;
+      }
+
+      const ownValue = valueOf(country, years)!;
+      const peerValues = peers.map((p) => valueOf(p, years)!);
+      const peerAvg = peerValues.reduce((a, b) => a + b, 0) / peerValues.length;
+
+      const vintages = new Set(used.flatMap((c) => years.map((y) => series.get(c)!.vintages.get(y)!)));
+      if (vintages.size !== 1) {
+        throw new Error(`${country} ${year}: inputs have mixed vintages (${[...vintages].join(", ")})`);
+      }
+
+      const reconstructedInput = used.some((c) =>
+        years.some((y) => isReconstructed(reconstructed, c, indicator, source, y)),
+      );
+      const notesInherited = used.flatMap((c) => {
+        const codes = new Set(years.flatMap((y) => series.get(c)!.notes.get(y) ?? []));
+        return codes.size > 0 ? [{ country: c, codes: [...codes].sort() }] : [];
+      });
+
+      comparisons.push({
+        country,
+        year,
+        sourceSeries: seriesFor(country),
+        own: ownValue,
+        peerAvg,
+        peers,
+        flags: reconstructedInput ? ["reconstructed"] : [],
+        notesInherited,
+        vintage: [...vintages][0]!,
+      });
+    }
+  }
+  comparisons.sort((a, b) => a.country.localeCompare(b.country) || a.year - b.year);
+  return { comparisons, skipped };
+}
+
+const GROWTH: Measure = {
+  inputYears: (year) => [year - 1, year],
+  of: ([prev, v]) => (v! / prev! - 1) * 100,
+};
+
+const LEVEL: Measure = {
+  inputYears: (year) => [year],
+  of: ([v]) => v!,
+};
+
+export function computeGrowthVsPeers(inputs: PeerInputs): { results: GrowthVsPeers[]; skipped: Skipped[] } {
+  const { comparisons, skipped } = compareWithPeers(inputs, GROWTH);
+  const results = comparisons.map(
+    (c): GrowthVsPeers => ({
+      country: c.country,
+      year: c.year,
+      peer_group: inputs.peerGroup,
+      indicator: inputs.indicator,
+      source: inputs.source,
+      source_series: c.sourceSeries,
+      own_growth: c.own,
+      peer_avg: c.peerAvg,
+      diff_pp: c.own - c.peerAvg,
+      peers_used: c.peers,
+      flags: c.flags,
+      ...(c.notesInherited.length > 0 ? { notes_inherited: c.notesInherited } : {}),
+      vintage: c.vintage,
+    }),
+  );
+  return { results, skipped };
+}
+
+export function computeLevelVsPeers(inputs: PeerInputs): { results: LevelVsPeers[]; skipped: Skipped[] } {
+  const { comparisons, skipped } = compareWithPeers(inputs, LEVEL);
+  const results = comparisons.map(
+    (c): LevelVsPeers => ({
+      country: c.country,
+      year: c.year,
+      peer_group: inputs.peerGroup,
+      indicator: inputs.indicator,
+      source: inputs.source,
+      source_series: c.sourceSeries,
+      own_value: c.own,
+      peer_avg: c.peerAvg,
+      index: (c.own / c.peerAvg) * 100,
+      peers_used: c.peers,
+      flags: c.flags,
+      ...(c.notesInherited.length > 0 ? { notes_inherited: c.notesInherited } : {}),
+      vintage: c.vintage,
+    }),
+  );
+  return { results, skipped };
+}
+
+// ---- Published statistics versus peers ------------------------------------------
+
+export type StatType = "growth_diff_pp" | "level_index";
+
+interface StatBase {
+  type: StatType;
+  peerGroup: string;
+  indicator: IndicatorKey;
+  source: SourceKey;
+  /** Series label shared by all countries (for AMECO, the code without the country prefix). */
+  series: string;
+  seriesFor: (country: string) => string;
+  /** The series shown by default when an indicator has several. One per (type, indicator). */
+  isDefault: boolean;
+  file: string;
+}
+
+export interface GrowthStat extends StatBase {
+  type: "growth_diff_pp";
+  /** Output of the provisional cabinet summary built from this statistic. */
+  cabinetSummaryFile: string;
+}
+
+export interface LevelStat extends StatBase {
+  type: "level_index";
+}
+
+export type PeerStat = GrowthStat | LevelStat;
+
+export const GROWTH_VS_PEERS_FILE = join(COMPUTED_DIR, "growth_vs_peers.json");
+export const GROWTH_STATS_INDEX_FILE = join(COMPUTED_DIR, "growth_vs_peers.index.json");
+export const LEVEL_STATS_INDEX_FILE = join(COMPUTED_DIR, "level_vs_peers.index.json");
+export const CABINET_SUMMARY_FILE = join(COMPUTED_DIR, "cabinet_summary_vs_peers.json");
+
+const ameco = (suffix: string) => (country: string) => `${country}.${suffix}`;
+
+/** A World Bank level-index statistic for one indicator: the series code is the same for every country. */
+const worldbankLevel = (indicator: IndicatorKey, series: string): LevelStat => ({
+  type: "level_index",
+  peerGroup: "V4",
+  indicator,
+  source: "worldbank",
+  series,
+  seriesFor: () => series,
+  isDefault: true,
+  file: join(COMPUTED_DIR, `level_vs_peers.${indicator}.${series}.json`),
+});
+
+export const PEER_STATS: PeerStat[] = [
+  {
+    type: "growth_diff_pp",
+    peerGroup: "V4",
+    indicator: "gdp_pc_ppp",
+    source: "worldbank",
+    series: "NY.GDP.PCAP.PP.KD",
+    seriesFor: () => "NY.GDP.PCAP.PP.KD",
+    isDefault: true,
+    file: GROWTH_VS_PEERS_FILE, // name kept from before the statistic was parameterised
+    cabinetSummaryFile: CABINET_SUMMARY_FILE, // likewise
+  },
+  {
+    type: "growth_diff_pp",
+    peerGroup: "V4",
+    indicator: "real_compensation_per_employee",
+    source: "ameco",
+    series: "3.1.0.0.RWCDC",
+    seriesFor: ameco("3.1.0.0.RWCDC"),
+    isDefault: true,
+    file: join(COMPUTED_DIR, "growth_vs_peers.real_compensation_per_employee.RWCDC.json"),
+    cabinetSummaryFile: join(COMPUTED_DIR, "cabinet_summary_vs_peers.real_compensation_per_employee.RWCDC.json"),
+  },
+  {
+    type: "growth_diff_pp",
+    peerGroup: "V4",
+    indicator: "real_compensation_per_employee",
+    source: "ameco",
+    series: "3.1.0.0.RWCDV",
+    seriesFor: ameco("3.1.0.0.RWCDV"),
+    isDefault: false,
+    file: join(COMPUTED_DIR, "growth_vs_peers.real_compensation_per_employee.RWCDV.json"),
+    cabinetSummaryFile: join(COMPUTED_DIR, "cabinet_summary_vs_peers.real_compensation_per_employee.RWCDV.json"),
+  },
+  worldbankLevel("gdp_pc_ppp", "NY.GDP.PCAP.PP.KD"),
+  worldbankLevel("tfr", "SP.DYN.TFRT.IN"),
+  worldbankLevel("life_expectancy", "SP.DYN.LE00.IN"),
+];
+
+export const GROWTH_STATS = PEER_STATS.filter((s): s is GrowthStat => s.type === "growth_diff_pp");
+export const LEVEL_STATS = PEER_STATS.filter((s): s is LevelStat => s.type === "level_index");
+
+function checkDefaults(stats: PeerStat[]): void {
+  for (const ind of new Set(stats.map((s) => s.indicator))) {
+    const defaults = stats.filter((s) => s.indicator === ind && s.isDefault).length;
+    if (defaults !== 1) throw new Error(`PEER_STATS: ${stats[0]!.type} ${ind} has ${defaults} default series, expected 1`);
+  }
+}
+
+/** The index written next to the growth files: which file holds what, and the default series. */
+export function growthStatsIndex(): object {
+  checkDefaults(GROWTH_STATS);
+  return GROWTH_STATS.map((s) => ({
+    file: s.file.split("/").pop(),
+    peer_group: s.peerGroup,
+    indicator: s.indicator,
+    source: s.source,
+    series: s.series,
+    default: s.isDefault,
+    cabinet_summary_file: s.cabinetSummaryFile.split("/").pop(),
+  }));
+}
+
+/** The same for the level-index files. */
+export function levelStatsIndex(): object {
+  checkDefaults(LEVEL_STATS);
+  return LEVEL_STATS.map((s) => ({
+    file: s.file.split("/").pop(),
+    type: s.type,
+    peer_group: s.peerGroup,
+    indicator: s.indicator,
+    source: s.source,
+    series: s.series,
+    default: s.isDefault,
+  }));
+}
+
+/** Loads the manual files and the members' processed records for one statistic. */
+async function loadInputs(stat: PeerStat): Promise<PeerInputs> {
+  const { peerGroup, indicator, source, seriesFor } = stat;
+  const groups = parsePeerGroups(await readFile(join(MANUAL_DIR, "peer_groups.csv"), "utf-8"));
+  const members = groups.get(peerGroup);
+  if (!members) throw new Error(`peer_groups.csv has no group ${peerGroup}`);
+  const reconstructed = parseReconstructed(await readFile(join(MANUAL_DIR, "reconstructed.csv"), "utf-8"));
+
+  const recordsByCountry = new Map<string, ObservationRecord[]>();
+  for (const c of members) {
+    // Processed files are one per (country, source); indicator, source and series
+    // are still selected explicitly inside selectSeries.
+    const text = await readFile(join(PROCESSED_DIR, c, `${source}.json`), "utf-8");
+    recordsByCountry.set(c, JSON.parse(text) as ObservationRecord[]);
+  }
+  return { peerGroup, members, indicator, source, seriesFor, recordsByCountry, reconstructed };
+}
+
+type Computed<T> = { results: T[]; skipped: Skipped[] };
+
+/** Loads one statistic's inputs from disk and computes it. */
+export async function computeFromDisk(stat: GrowthStat): Promise<Computed<GrowthVsPeers>>;
+export async function computeFromDisk(stat: LevelStat): Promise<Computed<LevelVsPeers>>;
+export async function computeFromDisk(stat: PeerStat): Promise<Computed<GrowthVsPeers | LevelVsPeers>>;
+export async function computeFromDisk(stat: PeerStat): Promise<Computed<GrowthVsPeers | LevelVsPeers>> {
+  const inputs = await loadInputs(stat);
+  return stat.type === "growth_diff_pp" ? computeGrowthVsPeers(inputs) : computeLevelVsPeers(inputs);
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "file": "level_vs_peers.gdp_pc_ppp.NY.GDP.PCAP.PP.KD.json",
+    "type": "level_index",
+    "peer_group": "V4",
+    "indicator": "gdp_pc_ppp",
+    "source": "worldbank",
+    "series": "NY.GDP.PCAP.PP.KD",
+    "default": true
+  },
+  {
+    "file": "level_vs_peers.tfr.SP.DYN.TFRT.IN.json",
+    "type": "level_index",
+    "peer_group": "V4",
+    "indicator": "tfr",
+    "source": "worldbank",
+    "series": "SP.DYN.TFRT.IN",
+    "default": true
+  },
+  {
+    "file": "level_vs_peers.life_expectancy.SP.DYN.LE00.IN.json",
+    "type": "level_index",
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "series": "SP.DYN.LE00.IN",
+    "default": true
+  }
+]

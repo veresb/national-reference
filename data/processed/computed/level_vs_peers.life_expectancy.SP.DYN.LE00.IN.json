@@ -1,0 +1,4682 @@
+[
+  {
+    "country": "CZE",
+    "year": 1960,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.3487804878049,
+    "peer_avg": 68.65114634146343,
+    "index": 102.47284165933314,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1961,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.5126829268293,
+    "peer_avg": 69.1460162601626,
+    "index": 101.97649371660778,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1962,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.7868292682927,
+    "peer_avg": 68.52099186991869,
+    "index": 101.84737167958266,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1963,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.3043902439025,
+    "peer_avg": 69.29439024390244,
+    "index": 101.45754944439955,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1964,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.459512195122,
+    "peer_avg": 69.67670731707317,
+    "index": 101.12348144479127,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1965,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.1631707317073,
+    "peer_avg": 69.57858536585364,
+    "index": 100.8401800105303,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1966,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.3848780487805,
+    "peer_avg": 70.0089024390244,
+    "index": 100.5370397144614,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1967,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.2641463414634,
+    "peer_avg": 69.9190162601626,
+    "index": 100.49361404058746,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1968,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.8407317073171,
+    "peer_avg": 69.96217073170733,
+    "index": 99.82642187467864,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1969,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.3670731707317,
+    "peer_avg": 69.6098455284553,
+    "index": 99.65123847656815,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1970,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.440243902439,
+    "peer_avg": 69.581837398374,
+    "index": 99.79650796640458,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1971,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.6770731707317,
+    "peer_avg": 69.50906504065043,
+    "index": 100.24170679030573,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1972,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.1765853658537,
+    "peer_avg": 70.20956910569106,
+    "index": 99.95302101941729,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1973,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.0226829268293,
+    "peer_avg": 70.06761788617884,
+    "index": 99.93586914939434,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1974,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.0865853658537,
+    "peer_avg": 70.1810975609756,
+    "index": 99.86533098169377,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1975,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.4146341463415,
+    "peer_avg": 70.0520081300813,
+    "index": 100.51765256405902,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1976,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.5326829268293,
+    "peer_avg": 70.23082113821137,
+    "index": 100.42981383917451,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1977,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.5734146341463,
+    "peer_avg": 70.22453658536584,
+    "index": 100.49680363266813,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1978,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.6439024390244,
+    "peer_avg": 70.05718699186991,
+    "index": 100.83748073873218,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1979,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.749512195122,
+    "peer_avg": 70.37043902439024,
+    "index": 100.53868240128554,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1980,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.2780487804878,
+    "peer_avg": 69.85593495934963,
+    "index": 100.60426336199467,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1981,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.7221951219512,
+    "peer_avg": 70.27325203252029,
+    "index": 100.63885344202252,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1982,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.8078048780488,
+    "peer_avg": 70.38308943089434,
+    "index": 100.60343393645921,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1983,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.5914634146341,
+    "peer_avg": 70.1508943089431,
+    "index": 100.62803063315309,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1984,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.8375609756098,
+    "peer_avg": 70.19227642276424,
+    "index": 100.91930990948215,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1985,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.0463414634146,
+    "peer_avg": 70.08520325203254,
+    "index": 101.37138535209169,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1986,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.9973170731707,
+    "peer_avg": 70.34780487804876,
+    "index": 100.92328708230187,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1987,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.4456097560976,
+    "peer_avg": 70.5458536585366,
+    "index": 101.27542024215354,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1988,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.6414634146342,
+    "peer_avg": 70.85430894308944,
+    "index": 101.11094792015687,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1989,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.6756097560976,
+    "peer_avg": 70.51065040650407,
+    "index": 101.65217501594068,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1990,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.3839024390244,
+    "peer_avg": 70.37951219512196,
+    "index": 101.42710600368731,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.8982926829268,
+    "peer_avg": 70.28260162601627,
+    "index": 102.29884924509176,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.2717073170732,
+    "peer_avg": 70.66747967479674,
+    "index": 102.27010733884796,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.7678048780488,
+    "peer_avg": 71.04837398373984,
+    "index": 102.42008479279552,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.9726829268293,
+    "peer_avg": 71.15495934959351,
+    "index": 102.55459857450704,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.0748780487805,
+    "peer_avg": 71.31268292682931,
+    "index": 102.47108235117068,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.7146341463415,
+    "peer_avg": 71.7429268292683,
+    "index": 102.74829506435583,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.8248780487805,
+    "peer_avg": 72.01788617886176,
+    "index": 102.50908762502546,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.5146341463415,
+    "peer_avg": 72.03552845528456,
+    "index": 103.44150413583183,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.6682926829268,
+    "peer_avg": 72.20780487804876,
+    "index": 103.4075094915758,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.9682926829268,
+    "peer_avg": 72.6821138211382,
+    "index": 103.14544905423995,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.1731707317073,
+    "peer_avg": 73.2837398373984,
+    "index": 102.57824027335553,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.2219512195122,
+    "peer_avg": 73.4837398373984,
+    "index": 102.36543674282234,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.1707317073171,
+    "peer_avg": 73.5008130081301,
+    "index": 102.2719730991306,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.7219512195122,
+    "peer_avg": 73.8178861788618,
+    "index": 102.57940878452796,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.9243902439025,
+    "peer_avg": 73.84959349593497,
+    "index": 102.80948973413338,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.5243902439024,
+    "peer_avg": 74.1487804878049,
+    "index": 103.2038419788822,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.7243902439025,
+    "peer_avg": 74.20081300813007,
+    "index": 103.40101022275311,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.9756097560976,
+    "peer_avg": 74.65040650406506,
+    "index": 103.11478980614248,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.0780487804878,
+    "peer_avg": 74.83658536585368,
+    "index": 102.99514389075381,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.4243902439025,
+    "peer_avg": 75.18861788617883,
+    "index": 102.97355161004316,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.8731707317073,
+    "peer_avg": 75.83739837398377,
+    "index": 102.68439108061744,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 78.0756097560976,
+    "peer_avg": 75.9731707317073,
+    "index": 102.76734405598904,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 78.1756097560976,
+    "peer_avg": 76.32601626016259,
+    "index": 102.42328053599776,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 78.8243902439024,
+    "peer_avg": 76.72601626016261,
+    "index": 102.73489239507056,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 78.5780487804878,
+    "peer_avg": 76.52764227642275,
+    "index": 102.67930180921927,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 79.0268292682927,
+    "peer_avg": 77.0268292682927,
+    "index": 102.59649789430354,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 78.9780487804878,
+    "peer_avg": 76.91219512195124,
+    "index": 102.68598972537575,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 79.0292682926829,
+    "peer_avg": 76.97804878048784,
+    "index": 102.66468109375487,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 79.2292682926829,
+    "peer_avg": 77.29674796747967,
+    "index": 102.50013147515116,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 78.2268292682927,
+    "peer_avg": 76.22845528455287,
+    "index": 102.6215590704024,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.2219512195122,
+    "peer_avg": 74.67723577235773,
+    "index": 103.4076186950889,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 78.9292682926829,
+    "peer_avg": 76.66341463414635,
+    "index": 102.95558666327307,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 79.8268292682927,
+    "peer_avg": 77.649593495935,
+    "index": 102.8039242375064,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "CZE",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 79.9780487804878,
+    "peer_avg": 77.83495934959355,
+    "index": 102.75337643753191,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1960,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 68.0031707317073,
+    "peer_avg": 69.43301626016263,
+    "index": 97.94068354585409,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1961,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 68.9360975609756,
+    "peer_avg": 69.67154471544717,
+    "index": 98.94440814040325,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1962,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 67.8658536585366,
+    "peer_avg": 69.16131707317074,
+    "index": 98.12689597385258,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1963,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 68.8741463414634,
+    "peer_avg": 69.77113821138214,
+    "index": 98.71437976660039,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1964,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.3809756097561,
+    "peer_avg": 70.03621951219513,
+    "index": 99.06442137082381,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1965,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.0712195121951,
+    "peer_avg": 69.94256910569105,
+    "index": 98.75419275465956,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1966,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.8224390243902,
+    "peer_avg": 70.19638211382117,
+    "index": 99.46729008223724,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1967,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.4070731707317,
+    "peer_avg": 70.20470731707316,
+    "index": 98.86384520807272,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1968,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.230243902439,
+    "peer_avg": 70.1656666666667,
+    "index": 98.66683691801637,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1969,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.3146341463415,
+    "peer_avg": 69.62732520325203,
+    "index": 99.55090755533445,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1970,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.1646341463415,
+    "peer_avg": 69.67370731707317,
+    "index": 99.26934680192204,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1971,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.0524390243903,
+    "peer_avg": 69.71727642276423,
+    "index": 99.04638070721184,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1972,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.6646341463415,
+    "peer_avg": 70.38021951219514,
+    "index": 98.98325783748139,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1973,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.5180487804878,
+    "peer_avg": 70.23582926829268,
+    "index": 98.97804226805235,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1974,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.2480487804878,
+    "peer_avg": 70.46060975609757,
+    "index": 98.27909383724169,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1975,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.29,
+    "peer_avg": 70.42688617886179,
+    "index": 98.38572136218765,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1976,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.5731707317073,
+    "peer_avg": 70.55065853658536,
+    "index": 98.61448804992916,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1977,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.8480487804878,
+    "peer_avg": 70.466325203252,
+    "index": 99.12259306699924,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1978,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.3939024390244,
+    "peer_avg": 70.47385365853658,
+    "index": 98.46758597203323,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1979,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.6153658536585,
+    "peer_avg": 70.74848780487807,
+    "index": 98.39837997054485,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1980,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.0617073170732,
+    "peer_avg": 70.26138211382117,
+    "index": 98.29255451479088,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1981,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.1392682926829,
+    "peer_avg": 70.80089430894307,
+    "index": 97.6531002433252,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1982,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.3578048780488,
+    "peer_avg": 70.86642276422766,
+    "index": 97.87118098059213,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1983,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 68.9736585365854,
+    "peer_avg": 70.690162601626,
+    "index": 97.57179216758357,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1984,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.0258536585366,
+    "peer_avg": 70.79617886178863,
+    "index": 97.49940571410198,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1985,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 68.9721951219512,
+    "peer_avg": 70.77658536585368,
+    "index": 97.45058307832267,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1986,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.1734146341463,
+    "peer_avg": 70.95577235772357,
+    "index": 97.48807226762113,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1987,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.6512195121951,
+    "peer_avg": 71.14398373983744,
+    "index": 97.90177025635626,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1988,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.0234146341463,
+    "peer_avg": 71.3936585365854,
+    "index": 98.08072043018089,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1989,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.4617073170732,
+    "peer_avg": 71.24861788617886,
+    "index": 97.4920066913294,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1990,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.3156097560976,
+    "peer_avg": 71.0689430894309,
+    "index": 97.5329120469303,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.3770731707317,
+    "peer_avg": 71.1230081300813,
+    "index": 97.54518965767541,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.1170731707317,
+    "peer_avg": 71.7190243902439,
+    "index": 96.37202089454782,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.1012195121951,
+    "peer_avg": 72.27056910569107,
+    "index": 95.61460545735983,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.469756097561,
+    "peer_avg": 72.32260162601627,
+    "index": 96.05538868304619,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.7917073170732,
+    "peer_avg": 72.40707317073173,
+    "index": 96.3879691042177,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.3287804878049,
+    "peer_avg": 72.87154471544716,
+    "index": 96.51062120671192,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.7024390243902,
+    "peer_avg": 73.05869918699186,
+    "index": 96.77483969900577,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.5578048780488,
+    "peer_avg": 73.35447154471548,
+    "index": 96.18746259393077,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.6770731707317,
+    "peer_avg": 73.5382113821138,
+    "index": 96.1093176491399,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.2463414634146,
+    "peer_avg": 73.92276422764226,
+    "index": 96.37943359912012,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.2487804878049,
+    "peer_avg": 74.25853658536587,
+    "index": 97.2935689417329,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.3487804878049,
+    "peer_avg": 74.44146341463417,
+    "index": 97.1888208119,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.3,
+    "peer_avg": 74.4577235772358,
+    "index": 97.10208226417562,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.6487804878049,
+    "peer_avg": 74.84227642276424,
+    "index": 97.06917528460937,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.6487804878049,
+    "peer_avg": 74.94146341463416,
+    "index": 96.94070168586866,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.0975609756098,
+    "peer_avg": 75.2910569105691,
+    "index": 97.08664478230828,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.1512195121951,
+    "peer_avg": 75.39186991869921,
+    "index": 97.027994651253,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.7024390243903,
+    "peer_avg": 75.74146341463417,
+    "index": 97.307915244413,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.9048780487805,
+    "peer_avg": 75.89430894308943,
+    "index": 97.37868237814679,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.2073170731707,
+    "peer_avg": 76.2609756097561,
+    "index": 97.30706495666352,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.8585365853659,
+    "peer_avg": 76.84227642276424,
+    "index": 97.41842650979731,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.0634146341463,
+    "peer_avg": 76.97723577235773,
+    "index": 97.51378297881323,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.5658536585366,
+    "peer_avg": 77.1959349593496,
+    "index": 97.8883845351813,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.7634146341463,
+    "peer_avg": 77.74634146341464,
+    "index": 97.44949178064996,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.5682926829269,
+    "peer_avg": 77.53089430894306,
+    "index": 97.46861990499472,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.0634146341464,
+    "peer_avg": 78.01463414634146,
+    "index": 97.498905771275,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.8170731707317,
+    "peer_avg": 77.9658536585366,
+    "index": 97.24394669336166,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.0658536585366,
+    "peer_avg": 77.9658536585366,
+    "index": 97.56303572545829,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.3195121951219,
+    "peer_avg": 78.26666666666667,
+    "index": 97.51215357128011,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.419512195122,
+    "peer_avg": 77.16422764227643,
+    "index": 97.73895819285238,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.0658536585366,
+    "peer_avg": 75.72926829268293,
+    "index": 97.80347193146318,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.8682926829268,
+    "peer_avg": 77.68373983739838,
+    "index": 97.66302812110807,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.5707317073171,
+    "peer_avg": 78.73495934959352,
+    "index": 97.25124943207632,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "HUN",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.7243902439025,
+    "peer_avg": 78.91951219512197,
+    "index": 97.2185307661403,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1960,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 67.6804878048781,
+    "peer_avg": 69.54057723577237,
+    "index": 97.32517401374484,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1961,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 67.7780487804878,
+    "peer_avg": 70.05756097560976,
+    "index": 96.74622958125025,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1962,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 67.4268292682927,
+    "peer_avg": 69.30765853658536,
+    "index": 97.2862605547411,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1963,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 68.3756097560976,
+    "peer_avg": 69.93731707317075,
+    "index": 97.76698995267543,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1964,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 68.6292682926829,
+    "peer_avg": 70.2867886178862,
+    "index": 97.64177542067769,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1965,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.4292682926829,
+    "peer_avg": 69.82321951219511,
+    "index": 99.43578766166262,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1966,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.8268292682927,
+    "peer_avg": 70.194918699187,
+    "index": 99.47561812490771,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1967,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.4243902439024,
+    "peer_avg": 70.19893495934961,
+    "index": 98.89664320990661,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1968,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.219512195122,
+    "peer_avg": 69.83591056910569,
+    "index": 100.5492899324864,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1969,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.719512195122,
+    "peer_avg": 69.49236585365854,
+    "index": 100.3268651724159,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1970,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.8682926829268,
+    "peer_avg": 69.43915447154474,
+    "index": 100.61800610138178,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1971,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.6121951219512,
+    "peer_avg": 69.5306910569106,
+    "index": 100.11722027179897,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1972,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.6658536585366,
+    "peer_avg": 70.04647967479677,
+    "index": 100.88423285026656,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1973,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.6634146341463,
+    "peer_avg": 69.8540406504065,
+    "index": 101.1586645184785,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1974,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.1170731707317,
+    "peer_avg": 69.83760162601627,
+    "index": 101.83206684497424,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1975,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.5609756097561,
+    "peer_avg": 70.00322764227643,
+    "index": 100.7967460733808,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1976,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.6560975609756,
+    "peer_avg": 70.18968292682926,
+    "index": 100.66450597110199,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1977,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.4024390243902,
+    "peer_avg": 70.28152845528454,
+    "index": 100.17203747807304,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1978,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.3512195121951,
+    "peer_avg": 70.15474796747968,
+    "index": 100.28005452290485,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1979,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.7512195121951,
+    "peer_avg": 70.3698699186992,
+    "index": 100.5419216973635,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1980,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.0975609756098,
+    "peer_avg": 69.91609756097563,
+    "index": 100.25954454119226,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1981,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.0512195121951,
+    "peer_avg": 70.16357723577234,
+    "index": 101.26510407734773,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1982,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.1024390243903,
+    "peer_avg": 70.2848780487805,
+    "index": 101.16321034951841,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1983,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71,
+    "peer_avg": 70.01471544715447,
+    "index": 101.40725352742339,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1984,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.8,
+    "peer_avg": 70.2047967479675,
+    "index": 100.84780994975206,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1985,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.5487804878049,
+    "peer_avg": 70.2510569105691,
+    "index": 100.4237994278361,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1986,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.8487804878049,
+    "peer_avg": 70.3973170731707,
+    "index": 100.64130769950359,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1987,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.8975609756098,
+    "peer_avg": 70.72853658536587,
+    "index": 100.23897622996898,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1988,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.3317073170732,
+    "peer_avg": 70.95756097560978,
+    "index": 100.52728185174237,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1989,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.0439024390244,
+    "peer_avg": 70.72121951219513,
+    "index": 100.45627455105411,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1990,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.890243902439,
+    "peer_avg": 70.54406504065044,
+    "index": 100.49072712437123,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.5878048780488,
+    "peer_avg": 70.71943089430893,
+    "index": 99.81387574165176,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.090243902439,
+    "peer_avg": 71.06130081300813,
+    "index": 100.04072974896283,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.5951219512195,
+    "peer_avg": 71.43926829268294,
+    "index": 100.21816245079391,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.6951219512195,
+    "peer_avg": 71.58081300813011,
+    "index": 100.1596921553216,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.8926829268293,
+    "peer_avg": 71.70674796747971,
+    "index": 100.25929911008362,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.2463414634146,
+    "peer_avg": 72.23235772357727,
+    "index": 100.01935938446151,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.6463414634146,
+    "peer_avg": 72.41073170731707,
+    "index": 100.32537960954441,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.9975609756098,
+    "peer_avg": 72.54121951219513,
+    "index": 100.62907884163425,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.0439024390244,
+    "peer_avg": 72.74926829268291,
+    "index": 100.40499946357689,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.7487804878049,
+    "peer_avg": 73.08861788617882,
+    "index": 100.90323585356909,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.2,
+    "peer_avg": 73.60813008130084,
+    "index": 100.8040822638008,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.4975609756098,
+    "peer_avg": 73.72520325203254,
+    "index": 101.04761694713397,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.5975609756098,
+    "peer_avg": 73.6918699186992,
+    "index": 101.2290243929348,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.8463414634146,
+    "peer_avg": 74.109756097561,
+    "index": 100.99391146947498,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.9951219512195,
+    "peer_avg": 74.15934959349596,
+    "index": 101.12699526398872,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.1439024390244,
+    "peer_avg": 74.6089430894309,
+    "index": 100.71701772929858,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.2439024390244,
+    "peer_avg": 74.69430894308944,
+    "index": 100.7357903215273,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.5439024390244,
+    "peer_avg": 75.1276422764228,
+    "index": 100.55407057906865,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.6951219512195,
+    "peer_avg": 75.29756097560977,
+    "index": 100.52798652500645,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.2463414634146,
+    "peer_avg": 75.58130081300813,
+    "index": 100.87990103802503,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.6951219512195,
+    "peer_avg": 76.23008130081303,
+    "index": 100.61004873990804,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.7463414634146,
+    "peer_avg": 76.41626016260163,
+    "index": 100.43195165545997,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77,
+    "peer_avg": 76.7178861788618,
+    "index": 100.36772887678431,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.6024390243903,
+    "peer_avg": 77.13333333333331,
+    "index": 100.6081750532286,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.4512195121951,
+    "peer_avg": 76.90325203252034,
+    "index": 100.712541362286,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.8512195121951,
+    "peer_avg": 77.4186991869919,
+    "index": 100.55867681806241,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.7536585365854,
+    "peer_avg": 77.32032520325204,
+    "index": 100.56043909825038,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.6024390243903,
+    "peer_avg": 77.45365853658537,
+    "index": 100.19208968383934,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.9048780487805,
+    "peer_avg": 77.7382113821138,
+    "index": 100.21439477922571,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.4,
+    "peer_avg": 76.83739837398376,
+    "index": 99.4307480689874,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.3512195121951,
+    "peer_avg": 75.3008130081301,
+    "index": 100.06694018570496,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.1560975609756,
+    "peer_avg": 77.25447154471544,
+    "index": 99.87266240804857,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 78.2585365853659,
+    "peer_avg": 78.17235772357726,
+    "index": 100.11024211664868,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "POL",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 78.409756097561,
+    "peer_avg": 78.3577235772358,
+    "index": 100.06640381821954,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1960,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.2697804878049,
+    "peer_avg": 68.67747967479677,
+    "index": 102.31851957955944,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1961,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.7239024390244,
+    "peer_avg": 69.07560975609756,
+    "index": 102.3862151760178,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1962,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.2702926829268,
+    "peer_avg": 68.359837398374,
+    "index": 102.79470425510146,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1963,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.6334146341463,
+    "peer_avg": 69.18471544715452,
+    "index": 102.09395843811535,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1964,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.0198780487805,
+    "peer_avg": 69.489918699187,
+    "index": 102.20169972599406,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1965,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.2352682926829,
+    "peer_avg": 69.55455284552843,
+    "index": 100.97867848948185,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1966,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.3774390243903,
+    "peer_avg": 70.01138211382114,
+    "index": 100.52285342685285,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1967,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.9255853658537,
+    "peer_avg": 69.69853658536583,
+    "index": 101.76050867149127,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1968,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.436756097561,
+    "peer_avg": 69.76349593495935,
+    "index": 100.96506081522824,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1969,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.7953902439024,
+    "peer_avg": 69.46707317073174,
+    "index": 100.4726225795691,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1970,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.7125853658537,
+    "peer_avg": 69.4910569105691,
+    "index": 100.31878699955547,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1971,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 69.8625609756098,
+    "peer_avg": 69.44723577235773,
+    "index": 100.59804425422125,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1972,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.2982195121951,
+    "peer_avg": 70.16902439024393,
+    "index": 100.18411987778633,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1973,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.0213902439024,
+    "peer_avg": 70.0680487804878,
+    "index": 99.93340968187715,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1974,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.1781707317073,
+    "peer_avg": 70.15056910569108,
+    "index": 100.03934626100414,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1975,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.3050487804878,
+    "peer_avg": 70.08853658536587,
+    "index": 100.3089124208753,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1976,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.4631951219512,
+    "peer_avg": 70.2539837398374,
+    "index": 100.29779290935095,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1977,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.4231219512195,
+    "peer_avg": 70.27463414634144,
+    "index": 100.21129644669347,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1978,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.4264390243902,
+    "peer_avg": 70.12967479674796,
+    "index": 100.42316498472627,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1979,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.7447317073171,
+    "peer_avg": 70.3720325203252,
+    "index": 100.52961265099776,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1980,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.4085365853659,
+    "peer_avg": 69.81243902439026,
+    "index": 100.85385580178252,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1981,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.6292682926829,
+    "peer_avg": 70.3042276422764,
+    "index": 100.462334430385,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1982,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.6890243902439,
+    "peer_avg": 70.4226829268293,
+    "index": 100.3782040847426,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1983,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.4790243902439,
+    "peer_avg": 70.18837398373984,
+    "index": 100.41410049842641,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1984,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.7509756097561,
+    "peer_avg": 70.22113821138214,
+    "index": 100.75452693002359,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1985,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.7346341463415,
+    "peer_avg": 70.18910569105691,
+    "index": 100.7772266791456,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1986,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.0212195121951,
+    "peer_avg": 70.33983739837397,
+    "index": 100.96870015488106,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1987,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.0887804878049,
+    "peer_avg": 70.6647967479675,
+    "index": 100.59999286681538,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1988,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.2078048780488,
+    "peer_avg": 70.9988617886179,
+    "index": 100.29429075927017,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1989,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.0263414634146,
+    "peer_avg": 70.72707317073173,
+    "index": 100.42313117066281,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1990,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.9326829268293,
+    "peer_avg": 70.52991869918701,
+    "index": 100.57105443345272,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 70.8829268292683,
+    "peer_avg": 70.62105691056911,
+    "index": 100.37080996823768,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 71.7951219512195,
+    "peer_avg": 70.82634146341464,
+    "index": 101.36782511674033,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.4487804878049,
+    "peer_avg": 71.15471544715446,
+    "index": 101.8186637842878,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.3,
+    "peer_avg": 71.37918699186993,
+    "index": 101.29003011512998,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.2536585365854,
+    "peer_avg": 71.58642276422768,
+    "index": 100.93207028175621,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.6536585365854,
+    "peer_avg": 72.09658536585367,
+    "index": 100.77267622024657,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.7048780487805,
+    "peer_avg": 72.39121951219511,
+    "index": 100.43328257031581,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.5512195121951,
+    "peer_avg": 72.69000000000004,
+    "index": 99.80907898224662,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 72.9024390243902,
+    "peer_avg": 72.79642276422764,
+    "index": 100.14563388712922,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.0512195121951,
+    "peer_avg": 73.32113821138209,
+    "index": 99.63186782724401,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.4024390243903,
+    "peer_avg": 73.8739837398374,
+    "index": 99.36169041985372,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.6048780487805,
+    "peer_avg": 74.02276422764231,
+    "index": 99.43546261312711,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.6048780487805,
+    "peer_avg": 74.0227642276423,
+    "index": 99.43546261312713,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.9585365853659,
+    "peer_avg": 74.40569105691057,
+    "index": 99.3990318950164,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 73.9048780487805,
+    "peer_avg": 74.5227642276423,
+    "index": 99.17087592594612,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.2048780487805,
+    "peer_avg": 74.9219512195122,
+    "index": 99.04290643922133,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.2073170731707,
+    "peer_avg": 75.039837398374,
+    "index": 98.89056219460659,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.7048780487805,
+    "peer_avg": 75.40731707317076,
+    "index": 99.06847365527054,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.909756097561,
+    "peer_avg": 75.55934959349594,
+    "index": 99.14028707310253,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.1121951219512,
+    "peer_avg": 75.95934959349593,
+    "index": 98.88472653323342,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 75.9585365853659,
+    "peer_avg": 76.47560975609757,
+    "index": 99.32387179078303,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.109756097561,
+    "peer_avg": 76.62845528455283,
+    "index": 99.3230984690143,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.4121951219512,
+    "peer_avg": 76.9138211382114,
+    "index": 99.34780770369113,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.8121951219512,
+    "peer_avg": 77.39674796747967,
+    "index": 99.24473203218554,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.5634146341463,
+    "peer_avg": 77.19918699186992,
+    "index": 99.17645200358058,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.1658536585366,
+    "peer_avg": 77.64715447154474,
+    "index": 99.38014365589596,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.1658536585366,
+    "peer_avg": 77.51626016260163,
+    "index": 99.54795741779854,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.2658536585366,
+    "peer_avg": 77.5658536585366,
+    "index": 99.6132318722093,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 77.6658536585366,
+    "peer_avg": 77.81788617886177,
+    "index": 99.80463036482934,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.8658536585366,
+    "peer_avg": 76.68211382113823,
+    "index": 100.23961237926609,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 74.6146341463415,
+    "peer_avg": 75.54634146341463,
+    "index": 98.76670756118038,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 76.9658536585366,
+    "peer_avg": 77.31788617886177,
+    "index": 99.54469458785927,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 78.119512195122,
+    "peer_avg": 78.2186991869919,
+    "index": 99.87319273664629,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  },
+  {
+    "country": "SVK",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "life_expectancy",
+    "source": "worldbank",
+    "source_series": "SP.DYN.LE00.IN",
+    "own_value": 78.3707317073171,
+    "peer_avg": 78.37073170731709,
+    "index": 100.00000000000003,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-07-13"
+  }
+]

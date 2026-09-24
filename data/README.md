@@ -21,6 +21,8 @@ data/processed/    normalised records
   computed/growth_vs_peers.json        GDP per capita growth versus the peer-group average
   computed/growth_vs_peers.<indicator>.<series>.json  the same statistic for other indicators/series
   computed/growth_vs_peers.index.json  which file holds which (indicator, source, series); the default series
+  computed/level_vs_peers.<indicator>.<series>.json  level index versus the peer-group average (peers = 100)
+  computed/level_vs_peers.index.json   the same index for the level files
   computed/cabinet_summary_vs_peers.json  provisional average vs V4 per Hungarian cabinet (GDP)
   computed/cabinet_summary_vs_peers.<indicator>.<series>.json  the same for the other statistics
 ```
@@ -107,8 +109,9 @@ comparable, so the data keeps that information instead of dropping it at ingest.
 - The ingest fails if the extract does not cover every country and series it ingests, so a
   missing note cannot be mistaken for "no footnote". It prints any footnote it could not
   attach because the year has no value.
-- *Not yet propagated.* Notes live on the ingested records only. Carrying them into computed
-  statistics, e.g. flagging a growth rate that spans a break in series, is deferred.
+- *Propagated to computed statistics.* Every statistic versus peers inherits the note codes of
+  the input values it used, as `notes_inherited` (see
+  [Computed statistics](#computed-statistics-dataprocessedcomputed)).
 - *Build check.* Hungary `tfr` 2012 must carry a `break_in_series` note. Provenance: the
   diagnostic's reading of `WDIfootnote.csv`; not independently verified by hand.
 
@@ -275,13 +278,19 @@ a flag instead of excluding them.
 |---|---|---|---|---|
 | CZE, SVK | `gdp_pc_ppp` | `worldbank` | 1990–1992 | pre-1993 values published separately by the World Bank for the Czechoslovak successor states; construction method undocumented |
 
+Czech and Slovak fertility and life expectancy before 1993 are deliberately not listed; see
+[`level_vs_peers*.json`](#level_vs_peersjson-level-index-versus-the-peer-average) for why.
+
 ## Computed statistics (`data/processed/computed/`)
 
 ### `growth_vs_peers*.json`: growth versus the peer average
 
-One statistic, computed for several (indicator, source, series) combinations. They are
-defined once in `GROWTH_STATS` (`scripts/lib/growth.ts`) and built together by
-`npm run compute:growth-vs-peers`:
+One statistic, computed for several (indicator, source, series) combinations. Every statistic
+versus peers, growth and level alike, is defined once in `PEER_STATS`
+(`scripts/lib/vs-peers.ts`), with a `type` of `growth_diff_pp` (this section) or `level_index`
+(next section). All are built together by `npm run compute:vs-peers`. The two types share one
+implementation of series selection, the peer set, the completeness rule, the vintage check, the
+reconstructed flag and note inheritance.
 
 | File | Indicator | Source | Series | Default |
 |---|---|---|---|---|
@@ -312,6 +321,7 @@ Built from the processed files of the peer group's members, `peer_groups.csv` an
 | `diff_pp` | `own_growth - peer_avg`, in percentage points |
 | `peers_used` | The members averaged in `peer_avg` |
 | `flags` | `["reconstructed"]` if the country's own growth or any peer growth used touches a year listed in `reconstructed.csv` for this indicator and source (either year of a growth rate counts); otherwise `[]` |
+| `notes_inherited` | Optional. The source note codes of every input value used (own and peers, both the year and the year before), as a list of `{ "country", "codes" }`, one entry per country that has any. Absent (never empty) when no input carries a note. None of the current growth statistics has one: GDP and AMECO inputs carry no notes. |
 | `vintage` | The source vintage of every input value used (all inputs must share one vintage, or the computation fails) |
 
 Values are stored at full precision. Rules:
@@ -327,7 +337,7 @@ Values are stored at full precision. Rules:
   reconstructed flags. The flag is matched on (country, indicator, source), not assumed.
 
 **Build check.** `npm run build` runs `scripts/check-computed.ts` after type-checking. It
-recomputes every statistic in `GROWTH_STATS`, and the index, from the processed inputs. It fails
+recomputes every statistic in `PEER_STATS`, and both indexes, from the processed inputs. It fails
 if any committed file differs from that result (a stale output). It also checks one known value: Hungary, 2015, V4 must give
 `diff_pp` = −0.7439 (tolerance 0.0001). That value was computed by hand by the Strategist from
 the four countries' `gdp_pc_ppp` values for 2014 and 2015 as stored in the processed files. It
@@ -338,6 +348,52 @@ A second known value covers real compensation: Hungary, 2015, V4, series RWCDC m
 countries' 2014 and 2015 RWCDC levels, reported verbatim from the processed AMECO files before
 the check existed. It checks the arithmetic, not the data.
 
+### `level_vs_peers*.json`: level index versus the peer average
+
+Where a country stands relative to its peers, as opposed to which way it moved (growth). The
+index for country c in year y is `value_c[y] / mean(value_p[y] for the other members p) * 100`:
+100 means the unweighted average of the other members, and the country is never part of its own
+average.
+
+| File | Indicator | Source | Series | Years |
+|---|---|---|---|---|
+| `level_vs_peers.gdp_pc_ppp.NY.GDP.PCAP.PP.KD.json` | `gdp_pc_ppp` | `worldbank` | `NY.GDP.PCAP.PP.KD` | 1990–2025 |
+| `level_vs_peers.tfr.SP.DYN.TFRT.IN.json` | `tfr` | `worldbank` | `SP.DYN.TFRT.IN` | 1960–2024 |
+| `level_vs_peers.life_expectancy.SP.DYN.LE00.IN.json` | `life_expectancy` | `worldbank` | `SP.DYN.LE00.IN` | 1960–2024 |
+
+`level_vs_peers.index.json` lists them with `type` and `default`. The rules are those of the
+growth statistics: one source and one series per comparison, selected by explicit code; actual
+values only; a year is computed only if the country and **all** its peers have a value for it;
+mixed vintages fail. One record per (country, year, peer group):
+
+| Field | Meaning |
+|---|---|
+| `country`, `year`, `peer_group`, `indicator`, `source`, `source_series` | As for growth |
+| `own_value` | The country's value in the year |
+| `peer_avg` | Unweighted mean of the other members' values in the year |
+| `index` | `own_value / peer_avg * 100` |
+| `peers_used` | The members averaged in `peer_avg` |
+| `flags` | `["reconstructed"]` if the country's or any peer's value for the year is listed in `reconstructed.csv`; otherwise `[]` |
+| `notes_inherited` | Optional. The note codes of every input value used that year (own and peers), as a list of `{ "country", "codes" }`. Absent (never empty) when none. Currently only fertility inputs carry notes. |
+| `vintage` | The shared source vintage of every input |
+
+**Czechia and Slovakia before 1993: demographic values are not flagged.** For these years the
+World Bank's fertility and life expectancy values refer to the territory of today's successor
+state. The World Bank cites the Czech and Slovak national statistical offices as their sources,
+and Czechoslovakia collected vital statistics by constituent republic. They are therefore treated
+as collected regional data, not reconstructions, and `reconstructed.csv` has no rows for them.
+GDP is different: Czechoslovak national accounts were compiled at federal level, and the World
+Bank does not document how the pre-1993 values were split between the successor states, so
+Czech and Slovak GDP per capita for 1990–1992 is flagged. This treatment is a judgement, open to
+revision.
+
+**Build checks.** Hungary, 2015, V4 must give `index` = 88.05 for `gdp_pc_ppp`, 102.10 for
+`tfr` and 97.47 for `life_expectancy` (tolerance 0.01 each). The Strategist computed them by
+hand from the four countries' 2015 values: for GDP, as reported verbatim in an earlier report;
+for fertility and life expectancy, as reported verbatim from the processed files before these
+checks existed. They check the arithmetic, not the data. Every level file and its index must
+also match a fresh computation.
+
 ### `cabinet_summary_vs_peers*.json`: provisional average vs V4, per cabinet
 
 > **This is not the GAP statistic.** The cumulative GAP statistic is not yet specified. The
@@ -345,7 +401,7 @@ the check existed. It checks the arithmetic, not the data.
 > looked at by cabinet before the real statistic is designed.
 
 Built by `npm run compute:cabinet-summary`. There is one file per growth-vs-peers statistic in
-`GROWTH_STATS`, all computed by the same code; each statistic's `cabinetSummaryFile` names its
+`PEER_STATS` (level statistics have none), all computed by the same code; each statistic's `cabinetSummaryFile` names its
 output:
 
 | File | From |
@@ -435,6 +491,11 @@ cabinet(s) in office:
 - GDP per capita (World Bank), 1991–2025;
 - real compensation per employee, AMECO series RWCDC (private consumption deflator),
   1996–2025.
+
+A third yearly table shows level indices: Year | Cabinet | GDP/capita index | TFR index | Life
+expectancy index, from 1990 (the first year all three exist) to 2025, with Hungary's own value in
+smaller type under each index and "—" where a year has no value. § marks an index with inherited
+source notes; the notes are listed below the table (e.g. "PL fertility: estimated, preliminary").
 
 Below them, one combined per-cabinet table has the columns: Cabinet | PM | From | To | GDP t |
 GDP t+1 | Real comp. t | Real comp. t+1. The real compensation columns use the default series,

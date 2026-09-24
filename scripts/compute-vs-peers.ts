@@ -1,19 +1,27 @@
 /**
- * Computes every growth-vs-peers statistic in GROWTH_STATS (one file per indicator
- * and series) plus the index naming the default series. See data/README.md.
+ * Computes every statistic in PEER_STATS (growth versus peers and level index versus
+ * peers; one file per statistic, indicator and series) plus the two indexes naming
+ * the default series. See data/README.md.
  *
- *   npm run compute:growth-vs-peers
+ *   npm run compute:vs-peers
  */
-import { GROWTH_STATS, GROWTH_STATS_INDEX_FILE, computeFromDisk, growthStatsIndex } from "./lib/growth.ts";
+import {
+  GROWTH_STATS_INDEX_FILE,
+  LEVEL_STATS_INDEX_FILE,
+  PEER_STATS,
+  computeFromDisk,
+  growthStatsIndex,
+  levelStatsIndex,
+} from "./lib/vs-peers.ts";
 import { writeFileAtomic } from "./lib/records.ts";
 
 async function main(): Promise<void> {
-  for (const stat of GROWTH_STATS) {
+  for (const stat of PEER_STATS) {
     const { results, skipped } = await computeFromDisk(stat);
     await writeFileAtomic(stat.file, JSON.stringify(results, null, 2) + "\n");
     const years = results.map((r) => r.year);
     console.log(
-      `${stat.indicator} ${stat.source} ${stat.series}${stat.isDefault ? " (default)" : ""}: ` +
+      `${stat.type} ${stat.indicator} ${stat.source} ${stat.series}${stat.isDefault ? " (default)" : ""}: ` +
         `${results.length} records, ${Math.min(...years)}-${Math.max(...years)} -> ${stat.file}`,
     );
     const byYear = new Map<number, string[]>();
@@ -23,6 +31,7 @@ async function main(): Promise<void> {
     }
   }
   await writeFileAtomic(GROWTH_STATS_INDEX_FILE, JSON.stringify(growthStatsIndex(), null, 2) + "\n");
+  await writeFileAtomic(LEVEL_STATS_INDEX_FILE, JSON.stringify(levelStatsIndex(), null, 2) + "\n");
 }
 
 await main();

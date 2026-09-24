@@ -10,7 +10,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { parseCsv } from "./csv.ts";
-import { CABINET_SUMMARY_FILE, MANUAL_DIR, type Flag, type GrowthStat, type GrowthVsPeers } from "./growth.ts";
+import { CABINET_SUMMARY_FILE, MANUAL_DIR, type Flag, type GrowthStat, type GrowthVsPeers } from "./vs-peers.ts";
 import { PROCESSED_DIR } from "./records.ts";
 
 /** Cabinets are Hungarian; the statistic (and its peer group) comes from GROWTH_STATS. */

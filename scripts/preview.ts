@@ -1,6 +1,7 @@
 /**
  * Crude preview: one self-contained HTML page of Hungary's growth vs the V4 average
- * by year (GDP per capita; real compensation per employee, RWCDC), with the
+ * by year (GDP per capita; real compensation per employee, RWCDC) and its level
+ * index vs the V4 average (GDP per capita, fertility, life expectancy), with the
  * cabinet(s) in office. Generated output, not committed (preview/ is git-ignored).
  *
  *   npm run preview   ->  preview/hungary.html
@@ -14,12 +15,36 @@ import {
   type CabinetSummaryFile,
   type CabinetYearsFile,
 } from "./lib/cabinet-summary.ts";
-import { GROWTH_STATS, GROWTH_VS_PEERS_FILE, type GrowthVsPeers } from "./lib/growth.ts";
+import {
+  GROWTH_STATS,
+  GROWTH_VS_PEERS_FILE,
+  LEVEL_STATS,
+  type GrowthVsPeers,
+  type InheritedNotes,
+  type LevelVsPeers,
+} from "./lib/vs-peers.ts";
+import type { IndicatorKey, NoteCode } from "./lib/records.ts";
 import { ROOT, writeFileAtomic } from "./lib/records.ts";
 
 const OUT = join(ROOT, "preview", "hungary.html");
 const RECON = "†";
 const UNQUALIFIED = "‡";
+const NOTED = "§";
+
+const COUNTRY_SHORT: Record<string, string> = { HUN: "HU", CZE: "CZ", POL: "PL", SVK: "SK" };
+const NOTE_LABEL: Record<NoteCode, string> = {
+  break_in_series: "break in series",
+  estimated: "estimated",
+  preliminary: "preliminary",
+  other: "other note",
+};
+
+/** "CZ fertility: break in series; PL fertility: estimated, preliminary" */
+function notesText(notes: InheritedNotes[], label: string): string {
+  return notes
+    .map((n) => `${COUNTRY_SHORT[n.country] ?? n.country} ${label}: ${n.codes.map((c) => NOTE_LABEL[c]).join(", ")}`)
+    .join("; ");
+}
 
 function esc(s: string): string {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -67,13 +92,16 @@ async function main(): Promise<void> {
   const hunComp = hunRows(compensation);
   const compYears = hunComp.length > 0 ? `${hunComp[0]!.year}–${hunComp[hunComp.length - 1]!.year}` : "";
 
-  const yearTable = (records: GrowthVsPeers[]) => {
-    const rows = records.map((g) => {
-    const cabinets = cabinetYears.records
-      .filter((r) => r.year === g.year)
+  const cabinetsIn = (year: number) =>
+    cabinetYears.records
+      .filter((r) => r.year === year)
       .sort((a, b) => a.from.localeCompare(b.from))
       .map((r) => shortName(r.cabinet_name))
       .join(" / ");
+
+  const yearTable = (records: GrowthVsPeers[]) => {
+    const rows = records.map((g) => {
+    const cabinets = cabinetsIn(g.year);
     const recon = g.flags.includes("reconstructed");
     return `<tr${recon ? ' class="recon"' : ""}>
   <td>${g.year}${recon ? ` <span class="mark" title="reconstructed input">${RECON}</span>` : ""}</td>
@@ -122,6 +150,47 @@ ${rows.join("\n")}
 </tr>`;
   });
   const gdpYears = `${hun[0]?.year}–${hun[hun.length - 1]?.year}`;
+
+  // ---- level index vs V4 ----
+  const levelColumns: { indicator: IndicatorKey; heading: string; noteLabel: string; raw: (v: number) => string }[] = [
+    { indicator: "gdp_pc_ppp", heading: "GDP/capita index", noteLabel: "GDP per capita", raw: (v) => `$${Math.round(v).toLocaleString("en-US")}` },
+    { indicator: "tfr", heading: "TFR index", noteLabel: "fertility", raw: (v) => v.toFixed(2) },
+    { indicator: "life_expectancy", heading: "Life expectancy index", noteLabel: "life expectancy", raw: (v) => `${v.toFixed(1)} y` },
+  ];
+  const levelByIndicator = new Map<IndicatorKey, Map<number, LevelVsPeers>>();
+  const levelVintages = new Set<string>();
+  for (const col of levelColumns) {
+    const stat = LEVEL_STATS.find((s) => s.indicator === col.indicator && s.isDefault);
+    if (!stat) throw new Error(`LEVEL_STATS has no default ${col.indicator} statistic`);
+    const records = (JSON.parse(await readFile(stat.file, "utf-8")) as LevelVsPeers[]).filter(
+      (r) => r.country === "HUN" && r.peer_group === "V4",
+    );
+    for (const r of records) levelVintages.add(r.vintage);
+    levelByIndicator.set(col.indicator, new Map(records.map((r) => [r.year, r])));
+  }
+  const levelYears = levelColumns.map((col) => [...levelByIndicator.get(col.indicator)!.keys()]);
+  const levelFrom = Math.max(...levelYears.map((ys) => Math.min(...ys))); // first year all three exist
+  const levelTo = Math.max(...levelYears.flat());
+  const levelNotes: string[] = [];
+  const levelRows: string[] = [];
+  for (let year = levelFrom; year <= levelTo; year++) {
+    const noted: string[] = [];
+    const cells = levelColumns.map((col) => {
+      const r = levelByIndicator.get(col.indicator)!.get(year);
+      if (!r) return `<td class="num na">—</td>`;
+      if (r.notes_inherited) noted.push(notesText(r.notes_inherited, col.noteLabel));
+      const marks =
+        (r.notes_inherited ? ` <span class="mark" title="inherited source notes">${NOTED}</span>` : "") +
+        (r.flags.includes("reconstructed") ? ` <span class="mark" title="reconstructed input">${RECON}</span>` : "");
+      return `<td class="num">${r.index.toFixed(2)}${marks}<br><span class="sub">${esc(col.raw(r.own_value))}</span></td>`;
+    });
+    if (noted.length > 0) levelNotes.push(`<li>${year}: ${esc(noted.join("; "))}</li>`);
+    levelRows.push(`<tr>
+  <td>${year}</td>
+  <td>${esc(cabinetsIn(year))}</td>
+  ${cells.join("\n  ")}
+</tr>`);
+  }
 
   const html = `<!doctype html>
 <html lang="en">
@@ -174,6 +243,26 @@ ${yearTable(hunComp)}
 <p class="note">Compensation per employee includes employers' social contributions, so changes in the employer contribution
 rate move it, notably from 2017. It is not the same measure as KSH gross real earnings (average gross earnings of full-time
 employees deflated by the consumer price index).</p>
+
+<h2>Level vs V4, ${levelFrom}–${levelTo}</h2>
+<p class="muted">Index: Hungary's value as a share of the unweighted mean of Czechia, Poland and Slovakia in the same year,
+× 100 (100 = the V4 average excl. HU). Below each index, Hungary's own value. World Bank: GDP per capita, PPP (constant 2021
+international $); total fertility rate (births per woman); life expectancy at birth (years). Vintage ${esc([...levelVintages].join(", "))}.</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Year</th><th>Cabinet</th>${levelColumns.map((c) => `<th class="num">${esc(c.heading)}</th>`).join("")}</tr></thead>
+<tbody>
+${levelRows.join("\n")}
+</tbody>
+</table>
+</div>
+<p class="note">${NOTED} Inherited source notes: a World Bank footnote on Hungary's or a peer's value for that year.</p>
+<ul class="note">
+${levelNotes.join("\n")}
+</ul>
+<p class="note">${RECON} Reconstructed input: Czech or Slovak GDP per capita for 1990–1992 (see above). "—": no value for
+Hungary or a peer that year. Levels say where Hungary stands relative to its neighbours, growth which way it moved; neither
+is causal.</p>
 
 <h2>By cabinet: provisional average vs V4 (pp)</h2>
 <div class="scroll">

@@ -18,11 +18,15 @@ import {
   GROWTH_STATS,
   GROWTH_STATS_INDEX_FILE,
   GROWTH_VS_PEERS_FILE,
+  LEVEL_STATS,
+  LEVEL_STATS_INDEX_FILE,
   MANUAL_DIR,
   computeFromDisk,
   growthStatsIndex,
+  levelStatsIndex,
   type GrowthVsPeers,
-} from "./lib/growth.ts";
+  type LevelVsPeers,
+} from "./lib/vs-peers.ts";
 import { PROCESSED_DIR, type ObservationRecord } from "./lib/records.ts";
 
 const failures: string[] = [];
@@ -52,11 +56,11 @@ function requireClose(label: string, actual: number | null | undefined, expected
 const fresh = new Map<string, GrowthVsPeers[]>(); // stat file -> freshly computed results
 for (const stat of GROWTH_STATS) {
   const { results } = await computeFromDisk(stat);
-  await requireFresh(stat.file, results, "npm run compute:growth-vs-peers");
+  await requireFresh(stat.file, results, "npm run compute:vs-peers");
   fresh.set(stat.file, results);
 }
 const growth = fresh.get(GROWTH_VS_PEERS_FILE) ?? []; // the GDP statistic, used by the cabinet summary below
-await requireFresh(GROWTH_STATS_INDEX_FILE, growthStatsIndex(), "npm run compute:growth-vs-peers");
+await requireFresh(GROWTH_STATS_INDEX_FILE, growthStatsIndex(), "npm run compute:vs-peers");
 
 // Known value: Hungary, 2015, V4 peer group, diff_pp = -0.7439 (tolerance 0.0001).
 // Provenance: computed by hand by the Strategist from the four countries' gdp_pc_ppp
@@ -85,6 +89,55 @@ requireClose(
     )?.diff_pp,
     -1.4421,
     0.0001,
+  );
+}
+
+// ---- level index vs peers --------------------------------------------------------
+
+// Every level statistic, plus its index, must match a fresh computation.
+const levels = new Map<string, LevelVsPeers[]>(); // stat file -> freshly computed results
+for (const stat of LEVEL_STATS) {
+  const { results } = await computeFromDisk(stat);
+  await requireFresh(stat.file, results, "npm run compute:vs-peers");
+  levels.set(stat.file, results);
+}
+await requireFresh(LEVEL_STATS_INDEX_FILE, levelStatsIndex(), "npm run compute:vs-peers");
+
+// Known value: Hungary, 2015, V4, gdp_pc_ppp level index = 88.05 (tolerance 0.01).
+// Provenance: computed by hand by the Strategist from the four countries' 2015
+// gdp_pc_ppp values reported verbatim in an earlier report (HUN 31485.5675425634,
+// CZE 42066.5759800801, POL 31700.3682364154, SVK 33507.7913603774). It checks the
+// arithmetic, not the data.
+{
+  const gdpLevel = LEVEL_STATS.find((s) => s.indicator === "gdp_pc_ppp" && s.series === "NY.GDP.PCAP.PP.KD");
+  requireClose(
+    "level_vs_peers gdp_pc_ppp HUN 2015 V4 index",
+    (gdpLevel ? levels.get(gdpLevel.file) : undefined)?.find(
+      (r) => r.country === "HUN" && r.year === 2015 && r.peer_group === "V4",
+    )?.index,
+    88.05,
+    0.01,
+  );
+}
+
+// Known values: Hungary, 2015, V4, tfr level index = 102.10 and life_expectancy level
+// index = 97.47 (tolerance 0.01 each). Provenance: computed by hand by the Strategist
+// from the four countries' 2015 values reported verbatim from the processed files
+// before these checks existed (tfr: HUN 1.46, CZE 1.57, POL 1.32, SVK 1.4;
+// life_expectancy: HUN 75.5682926829269, CZE 78.5780487804878, POL 77.4512195121951,
+// SVK 76.5634146341463). They check the arithmetic, not the data.
+for (const [indicator, series, expected] of [
+  ["tfr", "SP.DYN.TFRT.IN", 102.1],
+  ["life_expectancy", "SP.DYN.LE00.IN", 97.47],
+] as const) {
+  const stat = LEVEL_STATS.find((s) => s.indicator === indicator && s.series === series);
+  requireClose(
+    `level_vs_peers ${indicator} HUN 2015 V4 index`,
+    (stat ? levels.get(stat.file) : undefined)?.find(
+      (r) => r.country === "HUN" && r.year === 2015 && r.peer_group === "V4",
+    )?.index,
+    expected,
+    0.01,
   );
 }
 
