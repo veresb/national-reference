@@ -6,7 +6,8 @@
     "indicator": "gdp_pc_ppp",
     "source": "worldbank",
     "series": "NY.GDP.PCAP.PP.KD",
-    "default": true
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_level_vs_peers.gdp_pc_ppp.NY.GDP.PCAP.PP.KD.json"
   },
   {
     "file": "level_vs_peers.tfr.SP.DYN.TFRT.IN.json",
@@ -15,7 +16,8 @@
     "indicator": "tfr",
     "source": "worldbank",
     "series": "SP.DYN.TFRT.IN",
-    "default": true
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_level_vs_peers.tfr.SP.DYN.TFRT.IN.json"
   },
   {
     "file": "level_vs_peers.life_expectancy.SP.DYN.LE00.IN.json",
@@ -24,6 +26,7 @@
     "indicator": "life_expectancy",
     "source": "worldbank",
     "series": "SP.DYN.LE00.IN",
-    "default": true
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_level_vs_peers.life_expectancy.SP.DYN.LE00.IN.json"
   }
 ]

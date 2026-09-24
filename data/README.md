@@ -24,7 +24,8 @@ data/processed/    normalised records
   computed/level_vs_peers.<indicator>.<series>.json  level index versus the peer-group average (peers = 100)
   computed/level_vs_peers.index.json   the same index for the level files
   computed/cabinet_summary_vs_peers.json  provisional average vs V4 per Hungarian cabinet (GDP)
-  computed/cabinet_summary_vs_peers.<indicator>.<series>.json  the same for the other statistics
+  computed/cabinet_summary_vs_peers.<indicator>.<series>.json  the same for the other growth statistics
+  computed/cabinet_summary_level_vs_peers.<indicator>.<series>.json  entry and exit level index per cabinet
 ```
 
 Regenerate with `npm run ingest` (or `npm run ingest:worldbank` / `ingest:ameco` / `ingest:ksh`).
@@ -361,7 +362,8 @@ average.
 | `level_vs_peers.tfr.SP.DYN.TFRT.IN.json` | `tfr` | `worldbank` | `SP.DYN.TFRT.IN` | 1960–2024 |
 | `level_vs_peers.life_expectancy.SP.DYN.LE00.IN.json` | `life_expectancy` | `worldbank` | `SP.DYN.LE00.IN` | 1960–2024 |
 
-`level_vs_peers.index.json` lists them with `type` and `default`. The rules are those of the
+`level_vs_peers.index.json` lists them with `type`, `default` and, as the growth index does,
+`cabinet_summary_file`. The rules are those of the
 growth statistics: one source and one series per comparison, selected by explicit code; actual
 values only; a year is computed only if the country and **all** its peers have a value for it;
 mixed vintages fail. One record per (country, year, peer group):
@@ -401,7 +403,7 @@ also match a fresh computation.
 > looked at by cabinet before the real statistic is designed.
 
 Built by `npm run compute:cabinet-summary`. There is one file per growth-vs-peers statistic in
-`PEER_STATS` (level statistics have none), all computed by the same code; each statistic's `cabinetSummaryFile` names its
+`PEER_STATS` (level statistics get a different kind of summary; see the next section), all computed by the same code; each statistic's `cabinetSummaryFile` names its
 output:
 
 | File | From |
@@ -483,6 +485,71 @@ days 260 in 2009 and 148 in 2010) and from the series' start year (1996). They c
 weighting, lag and qualification logic, not the data. Every summary file must also match a
 fresh computation.
 
+### `cabinet_summary_level_vs_peers*.json`: entry and exit index, per cabinet
+
+A level has no meaningful day-weighted average, so the cabinet summary of a level statistic
+asks a different question: where did Hungary stand when the cabinet took over, and where when it
+handed over? Each statistic's `cabinetSummaryFile` in `PEER_STATS` names its output, and
+`npm run compute:cabinet-summary` builds these together with the growth summaries. The summary
+kind follows the statistic's `type`; cabinet terms, end dates and qualification are shared code.
+
+| File | From |
+|---|---|
+| `cabinet_summary_level_vs_peers.gdp_pc_ppp.NY.GDP.PCAP.PP.KD.json` | GDP per capita level index |
+| `cabinet_summary_level_vs_peers.tfr.SP.DYN.TFRT.IN.json` | fertility level index |
+| `cabinet_summary_level_vs_peers.life_expectancy.SP.DYN.LE00.IN.json` | life expectancy level index |
+
+**The majority-year rule.**
+- Each calendar year belongs to the cabinet that was in office for the majority (more than half)
+  of its days, according to `processed/HUN/cabinet_years.json`. For the current, partial year,
+  only the days counted so far (through `as_of`) are used. **So the current year's majority depends
+  on `as_of`**: as of 2026-09-23, 2026 belongs to the Magyar cabinet by 134 days to 132.
+- If no cabinet holds a strict majority of a year's days (including a tie), the computation
+  fails instead of picking one.
+- Lag 0 ("t"): entry year = the year before the cabinet's first majority year; exit year = its
+  last majority year.
+- Lag 1 ("t+1"): entry year = the first majority year; exit year = the year after the last
+  majority year.
+- A cabinet with no majority year (Németh, whose only counted year is 1990) gets no values.
+- `entry_index` and `exit_index` are Hungary's level index for those years. `change` =
+  `exit_index − entry_index`, in index points. If only one of the two years has a value, that
+  value is stored and `change` is left empty (`null`).
+
+**Chaining.** Majority years are consecutive and each belongs to exactly one cabinet, so every
+cabinet's entry year is the previous cabinet's exit year, under both lags. The changes therefore
+sum to the change over the whole period: the last exit index minus the first entry index,
+provided no cabinet between them lacks a change.
+
+There are two records per cabinet, one for each lag:
+
+| Field | Meaning |
+|---|---|
+| `cabinet_key` | As in `cabinets.csv` |
+| `lag` | 0 or 1 |
+| `majority_years` | The cabinet's majority years (empty if none) |
+| `entry_year`, `entry_index` | See above; the year is `null` without majority years, the index `null` without a value |
+| `exit_year`, `exit_index` | Likewise |
+| `change` | `exit_index − entry_index`, or `null` unless both exist |
+| `qualified` | The cabinet's total days in office since 1990-01-01 ≥ 365 (the same `QUALIFYING_DAYS` as above). Unqualified cabinets keep their values. |
+| `flags` | Flags of the entry and exit years' level records |
+| `notes_inherited` | Optional. Notes of the entry and exit years' level records, merged per country; absent (never empty) when none. |
+
+The file is `{ "as_of": ..., "records": [...] }`, like the growth summaries.
+
+**Build checks.** Every level summary must match a fresh computation. The lag-0 majority years,
+entry year and exit year of every cabinet must match a table derived by hand by the Strategist
+from `cabinet_years.json` as of 2026-09-23. That checks the rule, not the data. The table is
+valid only for that `as_of`: if `cabinet_years.json` has a different one, the check fails with a
+message asking for the table to be re-derived. For each level statistic and lag, the non-empty
+changes must also sum to the last exit index minus the first entry index (chaining). A gap in the
+chain is reported and the comparison is skipped for that statistic and lag.
+
+Two known values check the entry/exit lookup and the subtraction, not the underlying data. Lag 0,
+GDP per capita, Horn: `change` = −7.2194. Lag 0, fertility, Második Orbán: `change` = +8.7210
+(tolerance 0.0001 each). The Strategist computed both by hand as exit minus entry from the
+full-precision level-index values reported by an earlier run (GDP 1998 97.57249072472214 and
+1994 104.79191431680688; fertility 2013 99.7555012224939 and 2009 91.0344827586207).
+
 ## Preview page
 
 `npm run preview` writes `preview/hungary.html`, a single self-contained static page. It has
@@ -496,6 +563,11 @@ A third yearly table shows level indices: Year | Cabinet | GDP/capita index | TF
 expectancy index, from 1990 (the first year all three exist) to 2025, with Hungary's own value in
 smaller type under each index and "—" where a year has no value. § marks an index with inherited
 source notes; the notes are listed below the table (e.g. "PL fertility: estimated, preliminary").
+
+A second per-cabinet table shows the level summaries: Cabinet | GDP/capita | Fertility | Life
+expectancy. Each cell reads "entry → exit (change)" under lag 0, with the lag-1 values and the
+years used in the tooltip. The markers are the same: ‡ unqualified (italic), † reconstructed,
+§ inherited notes (listed below the table), "—" no value or no majority year.
 
 Below them, one combined per-cabinet table has the columns: Cabinet | PM | From | To | GDP t |
 GDP t+1 | Real comp. t | Real comp. t+1. The real compensation columns use the default series,

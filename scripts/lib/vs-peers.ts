@@ -337,12 +337,16 @@ interface StatBase {
   /** The series shown by default when an indicator has several. One per (type, indicator). */
   isDefault: boolean;
   file: string;
+  /**
+   * Output of the per-cabinet summary built from this statistic. Its kind follows
+   * the statistic type (see cabinet-summary.ts): growth_diff_pp -> day-weighted
+   * provisional average; level_index -> entry and exit index by majority year.
+   */
+  cabinetSummaryFile: string;
 }
 
 export interface GrowthStat extends StatBase {
   type: "growth_diff_pp";
-  /** Output of the provisional cabinet summary built from this statistic. */
-  cabinetSummaryFile: string;
 }
 
 export interface LevelStat extends StatBase {
@@ -368,6 +372,7 @@ const worldbankLevel = (indicator: IndicatorKey, series: string): LevelStat => (
   seriesFor: () => series,
   isDefault: true,
   file: join(COMPUTED_DIR, `level_vs_peers.${indicator}.${series}.json`),
+  cabinetSummaryFile: join(COMPUTED_DIR, `cabinet_summary_level_vs_peers.${indicator}.${series}.json`),
 });
 
 export const PEER_STATS: PeerStat[] = [
@@ -444,6 +449,7 @@ export function levelStatsIndex(): object {
     source: s.source,
     series: s.series,
     default: s.isDefault,
+    cabinet_summary_file: s.cabinetSummaryFile.split("/").pop(),
   }));
 }
 

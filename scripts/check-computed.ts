@@ -10,7 +10,9 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
   CABINET_YEARS_FILE,
+  summariseCabinetLevels,
   summariseCabinets,
+  type CabinetLevelSummaryFile,
   type CabinetSummaryFile,
   type CabinetYearsFile,
 } from "./lib/cabinet-summary.ts";
@@ -219,6 +221,117 @@ checkUnqualified("GDP", summary, {
     lag0: ["HUN-1988-nemeth", "HUN-1990-antall", "HUN-1993-boross", "HUN-2026-magyar"],
     lag1: ["HUN-1988-nemeth", "HUN-1990-antall", "HUN-1993-boross", "HUN-2026-magyar"],
   });
+}
+
+// ---- entry and exit index per cabinet (level statistics) --------------------------
+
+// One summary per level statistic, built from the fresh level results.
+const levelSummaries = new Map<string, CabinetLevelSummaryFile>(); // level stat file -> summary
+for (const stat of LEVEL_STATS) {
+  const s = summariseCabinetLevels({ stat, cabinetsCsv, cabinetYears, levels: levels.get(stat.file) ?? [] });
+  await requireFresh(stat.cabinetSummaryFile, s, "npm run compute:cabinet-summary");
+  levelSummaries.set(stat.file, s);
+}
+
+// Expected lag-0 majority years, entry year and exit year for every cabinet.
+// Provenance: derived by hand by the Strategist from cabinet_years.json as of
+// 2026-09-23. It checks the majority-year rule, not the data. The 2026 majority
+// (Magyar 134 days vs Ötödik Orbán 132) depends on as_of, so the table is only valid
+// for that as_of; on any other the check fails and the table must be re-derived.
+const EXPECTED_LAG0_AS_OF = "2026-09-23";
+const EXPECTED_LAG0: Record<string, [number[], number, number] | null> = {
+  "HUN-1988-nemeth": null,
+  "HUN-1990-antall": [[1990, 1993], 1989, 1993],
+  "HUN-1993-boross": [[1994, 1994], 1993, 1994],
+  "HUN-1994-horn": [[1995, 1998], 1994, 1998],
+  "HUN-1998-orban-1": [[1999, 2001], 1998, 2001],
+  "HUN-2002-medgyessy": [[2002, 2004], 2001, 2004],
+  "HUN-2004-gyurcsany-1": [[2005, 2005], 2004, 2005],
+  "HUN-2006-gyurcsany-2": [[2006, 2008], 2005, 2008],
+  "HUN-2009-bajnai": [[2009, 2009], 2008, 2009],
+  "HUN-2010-orban-2": [[2010, 2013], 2009, 2013],
+  "HUN-2014-orban-3": [[2014, 2017], 2013, 2017],
+  "HUN-2018-orban-4": [[2018, 2021], 2017, 2021],
+  "HUN-2022-orban-5": [[2022, 2025], 2021, 2025],
+  "HUN-2026-magyar": [[2026, 2026], 2025, 2026],
+};
+const range = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+for (const stat of LEVEL_STATS) {
+  const label = `level cabinet summary ${stat.indicator} lag-0 majority/entry/exit years (as of ${EXPECTED_LAG0_AS_OF})`;
+  if (cabinetYears.as_of !== EXPECTED_LAG0_AS_OF) {
+    failures.push(
+      `${label}: the expected table is valid for cabinet_years.json as of ${EXPECTED_LAG0_AS_OF}, ` +
+        `but cabinet_years.json is as of ${cabinetYears.as_of}; re-derive the table by hand for the new as_of`,
+    );
+    continue;
+  }
+  const lag0 = (levelSummaries.get(stat.file)?.records ?? []).filter((r) => r.lag === 0);
+  const actual = Object.fromEntries(
+    lag0.map((r) => [r.cabinet_key, r.majority_years.length === 0 ? null : [r.majority_years, r.entry_year, r.exit_year]]),
+  );
+  const expected = Object.fromEntries(
+    Object.entries(EXPECTED_LAG0).map(([k, v]) => [k, v === null ? null : [range(...(v[0] as [number, number])), v[1], v[2]]]),
+  );
+  if (JSON.stringify(actual) !== JSON.stringify(expected)) {
+    failures.push(`${label}: ${JSON.stringify(actual)}; expected ${JSON.stringify(expected)}`);
+  } else {
+    console.log(`check: ${label} match the ${lag0.length}-cabinet table OK`);
+  }
+}
+
+// Known values: lag-0 change, GDP per capita level, Horn = -7.2194; fertility level,
+// Második Orbán = +8.7210 (tolerance 0.0001 each). Provenance: computed by hand by the
+// Strategist as exit minus entry from the full-precision level-index values reported
+// in the previous run (GDP: 1998 97.57249072472214, 1994 104.79191431680688;
+// fertility: 2013 99.7555012224939, 2009 91.0344827586207). They check the entry/exit
+// lookup and the subtraction, not the underlying data.
+for (const [indicator, series, cabinet, expected] of [
+  ["gdp_pc_ppp", "NY.GDP.PCAP.PP.KD", "HUN-1994-horn", -7.2194],
+  ["tfr", "SP.DYN.TFRT.IN", "HUN-2010-orban-2", 8.721],
+] as const) {
+  const stat = LEVEL_STATS.find((s) => s.indicator === indicator && s.series === series);
+  requireClose(
+    `level cabinet summary ${indicator} ${cabinet} lag 0 change`,
+    (stat ? levelSummaries.get(stat.file) : undefined)?.records.find((r) => r.cabinet_key === cabinet && r.lag === 0)?.change,
+    expected,
+    0.0001,
+  );
+}
+
+// Invariant (chaining): each cabinet's entry year is the previous cabinet's exit year,
+// so the non-empty changes sum to the last exit index minus the first entry index,
+// provided there is no gap in the chain between them. Gaps are reported, not summed over.
+for (const stat of LEVEL_STATS) {
+  for (const lag of [0, 1]) {
+    const label = `level cabinet summary ${stat.indicator} lag ${lag} chained changes`;
+    const chain = (levelSummaries.get(stat.file)?.records ?? []).filter((r) => r.lag === lag && r.majority_years.length > 0);
+    const first = chain.findIndex((r) => r.entry_index !== null);
+    const last = chain.findLastIndex((r) => r.exit_index !== null);
+    if (first === -1 || last === -1 || first > last) {
+      failures.push(`${label}: no chain (first entry ${first}, last exit ${last})`);
+      continue;
+    }
+    const gaps: string[] = [];
+    for (let i = first; i <= last; i++) {
+      const r = chain[i]!;
+      if (r.change === null) gaps.push(`${r.cabinet_key} has no change (${r.entry_year}→${r.exit_year})`);
+      if (i > first && r.entry_year !== chain[i - 1]!.exit_year) {
+        gaps.push(`${r.cabinet_key} enters ${r.entry_year} but ${chain[i - 1]!.cabinet_key} exits ${chain[i - 1]!.exit_year}`);
+      }
+    }
+    if (gaps.length > 0) {
+      console.log(`check: ${label}: GAP, sum not compared: ${gaps.join("; ")}`);
+      continue;
+    }
+    const sum = chain.reduce((s, r) => s + (r.change ?? 0), 0);
+    const span = chain[last]!.exit_index! - chain[first]!.entry_index!;
+    const spanLabel = `${chain[first]!.cabinet_key} entry ${chain[first]!.entry_year} → ${chain[last]!.cabinet_key} exit ${chain[last]!.exit_year}`;
+    if (Math.abs(sum - span) > 1e-9) {
+      failures.push(`${label}: sum of changes ${sum} ≠ ${span} (${spanLabel})`);
+    } else {
+      console.log(`check: ${label}: sum ${sum} = ${span} (${spanLabel}, no gap) OK`);
+    }
+  }
 }
 
 // ---- ingested data: source footnotes ---------------------------------------------

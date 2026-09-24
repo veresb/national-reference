@@ -1,0 +1,441 @@
+{
+  "as_of": "2026-09-23",
+  "records": [
+    {
+      "cabinet_key": "HUN-1988-nemeth",
+      "lag": 0,
+      "majority_years": [],
+      "entry_year": null,
+      "entry_index": null,
+      "exit_year": null,
+      "exit_index": null,
+      "change": null,
+      "qualified": false,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-1988-nemeth",
+      "lag": 1,
+      "majority_years": [],
+      "entry_year": null,
+      "entry_index": null,
+      "exit_year": null,
+      "exit_index": null,
+      "change": null,
+      "qualified": false,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-1990-antall",
+      "lag": 0,
+      "majority_years": [
+        1990,
+        1991,
+        1992,
+        1993
+      ],
+      "entry_year": 1989,
+      "entry_index": 97.4920066913294,
+      "exit_year": 1993,
+      "exit_index": 95.61460545735983,
+      "change": -1.8774012339695645,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-1990-antall",
+      "lag": 1,
+      "majority_years": [
+        1990,
+        1991,
+        1992,
+        1993
+      ],
+      "entry_year": 1990,
+      "entry_index": 97.5329120469303,
+      "exit_year": 1994,
+      "exit_index": 96.05538868304619,
+      "change": -1.4775233638841172,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-1993-boross",
+      "lag": 0,
+      "majority_years": [
+        1994
+      ],
+      "entry_year": 1993,
+      "entry_index": 95.61460545735983,
+      "exit_year": 1994,
+      "exit_index": 96.05538868304619,
+      "change": 0.44078322568635997,
+      "qualified": false,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-1993-boross",
+      "lag": 1,
+      "majority_years": [
+        1994
+      ],
+      "entry_year": 1994,
+      "entry_index": 96.05538868304619,
+      "exit_year": 1995,
+      "exit_index": 96.3879691042177,
+      "change": 0.33258042117151376,
+      "qualified": false,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-1994-horn",
+      "lag": 0,
+      "majority_years": [
+        1995,
+        1996,
+        1997,
+        1998
+      ],
+      "entry_year": 1994,
+      "entry_index": 96.05538868304619,
+      "exit_year": 1998,
+      "exit_index": 96.18746259393077,
+      "change": 0.13207391088458564,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-1994-horn",
+      "lag": 1,
+      "majority_years": [
+        1995,
+        1996,
+        1997,
+        1998
+      ],
+      "entry_year": 1995,
+      "entry_index": 96.3879691042177,
+      "exit_year": 1999,
+      "exit_index": 96.1093176491399,
+      "change": -0.27865145507780653,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-1998-orban-1",
+      "lag": 0,
+      "majority_years": [
+        1999,
+        2000,
+        2001
+      ],
+      "entry_year": 1998,
+      "entry_index": 96.18746259393077,
+      "exit_year": 2001,
+      "exit_index": 97.2935689417329,
+      "change": 1.1061063478021254,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-1998-orban-1",
+      "lag": 1,
+      "majority_years": [
+        1999,
+        2000,
+        2001
+      ],
+      "entry_year": 1999,
+      "entry_index": 96.1093176491399,
+      "exit_year": 2002,
+      "exit_index": 97.1888208119,
+      "change": 1.0795031627601048,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2002-medgyessy",
+      "lag": 0,
+      "majority_years": [
+        2002,
+        2003,
+        2004
+      ],
+      "entry_year": 2001,
+      "entry_index": 97.2935689417329,
+      "exit_year": 2004,
+      "exit_index": 97.06917528460937,
+      "change": -0.2243936571235281,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2002-medgyessy",
+      "lag": 1,
+      "majority_years": [
+        2002,
+        2003,
+        2004
+      ],
+      "entry_year": 2002,
+      "entry_index": 97.1888208119,
+      "exit_year": 2005,
+      "exit_index": 96.94070168586866,
+      "change": -0.2481191260313409,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2004-gyurcsany-1",
+      "lag": 0,
+      "majority_years": [
+        2005
+      ],
+      "entry_year": 2004,
+      "entry_index": 97.06917528460937,
+      "exit_year": 2005,
+      "exit_index": 96.94070168586866,
+      "change": -0.12847359874071174,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2004-gyurcsany-1",
+      "lag": 1,
+      "majority_years": [
+        2005
+      ],
+      "entry_year": 2005,
+      "entry_index": 96.94070168586866,
+      "exit_year": 2006,
+      "exit_index": 97.08664478230828,
+      "change": 0.14594309643962333,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2006-gyurcsany-2",
+      "lag": 0,
+      "majority_years": [
+        2006,
+        2007,
+        2008
+      ],
+      "entry_year": 2005,
+      "entry_index": 96.94070168586866,
+      "exit_year": 2008,
+      "exit_index": 97.307915244413,
+      "change": 0.3672135585443357,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2006-gyurcsany-2",
+      "lag": 1,
+      "majority_years": [
+        2006,
+        2007,
+        2008
+      ],
+      "entry_year": 2006,
+      "entry_index": 97.08664478230828,
+      "exit_year": 2009,
+      "exit_index": 97.37868237814679,
+      "change": 0.29203759583850797,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2009-bajnai",
+      "lag": 0,
+      "majority_years": [
+        2009
+      ],
+      "entry_year": 2008,
+      "entry_index": 97.307915244413,
+      "exit_year": 2009,
+      "exit_index": 97.37868237814679,
+      "change": 0.07076713373379562,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2009-bajnai",
+      "lag": 1,
+      "majority_years": [
+        2009
+      ],
+      "entry_year": 2009,
+      "entry_index": 97.37868237814679,
+      "exit_year": 2010,
+      "exit_index": 97.30706495666352,
+      "change": -0.07161742148326766,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2010-orban-2",
+      "lag": 0,
+      "majority_years": [
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "entry_year": 2009,
+      "entry_index": 97.37868237814679,
+      "exit_year": 2013,
+      "exit_index": 97.8883845351813,
+      "change": 0.5097021570345106,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2010-orban-2",
+      "lag": 1,
+      "majority_years": [
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "entry_year": 2010,
+      "entry_index": 97.30706495666352,
+      "exit_year": 2014,
+      "exit_index": 97.44949178064996,
+      "change": 0.14242682398644035,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2014-orban-3",
+      "lag": 0,
+      "majority_years": [
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "entry_year": 2013,
+      "entry_index": 97.8883845351813,
+      "exit_year": 2017,
+      "exit_index": 97.24394669336166,
+      "change": -0.6444378418196379,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2014-orban-3",
+      "lag": 1,
+      "majority_years": [
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "entry_year": 2014,
+      "entry_index": 97.44949178064996,
+      "exit_year": 2018,
+      "exit_index": 97.56303572545829,
+      "change": 0.11354394480832752,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2018-orban-4",
+      "lag": 0,
+      "majority_years": [
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "entry_year": 2017,
+      "entry_index": 97.24394669336166,
+      "exit_year": 2021,
+      "exit_index": 97.80347193146318,
+      "change": 0.5595252381015143,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2018-orban-4",
+      "lag": 1,
+      "majority_years": [
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "entry_year": 2018,
+      "entry_index": 97.56303572545829,
+      "exit_year": 2022,
+      "exit_index": 97.66302812110807,
+      "change": 0.09999239564977813,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2022-orban-5",
+      "lag": 0,
+      "majority_years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "entry_year": 2021,
+      "entry_index": 97.80347193146318,
+      "exit_year": 2025,
+      "exit_index": null,
+      "change": null,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2022-orban-5",
+      "lag": 1,
+      "majority_years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "entry_year": 2022,
+      "entry_index": 97.66302812110807,
+      "exit_year": 2026,
+      "exit_index": null,
+      "change": null,
+      "qualified": true,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2026-magyar",
+      "lag": 0,
+      "majority_years": [
+        2026
+      ],
+      "entry_year": 2025,
+      "entry_index": null,
+      "exit_year": 2026,
+      "exit_index": null,
+      "change": null,
+      "qualified": false,
+      "flags": []
+    },
+    {
+      "cabinet_key": "HUN-2026-magyar",
+      "lag": 1,
+      "majority_years": [
+        2026
+      ],
+      "entry_year": 2026,
+      "entry_index": null,
+      "exit_year": 2027,
+      "exit_index": null,
+      "change": null,
+      "qualified": false,
+      "flags": []
+    }
+  ]
+}

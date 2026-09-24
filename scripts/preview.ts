@@ -12,6 +12,8 @@ import {
   CABINET_YEARS_FILE,
   QUALIFYING_DAYS,
   type CabinetSummary,
+  type CabinetLevelSummary,
+  type CabinetLevelSummaryFile,
   type CabinetSummaryFile,
   type CabinetYearsFile,
 } from "./lib/cabinet-summary.ts";
@@ -152,12 +154,19 @@ ${rows.join("\n")}
   const gdpYears = `${hun[0]?.year}–${hun[hun.length - 1]?.year}`;
 
   // ---- level index vs V4 ----
-  const levelColumns: { indicator: IndicatorKey; heading: string; noteLabel: string; raw: (v: number) => string }[] = [
-    { indicator: "gdp_pc_ppp", heading: "GDP/capita index", noteLabel: "GDP per capita", raw: (v) => `$${Math.round(v).toLocaleString("en-US")}` },
-    { indicator: "tfr", heading: "TFR index", noteLabel: "fertility", raw: (v) => v.toFixed(2) },
-    { indicator: "life_expectancy", heading: "Life expectancy index", noteLabel: "life expectancy", raw: (v) => `${v.toFixed(1)} y` },
+  const levelColumns: {
+    indicator: IndicatorKey;
+    heading: string;
+    cabinetHeading: string;
+    noteLabel: string;
+    raw: (v: number) => string;
+  }[] = [
+    { indicator: "gdp_pc_ppp", heading: "GDP/capita index", cabinetHeading: "GDP/capita", noteLabel: "GDP per capita", raw: (v) => `$${Math.round(v).toLocaleString("en-US")}` },
+    { indicator: "tfr", heading: "TFR index", cabinetHeading: "Fertility", noteLabel: "fertility", raw: (v) => v.toFixed(2) },
+    { indicator: "life_expectancy", heading: "Life expectancy index", cabinetHeading: "Life expectancy", noteLabel: "life expectancy", raw: (v) => `${v.toFixed(1)} y` },
   ];
   const levelByIndicator = new Map<IndicatorKey, Map<number, LevelVsPeers>>();
+  const levelCabinets = new Map<IndicatorKey, CabinetLevelSummary[]>();
   const levelVintages = new Set<string>();
   for (const col of levelColumns) {
     const stat = LEVEL_STATS.find((s) => s.indicator === col.indicator && s.isDefault);
@@ -167,6 +176,8 @@ ${rows.join("\n")}
     );
     for (const r of records) levelVintages.add(r.vintage);
     levelByIndicator.set(col.indicator, new Map(records.map((r) => [r.year, r])));
+    const cabinets = JSON.parse(await readFile(stat.cabinetSummaryFile, "utf-8")) as CabinetLevelSummaryFile;
+    levelCabinets.set(col.indicator, cabinets.records);
   }
   const levelYears = levelColumns.map((col) => [...levelByIndicator.get(col.indicator)!.keys()]);
   const levelFrom = Math.max(...levelYears.map((ys) => Math.min(...ys))); // first year all three exist
@@ -191,6 +202,38 @@ ${rows.join("\n")}
   ${cells.join("\n  ")}
 </tr>`);
   }
+
+  // ---- entry and exit index per cabinet ----
+  const idx = (n: number | null) => (n === null ? "—" : n.toFixed(2));
+  const entryExit = (r: CabinetLevelSummary) =>
+    `${idx(r.entry_index)} → ${idx(r.exit_index)} (${r.change === null ? "—" : signed(r.change)})`;
+  const levelCabinetNotes: string[] = [];
+  const levelCabinetRows = summary.records.map((c) => {
+    const noted: string[] = [];
+    const cells = levelColumns.map((col) => {
+      const rows = levelCabinets.get(col.indicator)!.filter((r) => r.cabinet_key === c.cabinet_key);
+      const lag0 = rows.find((r) => r.lag === 0);
+      const lag1 = rows.find((r) => r.lag === 1);
+      if (!lag0 || !lag1) throw new Error(`No ${col.indicator} level summary for ${c.cabinet_key}`);
+      if (lag0.majority_years.length === 0) {
+        return `<td class="num na" title="no majority year">—</td>`;
+      }
+      const lag1Marks = (lag1.flags.includes("reconstructed") ? ` ${RECON}` : "") + (lag1.notes_inherited ? ` ${NOTED}` : "");
+      const title = `t: ${lag0.entry_year} → ${lag0.exit_year}; t+1: ${lag1.entry_year} → ${lag1.exit_year}: ${entryExit(lag1)}${lag1Marks}`;
+      if (lag0.notes_inherited) noted.push(notesText(lag0.notes_inherited, col.noteLabel));
+      const marks =
+        (lag0.qualified ? "" : ` <span class="mark">${UNQUALIFIED}</span>`) +
+        (lag0.flags.includes("reconstructed") ? ` <span class="mark">${RECON}</span>` : "") +
+        (lag0.notes_inherited ? ` <span class="mark">${NOTED}</span>` : "");
+      const cls = lag0.change === null ? "" : ` ${signClass(lag0.change)}`;
+      return `<td class="num${cls}${lag0.qualified ? "" : " unq"}" title="${esc(title)}">${entryExit(lag0)}${marks}</td>`;
+    });
+    if (noted.length > 0) levelCabinetNotes.push(`<li>${esc(shortName(c.cabinet_name))}: ${esc(noted.join("; "))}</li>`);
+    return `<tr>
+  <td>${esc(shortName(c.cabinet_name))}</td>
+  ${cells.join("\n  ")}
+</tr>`;
+  });
 
   const html = `<!doctype html>
 <html lang="en">
@@ -290,6 +333,26 @@ use a reconstructed year.</p>
 from ${esc(String(hunComp[0]?.year))}), so a cabinet's two values can rest on different years.</p>
 <p class="note">${UNQUALIFIED} <em>Italic</em>: fewer than ${QUALIFYING_DAYS} days covered under this rule; shown for completeness,
 not comparable with full terms.</p>
+
+<h2>By cabinet: level vs V4, entry → exit</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>Cabinet</th>${levelColumns.map((c) => `<th class="num">${esc(c.cabinetHeading)}</th>`).join("")}</tr></thead>
+<tbody>
+${levelCabinetRows.join("\n")}
+</tbody>
+</table>
+</div>
+<p class="note">Each year belongs to the cabinet in office for most of its days; a cabinet's entry index is Hungary's level
+index (V4 excl. HU = 100) in the year before its first such year and its exit index is the one in its last, so each cabinet
+enters where the previous one left and the changes (in index points) add up over the whole period. Hover for the t+1 rule
+(both years one later) and the years used. The current year's majority depends on the days counted so far (as of
+${esc(cabinetYears.as_of)}).</p>
+<p class="note">${UNQUALIFIED} <em>Italic</em>: fewer than ${QUALIFYING_DAYS} days in office since 1990-01-01. ${RECON} Entry or exit
+year uses reconstructed input. ${NOTED} Entry or exit year has inherited source notes (listed below). "—": no value (or no majority year).</p>
+<ul class="note">
+${levelCabinetNotes.join("\n")}
+</ul>
 </body>
 </html>
 `;
