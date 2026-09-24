@@ -21,7 +21,8 @@ data/processed/    normalised records
   computed/growth_vs_peers.json        GDP per capita growth versus the peer-group average
   computed/growth_vs_peers.<indicator>.<series>.json  the same statistic for other indicators/series
   computed/growth_vs_peers.index.json  which file holds which (indicator, source, series); the default series
-  computed/cabinet_summary_vs_peers.json  provisional average vs V4 per Hungarian cabinet
+  computed/cabinet_summary_vs_peers.json  provisional average vs V4 per Hungarian cabinet (GDP)
+  computed/cabinet_summary_vs_peers.<indicator>.<series>.json  the same for the other statistics
 ```
 
 Regenerate with `npm run ingest` (or `npm run ingest:worldbank` / `ingest:ameco` / `ingest:ksh`).
@@ -337,14 +338,28 @@ A second known value covers real compensation: Hungary, 2015, V4, series RWCDC m
 countries' 2014 and 2015 RWCDC levels, reported verbatim from the processed AMECO files before
 the check existed. It checks the arithmetic, not the data.
 
-### `cabinet_summary_vs_peers.json`: provisional average vs V4, per cabinet
+### `cabinet_summary_vs_peers*.json`: provisional average vs V4, per cabinet
 
 > **This is not the GAP statistic.** The cumulative GAP statistic is not yet specified. The
 > "provisional average vs V4" is a descriptive placeholder, used so that the numbers can be
 > looked at by cabinet before the real statistic is designed.
 
-Built by `npm run compute:cabinet-summary` from `processed/HUN/cabinet_years.json` (days) and
-`computed/growth_vs_peers.json` (Hungary's `diff_pp` versus V4). For each cabinet:
+Built by `npm run compute:cabinet-summary`. There is one file per growth-vs-peers statistic in
+`GROWTH_STATS`, all computed by the same code; each statistic's `cabinetSummaryFile` names its
+output:
+
+| File | From |
+|---|---|
+| `cabinet_summary_vs_peers.json` | GDP per capita (`growth_vs_peers.json`) |
+| `cabinet_summary_vs_peers.real_compensation_per_employee.RWCDC.json` | real compensation, RWCDC |
+| `cabinet_summary_vs_peers.real_compensation_per_employee.RWCDV.json` | real compensation, RWCDV |
+
+`growth_vs_peers.index.json` also lists each statistic's `cabinet_summary_file`. Each summary is
+built from `processed/HUN/cabinet_years.json` (days) and its statistic's file (Hungary's
+`diff_pp` versus V4). The same rules apply to every statistic: day weighting, uncovered days
+excluded from the denominator, 365-day qualification, and inherited reconstructed flags. Since
+real compensation starts in 1996, Németh, Antall and Boross have no covered days for it. For
+each cabinet:
 
 ```
 provisional average vs V4 = sum over years (days in office that year × diff_pp that year)
@@ -371,6 +386,7 @@ average fields are lag 0; lag 1 is nested under `lag1`:
 | `cabinet_key`, `cabinet_name`, `prime_minister`, `formation_date` | From `data/manual/cabinets.csv` |
 | `end_date` | Day before the next cabinet's formation; `null` while in office |
 | `peer_group` | `V4` |
+| `source_series` | Hungary's series code for the statistic, e.g. `NY.GDP.PCAP.PP.KD` or `HUN.3.1.0.0.RWCDC` |
 | `days_total` | Days in office from 1990-01-01 through `as_of` |
 | `days_covered` | Days in years that have a `diff_pp`; only these are weighted |
 | `provisional_avg_vs_v4` | The weighted average in pp, full precision; `null` if no day is covered (Németh, Magyar) |
@@ -403,6 +419,14 @@ not the data. A third check asserts the exact sets of unqualified cabinets (lag 
 Németh, Boross, Magyar). The Strategist derived them from the days-covered figures in the
 two-lag report, not from any external artifact.
 
+For real compensation, series RWCDC, there are three more checks: Bajnai lag 0 = −7.03, Bajnai
+lag 1 = −3.55 (tolerance 0.01), and unqualified cabinets under both lags = exactly Németh,
+Antall, Boross, Magyar. The Strategist computed them by hand from the two-decimal RWCDC
+`diff_pp` values in the real-compensation report (2009: −7.66, 2010: −5.92, 2011: +0.62; Bajnai
+days 260 in 2009 and 148 in 2010) and from the series' start year (1996). They check the
+weighting, lag and qualification logic, not the data. Every summary file must also match a
+fresh computation.
+
 ## Preview page
 
 `npm run preview` writes `preview/hungary.html`, a single self-contained static page. It has
@@ -412,6 +436,8 @@ cabinet(s) in office:
 - real compensation per employee, AMECO series RWCDC (private consumption deflator),
   1996–2025.
 
-Below them is the per-cabinet provisional average, for GDP only, under both rules (t and t+1),
-each with its own days covered. There is no cabinet summary for real compensation yet.
-`preview/` is generated output and is git-ignored.
+Below them, one combined per-cabinet table has the columns: Cabinet | PM | From | To | GDP t |
+GDP t+1 | Real comp. t | Real comp. t+1. The real compensation columns use the default series,
+RWCDC, and are labelled as such. ‡ marks unqualified values, † reconstructed ones, and "—" no
+days covered; each value's days covered is in its tooltip. `preview/` is generated output and
+is git-ignored.

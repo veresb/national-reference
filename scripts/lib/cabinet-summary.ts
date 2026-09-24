@@ -10,12 +10,12 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { parseCsv } from "./csv.ts";
-import { COMPUTED_DIR, GROWTH_VS_PEERS_FILE, MANUAL_DIR, type Flag, type GrowthVsPeers } from "./growth.ts";
+import { CABINET_SUMMARY_FILE, MANUAL_DIR, type Flag, type GrowthStat, type GrowthVsPeers } from "./growth.ts";
 import { PROCESSED_DIR } from "./records.ts";
 
+/** Cabinets are Hungarian; the statistic (and its peer group) comes from GROWTH_STATS. */
 export const COUNTRY = "HUN";
-export const PEER_GROUP = "V4";
-export const CABINET_SUMMARY_FILE = join(COMPUTED_DIR, "cabinet_summary_vs_peers.json");
+export { CABINET_SUMMARY_FILE };
 export const CABINET_YEARS_FILE = join(PROCESSED_DIR, COUNTRY, "cabinet_years.json");
 
 /**
@@ -49,6 +49,8 @@ export interface CabinetSummary {
   /** Day before the next cabinet's formation; null while in office. */
   end_date: string | null;
   peer_group: string;
+  /** Hungary's series code for the statistic, e.g. NY.GDP.PCAP.PP.KD or HUN.3.1.0.0.RWCDC. */
+  source_series: string;
   /** Days in office from 1990-01-01 through as_of. */
   days_total: number;
   // Lag 0 ("t"): days in year y weighted by diff_pp of year y.
@@ -119,16 +121,22 @@ function dayBefore(iso: string): string {
 }
 
 export function summariseCabinets(args: {
+  stat: GrowthStat;
   cabinetsCsv: string;
   cabinetYears: CabinetYearsFile;
   growth: GrowthVsPeers[];
 }): CabinetSummaryFile {
-  const { cabinetsCsv, cabinetYears, growth } = args;
+  const { stat, cabinetsCsv, cabinetYears, growth } = args;
+  const sourceSeries = stat.seriesFor(COUNTRY);
   const cabinets = parseCsv(cabinetsCsv).sort((a, b) => a["formation_date"]!.localeCompare(b["formation_date"]!));
 
   const diffs = new Map<number, GrowthVsPeers>();
   for (const g of growth) {
-    if (g.country === COUNTRY && g.peer_group === PEER_GROUP) diffs.set(g.year, g);
+    if (g.country !== COUNTRY || g.peer_group !== stat.peerGroup) continue;
+    if (g.indicator !== stat.indicator || g.source !== stat.source || g.source_series !== sourceSeries) {
+      throw new Error(`Growth record does not belong to ${stat.indicator} ${sourceSeries}: ${JSON.stringify(g)}`);
+    }
+    diffs.set(g.year, g);
   }
 
   const records = cabinets.map((c, i): CabinetSummary => {
@@ -152,7 +160,8 @@ export function summariseCabinets(args: {
       prime_minister: c["prime_minister"]!,
       formation_date: c["formation_date"]!,
       end_date: endDate,
-      peer_group: PEER_GROUP,
+      peer_group: stat.peerGroup,
+      source_series: sourceSeries,
       days_total: years.reduce((s, y) => s + y.days, 0),
       days_covered: lag0.days_covered,
       provisional_avg_vs_v4: lag0.provisional_avg_vs_v4,
@@ -165,10 +174,11 @@ export function summariseCabinets(args: {
   return { as_of: cabinetYears.as_of, records };
 }
 
-export async function summariseFromDisk(): Promise<CabinetSummaryFile> {
+export async function summariseFromDisk(stat: GrowthStat): Promise<CabinetSummaryFile> {
   return summariseCabinets({
+    stat,
     cabinetsCsv: await readFile(join(MANUAL_DIR, "cabinets.csv"), "utf-8"),
     cabinetYears: JSON.parse(await readFile(CABINET_YEARS_FILE, "utf-8")) as CabinetYearsFile,
-    growth: JSON.parse(await readFile(GROWTH_VS_PEERS_FILE, "utf-8")) as GrowthVsPeers[],
+    growth: JSON.parse(await readFile(stat.file, "utf-8")) as GrowthVsPeers[],
   });
 }

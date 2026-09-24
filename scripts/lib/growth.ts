@@ -204,10 +204,13 @@ export interface GrowthStat {
   /** The series shown by default when an indicator has several. One per indicator. */
   isDefault: boolean;
   file: string;
+  /** Output of the provisional cabinet summary built from this statistic. */
+  cabinetSummaryFile: string;
 }
 
 export const GROWTH_VS_PEERS_FILE = join(COMPUTED_DIR, "growth_vs_peers.json");
 export const GROWTH_STATS_INDEX_FILE = join(COMPUTED_DIR, "growth_vs_peers.index.json");
+export const CABINET_SUMMARY_FILE = join(COMPUTED_DIR, "cabinet_summary_vs_peers.json");
 
 const ameco = (suffix: string) => (country: string) => `${country}.${suffix}`;
 
@@ -220,6 +223,7 @@ export const GROWTH_STATS: GrowthStat[] = [
     seriesFor: () => "NY.GDP.PCAP.PP.KD",
     isDefault: true,
     file: GROWTH_VS_PEERS_FILE, // name kept from before the statistic was parameterised
+    cabinetSummaryFile: CABINET_SUMMARY_FILE, // likewise
   },
   {
     peerGroup: "V4",
@@ -229,6 +233,7 @@ export const GROWTH_STATS: GrowthStat[] = [
     seriesFor: ameco("3.1.0.0.RWCDC"),
     isDefault: true,
     file: join(COMPUTED_DIR, "growth_vs_peers.real_compensation_per_employee.RWCDC.json"),
+    cabinetSummaryFile: join(COMPUTED_DIR, "cabinet_summary_vs_peers.real_compensation_per_employee.RWCDC.json"),
   },
   {
     peerGroup: "V4",
@@ -238,6 +243,7 @@ export const GROWTH_STATS: GrowthStat[] = [
     seriesFor: ameco("3.1.0.0.RWCDV"),
     isDefault: false,
     file: join(COMPUTED_DIR, "growth_vs_peers.real_compensation_per_employee.RWCDV.json"),
+    cabinetSummaryFile: join(COMPUTED_DIR, "cabinet_summary_vs_peers.real_compensation_per_employee.RWCDV.json"),
   },
 ];
 
@@ -254,6 +260,7 @@ export function growthStatsIndex(): object {
     source: s.source,
     series: s.series,
     default: s.isDefault,
+    cabinet_summary_file: s.cabinetSummaryFile.split("/").pop(),
   }));
 }
 

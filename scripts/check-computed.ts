@@ -9,9 +9,9 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
-  CABINET_SUMMARY_FILE,
   CABINET_YEARS_FILE,
   summariseCabinets,
+  type CabinetSummaryFile,
   type CabinetYearsFile,
 } from "./lib/cabinet-summary.ts";
 import {
@@ -90,13 +90,33 @@ requireClose(
 
 // ---- provisional average vs V4 per cabinet --------------------------------------
 
-// Built from the fresh growth results, so a stale growth file cannot hide here.
-const summary = summariseCabinets({
-  cabinetsCsv: await readFile(join(MANUAL_DIR, "cabinets.csv"), "utf-8"),
-  cabinetYears: JSON.parse(await readFile(CABINET_YEARS_FILE, "utf-8")) as CabinetYearsFile,
-  growth,
-});
-await requireFresh(CABINET_SUMMARY_FILE, summary, "npm run compute:cabinet-summary");
+// One summary per statistic, each built from the fresh growth results, so a stale
+// growth file cannot hide here.
+const cabinetsCsv = await readFile(join(MANUAL_DIR, "cabinets.csv"), "utf-8");
+const cabinetYears = JSON.parse(await readFile(CABINET_YEARS_FILE, "utf-8")) as CabinetYearsFile;
+const summaries = new Map<string, CabinetSummaryFile>(); // growth stat file -> summary
+for (const stat of GROWTH_STATS) {
+  const s = summariseCabinets({ stat, cabinetsCsv, cabinetYears, growth: fresh.get(stat.file) ?? [] });
+  await requireFresh(stat.cabinetSummaryFile, s, "npm run compute:cabinet-summary");
+  summaries.set(stat.file, s);
+}
+
+function checkUnqualified(label: string, summary: CabinetSummaryFile | undefined, expected: Record<string, string[]>): void {
+  for (const [lag, keys] of Object.entries(expected)) {
+    const actual = (summary?.records ?? [])
+      .filter((r) => !(lag === "lag0" ? r.qualified : r.lag1.qualified))
+      .map((r) => r.cabinet_key)
+      .sort();
+    if (!summary || JSON.stringify(actual) !== JSON.stringify([...keys].sort())) {
+      failures.push(`${label} unqualified cabinets (${lag}): ${actual.join(", ")}; expected ${keys.join(", ")}`);
+    } else {
+      console.log(`check: ${label} unqualified cabinets (${lag}) = ${actual.join(", ")} OK`);
+    }
+  }
+}
+
+// -- GDP per capita (World Bank) --
+const summary = summaries.get(GROWTH_VS_PEERS_FILE);
 
 // Known value: Bajnai cabinet, provisional average vs V4 = -3.46 (tolerance 0.01).
 // Provenance: computed by hand by the Strategist from the two-decimal values in the
@@ -104,7 +124,7 @@ await requireFresh(CABINET_SUMMARY_FILE, summary, "npm run compute:cabinet-summa
 // the day-weighting logic, not the underlying data.
 requireClose(
   "cabinet summary HUN-2009-bajnai provisional_avg_vs_v4",
-  summary.records.find((r) => r.cabinet_key === "HUN-2009-bajnai")?.provisional_avg_vs_v4,
+  summary?.records.find((r) => r.cabinet_key === "HUN-2009-bajnai")?.provisional_avg_vs_v4,
   -3.46,
   0.01,
 );
@@ -116,7 +136,7 @@ requireClose(
 // lag logic, not the underlying data.
 requireClose(
   "cabinet summary HUN-2009-bajnai lag1.provisional_avg_vs_v4",
-  summary.records.find((r) => r.cabinet_key === "HUN-2009-bajnai")?.lag1.provisional_avg_vs_v4,
+  summary?.records.find((r) => r.cabinet_key === "HUN-2009-bajnai")?.lag1.provisional_avg_vs_v4,
   -2.15,
   0.01,
 );
@@ -125,20 +145,27 @@ requireClose(
 // Provenance: derived by the Strategist from the days-covered figures in the earlier
 // two-lag report (lag 0: Németh 0, Boross 206, Magyar 0; lag 1: Németh 142, Boross 206,
 // Magyar 0), not from any external artifact. It checks the threshold logic.
-const EXPECTED_UNQUALIFIED = {
+checkUnqualified("GDP", summary, {
   lag0: ["HUN-1988-nemeth", "HUN-1993-boross", "HUN-2026-magyar"],
   lag1: ["HUN-1988-nemeth", "HUN-1993-boross", "HUN-2026-magyar"],
-};
-for (const [lag, expected] of Object.entries(EXPECTED_UNQUALIFIED)) {
-  const actual = summary.records
-    .filter((r) => !(lag === "lag0" ? r.qualified : r.lag1.qualified))
-    .map((r) => r.cabinet_key)
-    .sort();
-  if (JSON.stringify(actual) !== JSON.stringify([...expected].sort())) {
-    failures.push(`unqualified cabinets (${lag}): ${actual.join(", ")}; expected ${expected.join(", ")}`);
-  } else {
-    console.log(`check: unqualified cabinets (${lag}) = ${actual.join(", ")} OK`);
-  }
+});
+
+// -- Real compensation per employee (AMECO), series RWCDC --
+// Provenance for the three checks below: computed by hand by the Strategist from the
+// two-decimal RWCDC diff_pp values in the real-compensation report (2009: -7.66,
+// 2010: -5.92, 2011: +0.62; Bajnai days 260 in 2009 and 148 in 2010) and from the
+// known start year of the series (1996). They check the weighting, lag and
+// qualification logic, not the data.
+{
+  const rwcdcStat = GROWTH_STATS.find((s) => s.indicator === "real_compensation_per_employee" && s.series === "3.1.0.0.RWCDC");
+  const rwcdc = rwcdcStat ? summaries.get(rwcdcStat.file) : undefined;
+  const bajnai = rwcdc?.records.find((r) => r.cabinet_key === "HUN-2009-bajnai");
+  requireClose("RWCDC cabinet summary HUN-2009-bajnai provisional_avg_vs_v4", bajnai?.provisional_avg_vs_v4, -7.03, 0.01);
+  requireClose("RWCDC cabinet summary HUN-2009-bajnai lag1.provisional_avg_vs_v4", bajnai?.lag1.provisional_avg_vs_v4, -3.55, 0.01);
+  checkUnqualified("RWCDC", rwcdc, {
+    lag0: ["HUN-1988-nemeth", "HUN-1990-antall", "HUN-1993-boross", "HUN-2026-magyar"],
+    lag1: ["HUN-1988-nemeth", "HUN-1990-antall", "HUN-1993-boross", "HUN-2026-magyar"],
+  });
 }
 
 // ---- ingested data: source footnotes ---------------------------------------------

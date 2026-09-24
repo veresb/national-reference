@@ -8,9 +8,9 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
-  CABINET_SUMMARY_FILE,
   CABINET_YEARS_FILE,
   QUALIFYING_DAYS,
+  type CabinetSummary,
   type CabinetSummaryFile,
   type CabinetYearsFile,
 } from "./lib/cabinet-summary.ts";
@@ -49,11 +49,14 @@ function numCell(n: number): string {
 async function main(): Promise<void> {
   const growth = JSON.parse(await readFile(GROWTH_VS_PEERS_FILE, "utf-8")) as GrowthVsPeers[];
   const cabinetYears = JSON.parse(await readFile(CABINET_YEARS_FILE, "utf-8")) as CabinetYearsFile;
-  const summary = JSON.parse(await readFile(CABINET_SUMMARY_FILE, "utf-8")) as CabinetSummaryFile;
+  const gdpStat = GROWTH_STATS.find((s) => s.file === GROWTH_VS_PEERS_FILE);
+  if (!gdpStat) throw new Error("GROWTH_STATS has no GDP statistic");
+  const summary = JSON.parse(await readFile(gdpStat.cabinetSummaryFile, "utf-8")) as CabinetSummaryFile;
 
   const rwcdcStat = GROWTH_STATS.find((s) => s.indicator === "real_compensation_per_employee" && s.series === "3.1.0.0.RWCDC");
   if (!rwcdcStat) throw new Error("GROWTH_STATS has no real_compensation_per_employee RWCDC statistic");
   const compensation = JSON.parse(await readFile(rwcdcStat.file, "utf-8")) as GrowthVsPeers[];
+  const compSummary = JSON.parse(await readFile(rwcdcStat.cabinetSummaryFile, "utf-8")) as CabinetSummaryFile;
 
   const hunRows = (records: GrowthVsPeers[]) =>
     records.filter((g) => g.country === "HUN" && g.peer_group === "V4").sort((a, b) => a.year - b.year);
@@ -91,26 +94,34 @@ ${rows.join("\n")}
   };
 
   // No days covered: "—". Unqualified: italic with a marker. Otherwise plain.
-  const avgCell = (avg: number | null, recon: boolean, qualified: boolean) => {
-    if (avg === null) return '<td class="num na">—</td>';
+  // Days covered go in the cell's tooltip.
+  const avgCell = (avg: number | null, recon: boolean, qualified: boolean, daysCovered: number, daysTotal: number) => {
+    const title = `title="${daysCovered} of ${daysTotal} days covered"`;
+    if (avg === null) return `<td class="num na" ${title}>—</td>`;
     const marks =
-      (qualified ? "" : ` <span class="mark" title="fewer than ${QUALIFYING_DAYS} days covered">${UNQUALIFIED}</span>`) +
-      (recon ? ` <span class="mark" title="uses reconstructed input">${RECON}</span>` : "");
-    return `<td class="num ${signClass(avg)}${qualified ? "" : " unq"}">${signed(avg)}${marks}</td>`;
+      (qualified ? "" : ` <span class="mark">${UNQUALIFIED}</span>`) + (recon ? ` <span class="mark">${RECON}</span>` : "");
+    return `<td class="num ${signClass(avg)}${qualified ? "" : " unq"}" ${title}>${signed(avg)}${marks}</td>`;
   };
+  const lagCells = (c: CabinetSummary) =>
+    [
+      avgCell(c.provisional_avg_vs_v4, c.flags.includes("reconstructed"), c.qualified, c.days_covered, c.days_total),
+      avgCell(c.lag1.provisional_avg_vs_v4, c.lag1.flags.includes("reconstructed"), c.lag1.qualified, c.lag1.days_covered, c.days_total),
+    ].join("\n  ");
 
+  const compByKey = new Map(compSummary.records.map((r) => [r.cabinet_key, r]));
   const cabinetRows = summary.records.map((c) => {
+    const comp = compByKey.get(c.cabinet_key);
+    if (!comp) throw new Error(`No real compensation summary for ${c.cabinet_key}`);
     return `<tr>
   <td>${esc(shortName(c.cabinet_name))}</td>
   <td>${esc(c.prime_minister)}</td>
   <td>${c.formation_date}</td>
   <td>${c.end_date ?? "in office"}</td>
-  ${avgCell(c.provisional_avg_vs_v4, c.flags.includes("reconstructed"), c.qualified)}
-  <td class="num">${c.days_covered} of ${c.days_total}</td>
-  ${avgCell(c.lag1.provisional_avg_vs_v4, c.lag1.flags.includes("reconstructed"), c.lag1.qualified)}
-  <td class="num">${c.lag1.days_covered} of ${c.days_total}</td>
+  ${lagCells(c)}
+  ${lagCells(comp)}
 </tr>`;
   });
+  const gdpYears = `${hun[0]?.year}–${hun[hun.length - 1]?.year}`;
 
   const html = `<!doctype html>
 <html lang="en">
@@ -139,6 +150,8 @@ ${rows.join("\n")}
   .na { color: var(--muted); }
   .mark { color: var(--muted); }
   .unq { font-style: italic; }
+  th.grp { text-align: center; border-bottom: 1px solid var(--rule); }
+  .sub { font-weight: 400; font-size: 12px; color: var(--muted); }
   .note { font-size: 13px; color: var(--muted); }
 </style>
 </head>
@@ -162,10 +175,15 @@ ${yearTable(hunComp)}
 rate move it, notably from 2017. It is not the same measure as KSH gross real earnings (average gross earnings of full-time
 employees deflated by the consumer price index).</p>
 
-<h2>By cabinet (GDP per capita)</h2>
+<h2>By cabinet: provisional average vs V4 (pp)</h2>
 <div class="scroll">
 <table>
-<thead><tr><th>Cabinet</th><th>PM</th><th>From</th><th>To</th><th class="num">Average vs V4, same year (t), pp</th><th class="num">Days covered (t)</th><th class="num">Average vs V4, following year (t+1), pp</th><th class="num">Days covered (t+1)</th></tr></thead>
+<thead>
+<tr><th rowspan="2">Cabinet</th><th rowspan="2">PM</th><th rowspan="2">From</th><th rowspan="2">To</th>
+<th class="num grp" colspan="2">GDP per capita<br><span class="sub">World Bank, ${esc(gdpYears)}</span></th>
+<th class="num grp" colspan="2">Real compensation per employee<br><span class="sub">AMECO RWCDC (private consumption deflator), ${esc(compYears)}</span></th></tr>
+<tr><th class="num">t</th><th class="num">t+1</th><th class="num">t</th><th class="num">t+1</th></tr>
+</thead>
 <tbody>
 ${cabinetRows.join("\n")}
 </tbody>
@@ -174,11 +192,13 @@ ${cabinetRows.join("\n")}
 <p class="note">The same-year rule (t) assumes a cabinet's record is best reflected in the years it governed: each day in
 office in a year is weighted by that year's Diff. The following-year rule (t+1) assumes policy works with a lag: each day in
 office in a year is weighted by the next year's Diff. Neither rule is presented as the correct one; both are shown side by side.</p>
-<p class="note">Both columns are provisional averages vs V4: day-weighted means of the yearly Diff, counting only days whose
-Diff year (1991–2025) has a value; "Days covered" is those days out of the cabinet's days since 1990-01-01. They are descriptive,
-not causal: they say how Hungary's growth compared with its neighbours' around a cabinet's time in office, not what the cabinet
-caused. They are not the final cumulative statistic, which is not yet specified. ${RECON} marks averages that use a
-reconstructed year.</p>
+<p class="note">Every value is a provisional average vs V4: the day-weighted mean of the statistic's yearly Diff, counting only
+days whose Diff year has a value. Hover over a value to see how many of the cabinet's days since 1990-01-01 it covers. The
+averages are descriptive, not causal: they say how Hungary compared with its neighbours around a cabinet's time in office, not
+what the cabinet caused. They are not the final cumulative statistic, which is not yet specified. ${RECON} marks averages that
+use a reconstructed year.</p>
+<p class="note">The two statistics cover different year ranges (GDP per capita from ${esc(String(hun[0]?.year))}, real compensation
+from ${esc(String(hunComp[0]?.year))}), so a cabinet's two values can rest on different years.</p>
 <p class="note">${UNQUALIFIED} <em>Italic</em>: fewer than ${QUALIFYING_DAYS} days covered under this rule; shown for completeness,
 not comparable with full terms.</p>
 </body>

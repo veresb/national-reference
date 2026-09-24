@@ -1,12 +1,17 @@
 /**
- * Provisional average vs V4 per Hungarian cabinet (day-weighted diff_pp). Writes
- * data/processed/computed/cabinet_summary_vs_peers.json. See data/README.md.
+ * Provisional average vs V4 per Hungarian cabinet (day-weighted diff_pp, lags 0
+ * and 1), one file per statistic in GROWTH_STATS. See data/README.md.
  *
  *   npm run compute:cabinet-summary
  */
-import { CABINET_SUMMARY_FILE, summariseFromDisk } from "./lib/cabinet-summary.ts";
+import { summariseFromDisk } from "./lib/cabinet-summary.ts";
+import { GROWTH_STATS } from "./lib/growth.ts";
 import { writeFileAtomic } from "./lib/records.ts";
 
-const summary = await summariseFromDisk();
-await writeFileAtomic(CABINET_SUMMARY_FILE, JSON.stringify(summary, null, 2) + "\n");
-console.log(`Wrote ${summary.records.length} cabinets (as of ${summary.as_of}) to ${CABINET_SUMMARY_FILE}`);
+for (const stat of GROWTH_STATS) {
+  const summary = await summariseFromDisk(stat);
+  await writeFileAtomic(stat.cabinetSummaryFile, JSON.stringify(summary, null, 2) + "\n");
+  console.log(
+    `${stat.indicator} ${stat.series}: ${summary.records.length} cabinets (as of ${summary.as_of}) -> ${stat.cabinetSummaryFile}`,
+  );
+}
