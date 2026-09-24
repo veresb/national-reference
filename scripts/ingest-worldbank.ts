@@ -88,19 +88,25 @@ function parseEnvelope(text: string, code: string): { header: WbHeader; rows: Wb
 /**
  * The API's own `unit` field is empty for these series; the unit (including any
  * base year) lives only in the trailing parenthetical of the indicator name, e.g.
- * "GDP per capita, PPP (constant 2021 international $)".
+ * "GDP per capita, PPP (constant 2021 international $)". A series whose name has
+ * no parenthetical ("Population, total") needs its unit stated in WB_SERIES.
  */
-function deriveUnit(row: WbRow): string {
+function deriveUnit(row: WbRow, unitIfUnnamed: string | undefined): string {
   if (row.unit.trim() !== "") return row.unit.trim();
   const m = /\(([^()]+)\)\s*$/.exec(row.indicator.value);
-  if (!m?.[1]) throw new Error(`Cannot derive unit from name "${row.indicator.value}"`);
-  return m[1].trim();
+  if (m?.[1] && unitIfUnnamed !== undefined) {
+    throw new Error(`"${row.indicator.value}" names its unit; remove unitIfUnnamed from WB_SERIES`);
+  }
+  if (m?.[1]) return m[1].trim();
+  if (unitIfUnnamed !== undefined) return unitIfUnnamed;
+  throw new Error(`Cannot derive unit from name "${row.indicator.value}"`);
 }
 
 function normalise(
   country: string,
   code: string,
   indicator: IndicatorKey,
+  unitIfUnnamed: string | undefined,
   header: WbHeader,
   rows: WbRow[],
   footnotes: Map<string, string[]>,
@@ -125,7 +131,7 @@ function normalise(
       value: row.value,
       source: "worldbank",
       source_series: code,
-      unit: deriveUnit(row),
+      unit: deriveUnit(row, unitIfUnnamed),
       vintage,
       forecast: false,
       ...(texts ? { notes: texts.map(toNote) } : {}),
@@ -152,10 +158,10 @@ async function main(): Promise<void> {
   // failure part-way leaves the previous raw and processed files consistent.
   const fetched: { country: string; code: string; text: string; records: ObservationRecord[] }[] = [];
   for (const country of countries) {
-    for (const { code, indicator } of SERIES) {
+    for (const { code, indicator, unitIfUnnamed } of SERIES) {
       const text = await (await fetchOk(seriesUrl(country, code))).text();
       const { header, rows } = parseEnvelope(text, `${country} ${code}`);
-      fetched.push({ country, code, text, records: normalise(country, code, indicator, header, rows, footnotes) });
+      fetched.push({ country, code, text, records: normalise(country, code, indicator, unitIfUnnamed, header, rows, footnotes) });
     }
   }
 

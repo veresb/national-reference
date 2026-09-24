@@ -3,8 +3,9 @@
  *
  * Reads the generated HTML for /countries/hungary and asserts rendered values that
  * were already validated in the data layer. Provenance: previously validated
- * computed values, as displayed on the preview page. This checks rendering (the
- * right record in the right cell, rounded and signed as specified), not computation.
+ * computed values, as displayed on the preview page, and the validated 2015 GDP per
+ * capita input (31485.5675…). This checks rendering (the right record in the right
+ * cell of the right table, rounded and signed as specified), not computation.
  */
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -30,13 +31,14 @@ function text(fragment: string): string {
     .trim();
 }
 
-/** The first displayed number in a cell: optional sign (+ or true minus), two decimals. */
-function firstNumber(cellText: string): string | undefined {
-  return /[+−]?\d+\.\d{2}/.exec(cellText)?.[0];
-}
+/** A number with an optional sign (+ or true minus) and two decimals. */
+const DECIMAL2 = /[+−]?\d+\.\d{2}/;
+/** A whole number with thousands separators, e.g. "31,486". */
+const WHOLE = /[+−]?\d{1,3}(?:,\d{3})*(?![\d.])/;
 
-function check(label: string, fragment: string | undefined, expected: string): void {
-  const actual = fragment === undefined ? undefined : firstNumber(text(fragment));
+/** Compares the first number of the given form displayed in the cell with the expected text. */
+function check(label: string, fragment: string | undefined, expected: string, form: RegExp = DECIMAL2): void {
+  const actual = fragment === undefined ? undefined : form.exec(text(fragment))?.[0];
   if (actual !== expected) {
     failures.push(`${label}: rendered ${JSON.stringify(actual)}, expected ${JSON.stringify(expected)}`);
   } else {
@@ -44,14 +46,21 @@ function check(label: string, fragment: string | undefined, expected: string): v
   }
 }
 
-const yearRow = (year: number) => inner(html, "tr", "data-year", String(year)) ?? "";
-const cabinetRow = (key: string) => inner(html, "tr", "data-cabinet", key) ?? "";
+const table = (id: string) => inner(html, "table", "id", id) ?? "";
+const yearRow = (tableId: string, year: number) => inner(table(tableId), "tr", "data-year", String(year)) ?? "";
+const cabinetRow = (key: string) => inner(table("economy-cabinets"), "tr", "data-cabinet", key) ?? "";
+const cell = (row: string, name: string) => inner(row, "td", "data-cell", name);
 
-check("2015 GDP growth diff", inner(yearRow(2015), "td", "data-cell", "growth-diff"), "−0.74");
-check("2015 GDP level index", inner(yearRow(2015), "td", "data-cell", "level-index"), "88.05");
-check("Horn growth vs V4, t", inner(cabinetRow("HUN-1994-horn"), "td", "data-cell", "growth-t"), "−2.64");
-check("Horn growth vs V4, t+1", inner(cabinetRow("HUN-1994-horn"), "td", "data-cell", "growth-t1"), "−1.43");
-check("Bajnai growth vs V4, t", inner(cabinetRow("HUN-2009-bajnai"), "td", "data-cell", "growth-t"), "−3.46");
+// Economy, Standard table.
+check("Standard 2015 GDP/capita", cell(yearRow("economy-standard", 2015), "std-gdp-pc"), "31,486", WHOLE);
+check("Standard 2015 Level vs V4", cell(yearRow("economy-standard", 2015), "std-level"), "88.05");
+// Economy, Advanced table (these two replace the checks on the former single year table).
+check("Advanced 2015 Diff", cell(yearRow("economy-advanced", 2015), "adv-diff"), "−0.74");
+check("Advanced 2015 Level index", cell(yearRow("economy-advanced", 2015), "adv-level"), "88.05");
+// Economy, cabinet table.
+check("Horn growth vs V4, t", cell(cabinetRow("HUN-1994-horn"), "growth-t"), "−2.64");
+check("Horn growth vs V4, t+1", cell(cabinetRow("HUN-1994-horn"), "growth-t1"), "−1.43");
+check("Bajnai growth vs V4, t", cell(cabinetRow("HUN-2009-bajnai"), "growth-t"), "−3.46");
 check("Horn GDP level change", inner(cabinetRow("HUN-1994-horn"), "span", "data-cell", "level-change"), "−7.22");
 
 if (failures.length > 0) {

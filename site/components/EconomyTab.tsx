@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { QUALIFYING_DAYS } from "../../scripts/lib/qualification.ts";
-import type { Cabinet, CabinetLevelSummary, CabinetYears, EconomyData } from "../lib/data.ts";
-import { COUNTRY_SHORT, MARK, fixed2, notesText, sign, signed } from "../lib/format.ts";
+import type { Cabinet, CabinetLevelSummary, CabinetYears, EconomyData, ObservationRecord } from "../lib/data.ts";
+import { COUNTRY_SHORT, INDICATOR_LABELS, MARK, billions1, fixed2, millions2, notesText, sign, signed, whole } from "../lib/format.ts";
 import { Th } from "./Th.tsx";
 
 function Mark({ kind, title }: { kind: keyof typeof MARK; title?: string }) {
@@ -56,16 +56,79 @@ export function EconomyTab({
   const peers = peerGroup.members.filter((m) => m !== country);
   const avgLabel = `${peerGroup.key} avg (excl. ${own})`;
 
-  // ---- year table ----
+  // ---- year tables ----
   const growthByYear = new Map(data.growth.map((g) => [g.year, g]));
   const levelByYear = new Map(data.level.map((l) => [l.year, l]));
-  const years = [...new Set([...growthByYear.keys(), ...levelByYear.keys()])].sort((a, b) => a - b);
-  const yearNotes = years.flatMap((year) => {
+  // Standard: the years GDP per capita exists. Advanced: the years either statistic exists.
+  const standardYears = [...data.gdpPerCapita.keys()].sort((a, b) => a - b);
+  const advancedYears = [...new Set([...growthByYear.keys(), ...levelByYear.keys()])].sort((a, b) => a - b);
+  const rawLabels: [string, Map<number, ObservationRecord>][] = [
+    ["population", data.population],
+    ["GDP", data.gdp],
+    ["GDP per capita", data.gdpPerCapita],
+  ];
+  /** GDP per capita inherits the footnotes of the series it is derived from (derived_series.csv). */
+  const inheritedByGdpPc = (year: number) =>
+    data.gdpPerCapitaInputs.flatMap(({ indicator, series }) =>
+      (series.get(year)?.notes ?? []).map((n) => `inherited from ${INDICATOR_LABELS[indicator] ?? indicator}: ${n.text}`),
+    );
+  const sourceNotes = standardYears.flatMap((year) => [
+    ...rawLabels.flatMap(([label, series]) =>
+      (series.get(year)?.notes ?? []).map((n) => `${year} ${own} ${label}: ${n.text}`),
+    ),
+    ...inheritedByGdpPc(year).map((t) => `${year} ${own} GDP per capita, ${t}`),
+  ]);
+  const inheritedNotes = advancedYears.flatMap((year) => {
     const l = levelByYear.get(year);
-    return l?.notes_inherited ? [`${year}: ${notesText(l.notes_inherited, "GDP per capita")}`] : [];
+    const g = growthByYear.get(year);
+    return [
+      ...(g?.notes_inherited ? [`${year} growth: ${notesText(g.notes_inherited, "GDP per capita")}`] : []),
+      ...(l?.notes_inherited ? [`${year} level: ${notesText(l.notes_inherited, "GDP per capita")}`] : []),
+    ];
   });
-  const growthVintages = [...new Set(data.growth.map((g) => g.vintage))].join(", ");
-  const levelVintages = [...new Set(data.level.map((l) => l.vintage))].join(", ");
+  const vintageOf = (rows: { vintage: string }[]) => [...new Set(rows.map((r) => r.vintage))].join(", ");
+  const rawVintages = vintageOf(rawLabels.flatMap(([, series]) => [...series.values()]));
+
+  /** A raw value cell: § when the source record, or a series it is derived from, carries a footnote. */
+  const rawCell = (
+    col: string,
+    series: Map<number, ObservationRecord>,
+    year: number,
+    format: (v: number) => string,
+    inherited: string[] = [],
+  ) => {
+    const r = series.get(year);
+    const notes = [...(r?.notes ?? []).map((n) => n.text), ...inherited];
+    return (
+      <td className="num" data-cell={col}>
+        {r ? (
+          <>
+            {format(r.value)}
+            {notes.length > 0 && <Mark kind="notes" title={notes.join(" ")} />}
+          </>
+        ) : (
+          <Na />
+        )}
+      </td>
+    );
+  };
+
+  const levelCell = (col: string, year: number) => {
+    const l = levelByYear.get(year);
+    return (
+      <td className="num" data-cell={col}>
+        {l ? (
+          <>
+            {fixed2(l.index)}
+            {l.flags.includes("reconstructed") && <Mark kind="reconstructed" title="reconstructed input" />}
+            {l.notes_inherited && <Mark kind="notes" title="inherited source notes" />}
+          </>
+        ) : (
+          <Na />
+        )}
+      </td>
+    );
+  };
 
   // ---- cabinet table ----
   const levelRows = new Map<string, { lag0?: CabinetLevelSummary; lag1?: CabinetLevelSummary }>();
@@ -111,46 +174,130 @@ export function EconomyTab({
 
   return (
     <div>
-      <h2 className="mb-1 text-base font-bold">GDP per capita vs {peerGroup.key}, by year</h2>
+      <h2 className="mb-1 text-base font-bold">Standard</h2>
       <p className="mb-2 text-xs text-[var(--muted)]">
-        GDP per capita, PPP (constant 2021 international $), World Bank. {avgLabel}: unweighted mean of{" "}
-        {peers.map((p) => COUNTRY_SHORT[p] ?? p).join(", ")}. Growth vintage {growthVintages}; level vintage {levelVintages}.
+        {own}&apos;s own values. World Bank, PPP in constant 2021 international $; vintage {rawVintages}.
       </p>
       <div className="overflow-x-auto">
-        <table className="stats" id="economy-years">
+        <table className="stats" id="economy-standard">
           <thead>
             <tr>
-              <Th id="y-year" tip="Calendar year of the observation." className="sticky-col">
+              <Th id="s-year" tip="Calendar year of the observation." className="sticky-col">
                 Year
               </Th>
-              <Th id="y-cabinet" tip="The cabinet or cabinets in office during the year; hover a name for the full title.">
+              <Th id="s-cabinet" tip="The cabinet or cabinets in office during the year; hover a name for the full title.">
                 Cabinet
               </Th>
-              <Th id="y-growth" tip={`${own}'s real GDP per capita growth on the previous year, in per cent.`} className="num">
+              <Th id="s-pop" tip={`${own}'s total midyear population, in millions of people.`} className="num">
+                Population
+              </Th>
+              <Th
+                id="s-gdp"
+                tip={`${own}'s GDP at purchasing power parity, in billions of constant 2021 international dollars.`}
+                className="num"
+              >
+                GDP (PPP)
+              </Th>
+              <Th
+                id="s-gdppc"
+                tip={`${own}'s GDP per person at purchasing power parity, in constant 2021 international dollars.`}
+                className="num"
+              >
+                GDP/capita (PPP)
+              </Th>
+              <Th id="s-growth" tip={`${own}'s real GDP per capita growth on the previous year, in per cent.`} className="num" align="right">
                 GDP/capita growth
               </Th>
               <Th
-                id="y-avg"
-                tip={`The unweighted mean GDP per capita growth of the other ${peerGroup.key} members, in per cent.`}
-                className="num"
-              >
-                {avgLabel}
-              </Th>
-              <Th id="y-diff" tip={`${own}'s growth minus the ${peerGroup.key} average, in percentage points.`} className="num" align="right">
-                Diff (pp)
-              </Th>
-              <Th
-                id="y-level"
-                tip={`${own}'s GDP per capita as a percentage of the other ${peerGroup.key} members' unweighted mean in the same year (${peerGroup.key} = 100).`}
+                id="s-level"
+                tip={`${own}'s GDP per capita as an index of the other ${peerGroup.key} members' unweighted mean in the same year (${peerGroup.key} = 100).`}
                 className="num"
                 align="right"
               >
-                GDP/capita level index ({peerGroup.key} = 100)
+                Level vs {peerGroup.key}
               </Th>
             </tr>
           </thead>
           <tbody>
-            {years.map((year) => {
+            {standardYears.map((year) => {
+              const g = growthByYear.get(year);
+              return (
+                <tr key={year} data-year={year}>
+                  <th scope="row" className="sticky-col font-normal">
+                    {year}
+                  </th>
+                  <CabinetCell keys={cabinetYears.byYear.get(year) ?? []} cabinets={cabinets} />
+                  {rawCell("std-population", data.population, year, millions2)}
+                  {rawCell("std-gdp", data.gdp, year, billions1)}
+                  {rawCell("std-gdp-pc", data.gdpPerCapita, year, whole, inheritedByGdpPc(year))}
+                  <td className="num" data-cell="std-growth">
+                    {g ? <Signed n={g.own_growth} /> : <Na />}
+                  </td>
+                  {levelCell("std-level", year)}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      {sourceNotes.length > 0 && (
+        <Note>
+          {MARK.notes} Source footnotes: {sourceNotes.join(" ")}
+        </Note>
+      )}
+
+      <h2 className="mb-1 mt-8 text-base font-bold">Advanced: vs {peerGroup.key}</h2>
+      <p className="mb-2 text-xs text-[var(--muted)]">
+        {own} compared with the unweighted mean of the other {peerGroup.key} members ({peers.map((p) => COUNTRY_SHORT[p] ?? p).join(", ")}).
+        Growth vintage {vintageOf(data.growth)}; level vintage {vintageOf(data.level)}.
+      </p>
+      <div className="overflow-x-auto">
+        <table className="stats" id="economy-advanced">
+          <thead>
+            <tr>
+              <Th id="a-year" tip="Calendar year of the observation." className="sticky-col">
+                Year
+              </Th>
+              <Th id="a-growth" tip={`${own}'s real GDP per capita growth on the previous year, in per cent.`} className="num">
+                GDP/capita growth
+              </Th>
+              <Th
+                id="a-avg-growth"
+                tip={`The unweighted mean real GDP per capita growth of the other ${peerGroup.key} members, in per cent.`}
+                className="num"
+              >
+                {peerGroup.key} avg growth (excl. {own})
+              </Th>
+              <Th id="a-diff" tip={`${own}'s growth minus the ${peerGroup.key} average growth, in percentage points.`} className="num">
+                Diff (pp)
+              </Th>
+              <Th
+                id="a-gdppc"
+                tip={`${own}'s GDP per person at purchasing power parity, in constant 2021 international dollars.`}
+                className="num"
+              >
+                GDP/capita
+              </Th>
+              <Th
+                id="a-avg-gdppc"
+                tip={`The unweighted mean GDP per capita of the other ${peerGroup.key} members, in constant 2021 international dollars (PPP).`}
+                className="num"
+                align="right"
+              >
+                {peerGroup.key} avg GDP/capita (excl. {own})
+              </Th>
+              <Th
+                id="a-level"
+                tip={`${own}'s GDP per capita divided by the ${peerGroup.key} average GDP per capita, times 100 (${peerGroup.key} = 100).`}
+                className="num"
+                align="right"
+              >
+                Level index
+              </Th>
+            </tr>
+          </thead>
+          <tbody>
+            {advancedYears.map((year) => {
               const g = growthByYear.get(year);
               const l = levelByYear.get(year);
               return (
@@ -158,34 +305,30 @@ export function EconomyTab({
                   <th scope="row" className="sticky-col font-normal">
                     {year}
                   </th>
-                  <CabinetCell keys={cabinetYears.byYear.get(year) ?? []} cabinets={cabinets} />
-                  <td className="num" data-cell="growth-own">
+                  <td className="num" data-cell="adv-growth">
                     {g ? <Signed n={g.own_growth} /> : <Na />}
                   </td>
-                  <td className="num" data-cell="growth-avg">
+                  <td className="num" data-cell="adv-avg-growth">
                     {g ? <Signed n={g.peer_avg} /> : <Na />}
                   </td>
-                  <td className="num font-semibold" data-cell="growth-diff">
+                  <td className="num font-semibold" data-cell="adv-diff">
                     {g ? (
                       <>
                         <Signed n={g.diff_pp} />
                         {g.flags.includes("reconstructed") && <Mark kind="reconstructed" title="reconstructed input" />}
+                        {g.notes_inherited && <Mark kind="notes" title="inherited source notes" />}
                       </>
                     ) : (
                       <Na />
                     )}
                   </td>
-                  <td className="num" data-cell="level-index">
-                    {l ? (
-                      <>
-                        {fixed2(l.index)}
-                        {l.flags.includes("reconstructed") && <Mark kind="reconstructed" title="reconstructed input" />}
-                        {l.notes_inherited && <Mark kind="notes" title="inherited source notes" />}
-                      </>
-                    ) : (
-                      <Na />
-                    )}
+                  <td className="num" data-cell="adv-gdp-pc">
+                    {l ? whole(l.own_value) : <Na />}
                   </td>
+                  <td className="num" data-cell="adv-avg-gdp-pc">
+                    {l ? whole(l.peer_avg) : <Na />}
+                  </td>
+                  {levelCell("adv-level", year)}
                 </tr>
               );
             })}
@@ -197,9 +340,9 @@ export function EconomyTab({
         separately by the World Bank for the Czechoslovak successor states. How those pre-1993 values were constructed is undocumented.
         They are shown, not excluded. &quot;—&quot;: no value for {own} or a peer (growth needs the year before as well).
       </Note>
-      {yearNotes.length > 0 && (
+      {inheritedNotes.length > 0 && (
         <Note>
-          {MARK.notes} Inherited source notes: {yearNotes.join(". ")}.
+          {MARK.notes} Inherited source notes: {inheritedNotes.join(". ")}.
         </Note>
       )}
 

@@ -1,7 +1,7 @@
 {
   "source_url": "https://databank.worldbank.org/data/download/WDI_CSV.zip",
   "entry": "WDIfootnote.csv",
-  "retrieved": "2026-09-23",
+  "retrieved": "2026-09-24",
   "archive": {
     "size": 282845220,
     "last_modified": "Wed, 15 Jul 2026 02:19:16 GMT",
@@ -22,10 +22,12 @@
     ],
     "series": [
       "NY.GDP.PCAP.PP.KD",
+      "NY.GDP.MKTP.PP.KD",
+      "SP.POP.TOTL",
       "SP.DYN.TFRT.IN",
       "SP.DYN.LE00.IN"
     ],
     "rule": "header kept; every record whose CountryCode is in countries and SeriesCode is in series, copied byte for byte in original order"
   },
-  "rows_kept": 11
+  "rows_kept": 20
 }

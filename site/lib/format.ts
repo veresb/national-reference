@@ -15,6 +15,21 @@ export function signed(n: number): string {
   return (n > 0 ? "+" : MINUS) + s;
 }
 
+/** A whole number with thousands separators: 31485.57 -> "31,486". */
+export function whole(n: number): string {
+  return n.toLocaleString("en-GB", { maximumFractionDigits: 0 }).replace("-", MINUS);
+}
+
+/** People -> millions, two decimals: 9_775_564 -> "9.78". */
+export function millions2(n: number): string {
+  return (n / 1e6).toLocaleString("en-GB", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+/** International $ -> billions, one decimal, thousands separators: 3.1e11 -> "310.4". */
+export function billions1(n: number): string {
+  return (n / 1e9).toLocaleString("en-GB", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+}
+
 /** "pos" | "neg" | "zero", by the value as displayed. */
 export function sign(n: number): "pos" | "neg" | "zero" {
   const s = Math.abs(n).toFixed(2);
@@ -32,6 +47,12 @@ export function longDate(iso: string): string {
 export const SOURCE_NAMES: Record<string, string> = { worldbank: "World Bank", ameco: "AMECO", ksh: "KSH" };
 export const COUNTRY_SHORT: Record<string, string> = { HUN: "HU", CZE: "CZ", POL: "PL", SVK: "SK" };
 export const COUNTRY_NAMES: Record<string, string> = { HUN: "Hungary", CZE: "Czechia", POL: "Poland", SVK: "Slovakia" };
+
+export const INDICATOR_LABELS: Record<string, string> = {
+  population: "population",
+  gdp_ppp: "GDP",
+  gdp_pc_ppp: "GDP per capita",
+};
 
 export const MARK = { unqualified: "‡", reconstructed: "†", notes: "§" } as const;
 

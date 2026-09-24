@@ -23,6 +23,6 @@ values; it never computes a statistic. After changing data, re-run the data laye
 `python3 -m http.server -d out` and open `/countries/hungary.html`.
 
 **Rendering checks** (`scripts/check-render.ts`, run by `npm run build`) read the exported HTML
-for `/countries/hungary` and assert six values already validated in the data layer. Cells are
+for `/countries/hungary` and assert eight values already validated in the data layer. Cells are
 located by `data-year`, `data-cabinet` and `data-cell` attributes. They check rendering, not
 computation.

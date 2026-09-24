@@ -21,6 +21,8 @@ export function countriesFromArgs(argv: string[]): string[] {
 /** Our own stable indicator keys, independent of any source's series codes. */
 export type IndicatorKey =
   | "gdp_pc_ppp"
+  | "gdp_ppp"
+  | "population"
   | "tfr"
   | "life_expectancy"
   | "real_compensation_per_employee"

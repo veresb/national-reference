@@ -15,6 +15,7 @@ data/manual/       hand-maintained, reviewed by hand; not produced by any script
   cabinets.csv                         Hungarian cabinets in office since 1990, with formation-date provenance
   peer_groups.csv                      peer group membership (V4)
   reconstructed.csv                    input values flagged as reconstructed
+  derived_series.csv                   series the source computes from others (for note inheritance)
 data/processed/    normalised records
   <ISO3>/<source>.json                 worldbank.json and ameco.json for HUN, CZE, POL, SVK; ksh.json for HUN
   HUN/cabinet_years.json               days in office per cabinet per year (from data/manual/cabinets.csv)
@@ -60,12 +61,12 @@ Each file is a JSON array of records sorted by indicator, source, source_series 
 | Field | Type | Meaning |
 |---|---|---|
 | `country` | string | ISO 3166-1 alpha-3 code, e.g. `HUN`. |
-| `indicator` | string | Our stable indicator key: `gdp_pc_ppp`, `tfr`, `life_expectancy`, `real_compensation_per_employee`, `gross_earnings_monthly`, `real_earnings_index_yoy`, `cpi_yoy`. |
+| `indicator` | string | Our stable indicator key: `gdp_pc_ppp`, `gdp_ppp`, `population`, `tfr`, `life_expectancy`, `real_compensation_per_employee`, `gross_earnings_monthly`, `real_earnings_index_yoy`, `cpi_yoy`. |
 | `year` | integer | Calendar year of the observation. |
 | `value` | number | Value as published. Missing source values (null / `NA`) produce no record; there are no zero placeholders. |
 | `source` | string | Providing body: `worldbank`, `ameco`, `ksh`. |
 | `source_series` | string | The source's own series code, e.g. `NY.GDP.PCAP.PP.KD`, `HUN.3.1.0.0.RWCDC`. KSH publishes no per-column codes, so KSH records use the table identifier (`20.1.1.63`). |
-| `unit` | string | Human-readable unit. When the source's unit field is empty (World Bank), it comes from the trailing parenthetical of the series name, which is the only place the base year appears. |
+| `unit` | string | Human-readable unit. When the source's unit field is empty (World Bank), it comes from the trailing parenthetical of the series name, which is the only place the base year appears. A World Bank series whose name has no parenthetical (`SP.POP.TOTL`, "Population, total") has its unit stated in `WB_SERIES` instead (`people`); the ingest fails if a series has both. |
 | `vintage` | string | The source's own last-updated date (YYYY-MM-DD). World Bank: the response header's `lastupdated`. AMECO: the modification date of `AMECO7.TXT` inside the archive. KSH: the "Utolsó frissítés" (last updated) date stated on the table's web page. |
 | `forecast` | boolean | `true` for projections rather than outturns. Only AMECO sets this; see below. |
 | `notes` | array, optional | Source footnotes on this observation. It is present only when there is at least one; records without footnotes have no `notes` field (never an empty array). Each entry is `{ "text": <the footnote verbatim>, "codes": [...] }`. Currently only World Bank records carry notes; AMECO and KSH records never do. |
@@ -82,6 +83,8 @@ collapses, averages or picks between series.
 | Series | Indicator | Measures | Unit |
 |---|---|---|---|
 | `NY.GDP.PCAP.PP.KD` | `gdp_pc_ppp` | GDP per capita at purchasing power parity, constant prices | `constant 2021 international $` |
+| `NY.GDP.MKTP.PP.KD` | `gdp_ppp` | GDP at purchasing power parity, constant prices | `constant 2021 international $` |
+| `SP.POP.TOTL` | `population` | Total population: all residents regardless of legal status or citizenship (midyear) | `people` (stated in `WB_SERIES`; the name gives none) |
 | `SP.DYN.TFRT.IN` | `tfr` | Total fertility rate: children a woman would bear at current age-specific fertility rates | `births per woman` |
 | `SP.DYN.LE00.IN` | `life_expectancy` | Life expectancy at birth, both sexes | `years` |
 
@@ -96,7 +99,7 @@ comparable, so the data keeps that information instead of dropping it at ingest.
 - *The raw file is a filtered extract.* The full download (≈283 MB) and even
   `WDIfootnote.csv` alone (≈77 MB, ~846,000 rows) are too large to commit.
   `data/raw/worldbank/WDIfootnote_extract.csv` keeps the original header and every record for
-  our countries (HUN, CZE, POL, SVK) and our three series, each copied byte for byte from the
+  our countries (HUN, CZE, POL, SVK) and our five series, each copied byte for byte from the
   original in original order. Records are split quote-aware, since some descriptions in the
   file contain line breaks.
 - *Manifest.* `WDIfootnote_extract.manifest.json` records the source URL, retrieval date, the
@@ -104,17 +107,28 @@ comparable, so the data keeps that information instead of dropping it at ingest.
   CRC-32 and date. It also records the filter applied and the number of rows kept.
 - *Codes.* Each footnote text is split into sentences. A sentence that is exactly "Break in
   series.", "Estimated." or "Preliminary." (ignoring case) gets `break_in_series`,
-  `estimated` or `preliminary`; any other sentence adds `other`. A footnote can carry several
-  codes, e.g. "Estimated. Preliminary." gets `["estimated", "preliminary"]`. The text is
-  always kept verbatim.
+  `estimated` or `preliminary`. A sentence beginning with "Estimated" or "Extrapolated" is an
+  estimate and also gets `estimated`, e.g. "Estimated by the government." or "Extrapolated
+  assuming the same growth rate as previous 6 months." (Polish population, 2018–2020 and
+  2025). Any other sentence adds `other`; no current footnote does. A footnote can carry
+  several codes, e.g. "Estimated. Preliminary." gets `["estimated", "preliminary"]`. The text
+  is always kept verbatim.
 - The ingest fails if the extract does not cover every country and series it ingests, so a
   missing note cannot be mistaken for "no footnote". It prints any footnote it could not
   attach because the year has no value.
 - *Propagated to computed statistics.* Every statistic versus peers inherits the note codes of
   the input values it used, as `notes_inherited` (see
-  [Computed statistics](#computed-statistics-dataprocessedcomputed)).
+  [Computed statistics](#computed-statistics-dataprocessedcomputed)). For a derived series
+  (see [`derived_series.csv`](#derived_seriescsv-series-the-source-derives-from-others)), that
+  includes the notes on its inputs.
 - *Build check.* Hungary `tfr` 2012 must carry a `break_in_series` note. Provenance: the
   diagnostic's reading of `WDIfootnote.csv`; not independently verified by hand.
+
+**Consistency check.** For every country and year where all three exist, `gdp_ppp /
+population` must match `gdp_pc_ppp` within 0.5%. This is an identity between the World Bank's
+own series, not a hand-supplied value. With the 2026-07-13 vintage it holds in all 144
+country-years (1990–2025); the largest deviation is about 6 × 10⁻¹³ %, so the per-capita series
+is GDP divided by population.
 
 ### AMECO (European Commission, DG ECFIN)
 
@@ -274,6 +288,23 @@ Hand-maintained. There is one row per (`peer_group`, `country`). The only group 
 CZE, POL, SVK. Membership is static; time-varying membership (members joining or leaving in a
 given year) is deferred.
 
+### `derived_series.csv`: series the source derives from others
+
+Hand-maintained. Each row says that the source computes one indicator from two others for
+the same country and year, as `numerator / denominator`, with a `justification`. The World Bank
+footnotes only the inputs, not the derived series, so a note on an input also applies to the
+derived value. Every computed statistic that uses a derived series therefore inherits the notes
+of its inputs' records for the same country-year (and for the year before in growth
+statistics), in `notes_inherited`, alongside the record's own notes. It changes no values.
+
+| indicator | source | numerator | denominator | justification |
+|---|---|---|---|---|
+| `gdp_pc_ppp` | `worldbank` | `gdp_ppp` | `population` | The consistency check finds GDP / population equal to GDP per capita within 6.11 × 10⁻¹³ % in all 144 V4 country-years (1990–2025, vintage 2026-07-13). |
+
+Each input indicator must have exactly one series from the source, or the computation fails.
+In practice this brings the population footnotes (breaks in series; Polish estimates for
+2018–2020 and 2025) into the GDP per capita growth and level statistics.
+
 ### `reconstructed.csv`: reconstructed input values
 
 Hand-maintained. Each row marks a range of years of one (`country`, `indicator`, `source`)
@@ -327,7 +358,7 @@ Built from the processed files of the peer group's members, `peer_groups.csv` an
 | `diff_pp` | `own_growth - peer_avg`, in percentage points |
 | `peers_used` | The members averaged in `peer_avg` |
 | `flags` | `["reconstructed"]` if the country's own growth or any peer growth used touches a year listed in `reconstructed.csv` for this indicator and source (either year of a growth rate counts); otherwise `[]` |
-| `notes_inherited` | Optional. The source note codes of every input value used (own and peers, both the year and the year before), as a list of `{ "country", "codes" }`, one entry per country that has any. Absent (never empty) when no input carries a note. None of the current growth statistics has one: GDP and AMECO inputs carry no notes. |
+| `notes_inherited` | Optional. The source note codes of every input value used (own and peers, both the year and the year before), as a list of `{ "country", "codes" }`, one entry per country that has any. Absent (never empty) when no input carries a note. GDP per capita records inherit the notes on population and GDP (see `derived_series.csv`); AMECO inputs carry no notes. |
 | `vintage` | The source vintage of every input value used (all inputs must share one vintage, or the computation fails) |
 
 Values are stored at full precision. Rules:
@@ -381,7 +412,7 @@ mixed vintages fail. One record per (country, year, peer group):
 | `index` | `own_value / peer_avg * 100` |
 | `peers_used` | The members averaged in `peer_avg` |
 | `flags` | `["reconstructed"]` if the country's or any peer's value for the year is listed in `reconstructed.csv`; otherwise `[]` |
-| `notes_inherited` | Optional. The note codes of every input value used that year (own and peers), as a list of `{ "country", "codes" }`. Absent (never empty) when none. Currently only fertility inputs carry notes. |
+| `notes_inherited` | Optional. The note codes of every input value used that year (own and peers), as a list of `{ "country", "codes" }`. Absent (never empty) when none. Fertility inputs carry notes of their own; GDP per capita inherits those of population and GDP (see `derived_series.csv`). |
 | `vintage` | The shared source vintage of every input |
 
 **Czechia and Slovakia before 1993: demographic values are not flagged.** For these years the
@@ -399,7 +430,10 @@ revision.
 hand from the four countries' 2015 values: for GDP, as reported verbatim in an earlier report;
 for fertility and life expectancy, as reported verbatim from the processed files before these
 checks existed. They check the arithmetic, not the data. Every level file and its index must
-also match a fresh computation.
+also match a fresh computation. The 2025 Hungary `gdp_pc_ppp` record must inherit an
+`estimated` code from Poland, which comes from Poland's 2025 population footnote
+("Extrapolated assuming the same growth rate as previous 6 months.") via `derived_series.csv`.
+Provenance: the footnote extract as reported in an earlier step; not independently verified.
 
 ### `cabinet_summary_vs_peers*.json`: provisional average vs V4, per cabinet
 

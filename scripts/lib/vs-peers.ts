@@ -133,6 +133,27 @@ function isReconstructed(
   );
 }
 
+/**
+ * derived_series.csv: an indicator that the source computes from two others for the
+ * same country and year. Notes the source puts on the inputs apply to it as well.
+ */
+export interface DerivedSeries {
+  indicator: string;
+  source: string;
+  /** The input indicators (numerator, denominator). */
+  inputs: IndicatorKey[];
+}
+
+export function parseDerivedSeries(text: string): DerivedSeries[] {
+  return parseCsv(text).map((r) => {
+    const { indicator, source, numerator, denominator, justification } = r;
+    if (!indicator || !source || !numerator || !denominator || !justification) {
+      throw new Error(`derived_series.csv: bad row ${JSON.stringify(r)}`);
+    }
+    return { indicator, source, inputs: [numerator as IndicatorKey, denominator as IndicatorKey] };
+  });
+}
+
 interface Series {
   values: Map<number, number>;
   vintages: Map<number, string>;
@@ -142,6 +163,10 @@ interface Series {
 /**
  * Selects one explicitly named series from a country's records: indicator, source
  * and source_series must all match. Nothing is taken just because it exists.
+ *
+ * If the series is derived from other indicators (derived_series.csv), each year's
+ * notes also include the notes on those inputs' records for the same year. Each
+ * input indicator must have exactly one series from this source.
  */
 function selectSeries(
   country: string,
@@ -149,6 +174,7 @@ function selectSeries(
   indicator: IndicatorKey,
   source: SourceKey,
   sourceSeries: string,
+  derivedFrom: IndicatorKey[],
 ): Series {
   const rows = records.filter(
     (r) => r.country === country && r.indicator === indicator && r.source === source && r.source_series === sourceSeries,
@@ -164,6 +190,18 @@ function selectSeries(
     const codes = (r.notes ?? []).flatMap((n) => n.codes);
     if (codes.length > 0) notes.set(r.year, codes);
   }
+
+  for (const input of derivedFrom) {
+    const inputRows = records.filter((r) => r.country === country && r.indicator === input && r.source === source && !r.forecast);
+    const codes = new Set(inputRows.map((r) => r.source_series));
+    if (codes.size !== 1) {
+      throw new Error(`${country} ${indicator} is derived from ${input}, which has ${codes.size} ${source} series (${[...codes].join(", ")})`);
+    }
+    for (const r of inputRows) {
+      if (!values.has(r.year) || !r.notes) continue;
+      notes.set(r.year, [...(notes.get(r.year) ?? []), ...r.notes.flatMap((n) => n.codes)]);
+    }
+  }
   return { values, vintages, notes };
 }
 
@@ -176,6 +214,7 @@ interface PeerInputs {
   seriesFor: (country: string) => string;
   recordsByCountry: Map<string, ObservationRecord[]>;
   reconstructed: ReconstructedRange[];
+  derived: DerivedSeries[];
 }
 
 /** What a statistic type measures per country and year, from which input years. */
@@ -202,17 +241,19 @@ interface Comparison {
 /**
  * The shared core. A year is computed only if the country and every peer have all
  * its input years; the inputs must share one vintage; any reconstructed input sets
- * the flag; every input's note codes are inherited, per country.
+ * the flag; every input's note codes are inherited, per country, including the notes
+ * on the inputs of a derived series.
  */
 function compareWithPeers(inputs: PeerInputs, measure: Measure): { comparisons: Comparison[]; skipped: Skipped[] } {
-  const { peerGroup, members, indicator, source, seriesFor, recordsByCountry, reconstructed } = inputs;
+  const { peerGroup, members, indicator, source, seriesFor, recordsByCountry, reconstructed, derived } = inputs;
   if (members.length < 2) throw new Error(`Peer group ${peerGroup} needs at least 2 members`);
+  const derivedFrom = derived.filter((d) => d.indicator === indicator && d.source === source).flatMap((d) => d.inputs);
 
   const series = new Map<string, Series>();
   for (const c of members) {
     const records = recordsByCountry.get(c);
     if (!records) throw new Error(`No records loaded for ${c}`);
-    series.set(c, selectSeries(c, records, indicator, source, seriesFor(c)));
+    series.set(c, selectSeries(c, records, indicator, source, seriesFor(c), derivedFrom));
   }
 
   const valueOf = (c: string, years: number[]): number | null => {
@@ -460,6 +501,7 @@ async function loadInputs(stat: PeerStat): Promise<PeerInputs> {
   const members = groups.get(peerGroup);
   if (!members) throw new Error(`peer_groups.csv has no group ${peerGroup}`);
   const reconstructed = parseReconstructed(await readFile(join(MANUAL_DIR, "reconstructed.csv"), "utf-8"));
+  const derived = parseDerivedSeries(await readFile(join(MANUAL_DIR, "derived_series.csv"), "utf-8"));
 
   const recordsByCountry = new Map<string, ObservationRecord[]>();
   for (const c of members) {
@@ -468,7 +510,7 @@ async function loadInputs(stat: PeerStat): Promise<PeerInputs> {
     const text = await readFile(join(PROCESSED_DIR, c, `${source}.json`), "utf-8");
     recordsByCountry.set(c, JSON.parse(text) as ObservationRecord[]);
   }
-  return { peerGroup, members, indicator, source, seriesFor, recordsByCountry, reconstructed };
+  return { peerGroup, members, indicator, source, seriesFor, recordsByCountry, reconstructed, derived };
 }
 
 type Computed<T> = { results: T[]; skipped: Skipped[] };

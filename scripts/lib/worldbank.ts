@@ -6,8 +6,19 @@ import { join } from "node:path";
 import { parseCsv } from "./csv.ts";
 import { RAW_DIR, type IndicatorKey, type Note, type NoteCode } from "./records.ts";
 
-export const WB_SERIES: { code: string; indicator: IndicatorKey }[] = [
+export const WB_SERIES: {
+  code: string;
+  indicator: IndicatorKey;
+  /**
+   * Unit to use only when the series name has no trailing parenthetical to take it
+   * from (the API's own unit field is empty). The ingest fails if both exist.
+   */
+  unitIfUnnamed?: string;
+}[] = [
   { code: "NY.GDP.PCAP.PP.KD", indicator: "gdp_pc_ppp" },
+  { code: "NY.GDP.MKTP.PP.KD", indicator: "gdp_ppp" },
+  // "Population, total": the name states no unit.
+  { code: "SP.POP.TOTL", indicator: "population", unitIfUnnamed: "people" },
   { code: "SP.DYN.TFRT.IN", indicator: "tfr" },
   { code: "SP.DYN.LE00.IN", indicator: "life_expectancy" },
 ];
@@ -31,18 +42,31 @@ export interface FootnoteManifest {
 }
 
 // A sentence that is exactly one of these (ignoring case and surrounding space) gets
-// the code; any other sentence makes the note also carry "other".
+// the code.
 const SENTENCE_CODES: Record<string, NoteCode> = {
   "break in series.": "break_in_series",
   "estimated.": "estimated",
   "preliminary.": "preliminary",
 };
 
+// A sentence beginning with one of these words (ignoring case) is an estimate, e.g.
+// "Estimated by the government." or "Extrapolated assuming the same growth rate as
+// previous 6 months.". Any sentence matching no rule makes the note carry "other".
+const ESTIMATE_PREFIXES = ["estimated", "extrapolated"];
+
+function sentenceCode(sentence: string): NoteCode {
+  const lower = sentence.toLowerCase();
+  const exact = SENTENCE_CODES[lower];
+  if (exact) return exact;
+  if (ESTIMATE_PREFIXES.some((p) => new RegExp(`^${p}\\b`).test(lower))) return "estimated";
+  return "other";
+}
+
 /** Keeps the footnote text verbatim and adds normalised codes, e.g. "Estimated. Preliminary." -> [estimated, preliminary]. */
 export function toNote(text: string): Note {
   const sentences = text.trim().split(/(?<=\.)\s+/).filter((s) => s !== "");
   const codes = new Set<NoteCode>();
-  for (const s of sentences) codes.add(SENTENCE_CODES[s.toLowerCase()] ?? "other");
+  for (const s of sentences) codes.add(sentenceCode(s));
   if (codes.size === 0) codes.add("other");
   const order: NoteCode[] = ["break_in_series", "estimated", "preliminary", "other"];
   return { text, codes: order.filter((c) => codes.has(c)) };

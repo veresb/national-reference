@@ -397,6 +397,402 @@
   },
   {
     "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 1990,
+    "value": 488636005387.022,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 1991,
+    "value": 454355361418.073,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 1992,
+    "value": 465782301587.04,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 1993,
+    "value": 483194689317.762,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 1994,
+    "value": 508769227819.8,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 1995,
+    "value": 549112895547.922,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 1996,
+    "value": 582575162595.757,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 1997,
+    "value": 619620571605.359,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 1998,
+    "value": 648257026192.884,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 1999,
+    "value": 678719821780.329,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2000,
+    "value": 710323273628.646,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2001,
+    "value": 719086848972.15,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2002,
+    "value": 732758087729.869,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2003,
+    "value": 758575874955.994,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2004,
+    "value": 797193421189.976,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2005,
+    "value": 823188485604.069,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2006,
+    "value": 874243517193.018,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2007,
+    "value": 933346294279.01,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2008,
+    "value": 974262055589.444,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2009,
+    "value": 999740261175.103,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2010,
+    "value": 1031421305065.9,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2011,
+    "value": 1085627265652.71,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2012,
+    "value": 1102039579729.35,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2013,
+    "value": 1109580182039.64,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2014,
+    "value": 1153081368765.59,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2015,
+    "value": 1204183248380.19,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2016,
+    "value": 1240684182182.6,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2017,
+    "value": 1304609910272.79,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2018,
+    "value": 1386093998885.26,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2019,
+    "value": 1449583454736.59,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2020,
+    "value": 1420076185854.11,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2021,
+    "value": 1518447457166.84,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2022,
+    "value": 1598248809948.92,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2023,
+    "value": 1602238212133.11,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2024,
+    "value": 1650760655426.38,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_ppp",
+    "year": 2025,
+    "value": 1709737794625.41,
+    "source": "worldbank",
+    "source_series": "NY.GDP.MKTP.PP.KD",
+    "unit": "constant 2021 international $",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
     "indicator": "life_expectancy",
     "year": 1960,
     "value": 67.6804878048781,
@@ -1109,6 +1505,789 @@
     "unit": "years",
     "vintage": "2026-07-13",
     "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1960,
+    "value": 29637450,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1961,
+    "value": 29964000,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1962,
+    "value": 30308500,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1963,
+    "value": 30712000,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1964,
+    "value": 31139450,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1965,
+    "value": 31444950,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1966,
+    "value": 31681000,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1967,
+    "value": 31987155,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1968,
+    "value": 32294655,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1969,
+    "value": 32548300,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1970,
+    "value": 32664300,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1971,
+    "value": 32783500,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1972,
+    "value": 33055650,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1973,
+    "value": 33357200,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1974,
+    "value": 33678899,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1975,
+    "value": 34015199,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1976,
+    "value": 34356300,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1977,
+    "value": 34689050,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1978,
+    "value": 34965600,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1979,
+    "value": 35247217,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1980,
+    "value": 35574150,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1981,
+    "value": 35898587,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1982,
+    "value": 36230481,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1983,
+    "value": 36571808,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1984,
+    "value": 36904134,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1985,
+    "value": 37201885,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1986,
+    "value": 37456119,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1987,
+    "value": 37668045,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1988,
+    "value": 37824487,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1989,
+    "value": 37961529,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1990,
+    "value": 38110782,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1991,
+    "value": 38246193,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1992,
+    "value": 38363667,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1993,
+    "value": 38461408,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1994,
+    "value": 38542652,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1995,
+    "value": 38594998,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1996,
+    "value": 38624370,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1997,
+    "value": 38649660,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1998,
+    "value": 38663481,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 1999,
+    "value": 38660271,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2000,
+    "value": 38258629,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "Break in series.",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2001,
+    "value": 38248076,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2002,
+    "value": 38230364,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2003,
+    "value": 38204570,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2004,
+    "value": 38182222,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2005,
+    "value": 38165445,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2006,
+    "value": 38141267,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2007,
+    "value": 38120560,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2008,
+    "value": 38125759,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2009,
+    "value": 38151603,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2010,
+    "value": 38042794,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "Break in series.",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2011,
+    "value": 38063255,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2012,
+    "value": 38063164,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2013,
+    "value": 38040196,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2014,
+    "value": 38011735,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2015,
+    "value": 37986412,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2016,
+    "value": 37970087,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2017,
+    "value": 37974826,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2018,
+    "value": 37974750,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "Estimated by the government.",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2019,
+    "value": 37965475,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "Estimated by the government.",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2020,
+    "value": 37515748,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "Break in series. Estimated by the government.",
+        "codes": [
+          "break_in_series",
+          "estimated"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2021,
+    "value": 36981559,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "Break in series.",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2022,
+    "value": 36821749,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2023,
+    "value": 36687353,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2024,
+    "value": 36559233,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "population",
+    "year": 2025,
+    "value": 36435861,
+    "source": "worldbank",
+    "source_series": "SP.POP.TOTL",
+    "unit": "people",
+    "vintage": "2026-07-13",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "Extrapolated assuming the same growth rate as previous 6 months.",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ]
   },
   {
     "country": "POL",

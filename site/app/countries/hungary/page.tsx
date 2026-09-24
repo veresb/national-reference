@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { EconomyTab } from "../../../components/EconomyTab.tsx";
 import { Tabs } from "../../../components/Tabs.tsx";
 import { cabinetYears, cabinets, gdpVsPeers, peerGroupsOf, vintages } from "../../../lib/data.ts";
-import { COUNTRY_NAMES, SOURCE_NAMES, fixed2, longDate } from "../../../lib/format.ts";
+import { COUNTRY_NAMES, MARK, SOURCE_NAMES, fixed2, longDate, notesText } from "../../../lib/format.ts";
 
 const COUNTRY = "HUN";
 const PEER_GROUP = "V4";
@@ -45,7 +45,14 @@ export default function HungaryPage() {
     [
       `GDP per capita level vs ${PEER_GROUP}`,
       <span key="l" data-cell="header-level">
-        {fixed2(latestLevel.index)} in {latestLevel.year} ({PEER_GROUP} excl. Hungary = 100)
+        {fixed2(latestLevel.index)}
+        {latestLevel.notes_inherited && (
+          <span className="mark" title={`Inherited source notes: ${notesText(latestLevel.notes_inherited, "GDP per capita")}`}>
+            {" "}
+            {MARK.notes}
+          </span>
+        )}{" "}
+        in {latestLevel.year} ({PEER_GROUP} excl. Hungary = 100)
       </span>,
     ],
     [

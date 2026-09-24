@@ -29,7 +29,7 @@ import {
   type GrowthVsPeers,
   type LevelVsPeers,
 } from "./lib/vs-peers.ts";
-import { PROCESSED_DIR, type ObservationRecord } from "./lib/records.ts";
+import { PROCESSED_DIR, V4_COUNTRIES, type ObservationRecord } from "./lib/records.ts";
 
 const failures: string[] = [];
 
@@ -141,6 +141,24 @@ for (const [indicator, series, expected] of [
     expected,
     0.01,
   );
+}
+
+// Known annotation: the 2025 Hungary gdp_pc_ppp level-index record inherits an
+// "estimated" code from Poland's 2025 population, via derived_series.csv (GDP per capita
+// = GDP / population). Provenance: from the footnote extract as reported in an earlier
+// step (POL SP.POP.TOTL 2025, "Extrapolated assuming the same growth rate as previous 6
+// months."); not independently verified.
+{
+  const gdpLevel = LEVEL_STATS.find((s) => s.indicator === "gdp_pc_ppp" && s.series === "NY.GDP.PCAP.PP.KD");
+  const rec = (gdpLevel ? levels.get(gdpLevel.file) : undefined)?.find(
+    (r) => r.country === "HUN" && r.year === 2025 && r.peer_group === "V4",
+  );
+  const label = "level_vs_peers gdp_pc_ppp HUN 2025 V4 inherits POL estimated (population)";
+  if (!rec?.notes_inherited?.some((n) => n.country === "POL" && n.codes.includes("estimated"))) {
+    failures.push(`${label}: notes_inherited = ${JSON.stringify(rec?.notes_inherited)}`);
+  } else {
+    console.log(`check: ${label}: ${JSON.stringify(rec.notes_inherited)} OK`);
+  }
 }
 
 // ---- provisional average vs V4 per cabinet --------------------------------------
@@ -348,6 +366,38 @@ for (const stat of LEVEL_STATS) {
   } else {
     console.log(`check: HUN tfr 2012 worldbank notes = ${JSON.stringify(rec.notes)} OK`);
   }
+}
+
+// Consistency identity: GDP (PPP) / population must match GDP per capita (PPP) within
+// 0.5% for every country and year where all three World Bank series have a value.
+// Provenance: an internal consistency identity of the source's own series (same
+// base year, constant 2021 international $), not a hand-supplied value.
+{
+  const TOLERANCE = 0.005;
+  let worst: { country: string; year: number; deviation: number } | null = null;
+  let compared = 0;
+  for (const country of V4_COUNTRIES) {
+    const wb = JSON.parse(await readFile(join(PROCESSED_DIR, country, "worldbank.json"), "utf-8")) as ObservationRecord[];
+    const series = (indicator: string, code: string) =>
+      new Map(wb.filter((r) => r.indicator === indicator && r.source_series === code).map((r) => [r.year, r.value]));
+    const gdp = series("gdp_ppp", "NY.GDP.MKTP.PP.KD");
+    const pop = series("population", "SP.POP.TOTL");
+    const perCapita = series("gdp_pc_ppp", "NY.GDP.PCAP.PP.KD");
+    for (const [year, pc] of perCapita) {
+      const g = gdp.get(year);
+      const p = pop.get(year);
+      if (g === undefined || p === undefined) continue;
+      compared++;
+      const deviation = g / p / pc - 1;
+      if (worst === null || Math.abs(deviation) > Math.abs(worst.deviation)) worst = { country, year, deviation };
+      if (Math.abs(deviation) > TOLERANCE) {
+        failures.push(`${country} ${year}: gdp_ppp / population = ${g / p}, gdp_pc_ppp = ${pc} (${(deviation * 100).toFixed(4)}%)`);
+      }
+    }
+  }
+  const where = worst ? `${worst.country} ${worst.year}, ${(worst.deviation * 100).toExponential(2)}%` : "none";
+  if (compared === 0) failures.push("gdp_ppp / population vs gdp_pc_ppp: no country-year has all three series");
+  else console.log(`check: gdp_ppp / population matches gdp_pc_ppp within 0.5% in ${compared} country-years (largest: ${where}) OK`);
 }
 
 if (failures.length > 0) {

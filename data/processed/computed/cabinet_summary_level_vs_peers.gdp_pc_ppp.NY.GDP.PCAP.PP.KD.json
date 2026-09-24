@@ -273,7 +273,15 @@
       "exit_index": 86.92107503090702,
       "change": -2.324438421919865,
       "qualified": true,
-      "flags": []
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series"
+          ]
+        }
+      ]
     },
     {
       "cabinet_key": "HUN-2010-orban-2",
@@ -307,7 +315,15 @@
       "exit_index": 88.68269163720956,
       "change": 1.761616606302539,
       "qualified": true,
-      "flags": []
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series"
+          ]
+        }
+      ]
     },
     {
       "cabinet_key": "HUN-2014-orban-3",
@@ -341,7 +357,15 @@
       "exit_index": 90.08267832996253,
       "change": 1.3999866927529752,
       "qualified": true,
-      "flags": []
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "estimated"
+          ]
+        }
+      ]
     },
     {
       "cabinet_key": "HUN-2018-orban-4",
@@ -358,7 +382,21 @@
       "exit_index": 91.72522532034006,
       "change": 3.1489853258296705,
       "qualified": true,
-      "flags": []
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "CZE",
+          "codes": [
+            "break_in_series"
+          ]
+        },
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series"
+          ]
+        }
+      ]
     },
     {
       "cabinet_key": "HUN-2018-orban-4",
@@ -375,7 +413,15 @@
       "exit_index": 93.3981545588058,
       "change": 3.3154762288432664,
       "qualified": true,
-      "flags": []
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "estimated"
+          ]
+        }
+      ]
     },
     {
       "cabinet_key": "HUN-2022-orban-5",
@@ -392,7 +438,22 @@
       "exit_index": 90.19408853579546,
       "change": -1.5311367845446,
       "qualified": true,
-      "flags": []
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "CZE",
+          "codes": [
+            "break_in_series"
+          ]
+        },
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series",
+            "estimated"
+          ]
+        }
+      ]
     },
     {
       "cabinet_key": "HUN-2022-orban-5",
@@ -423,7 +484,15 @@
       "exit_index": null,
       "change": null,
       "qualified": false,
-      "flags": []
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "estimated"
+          ]
+        }
+      ]
     },
     {
       "cabinet_key": "HUN-2026-magyar",
