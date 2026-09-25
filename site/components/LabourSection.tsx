@@ -32,7 +32,7 @@ const DEFLATORS: Record<string, string> = {
   RWCDV: "deflated by the GDP deflator",
 };
 
-export function LabourTab({
+export function LabourSection({
   data,
   cabinets,
   cabinetYears,

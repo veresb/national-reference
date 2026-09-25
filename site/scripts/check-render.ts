@@ -10,7 +10,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
-const PAGE = join(import.meta.dirname, "..", "out", "countries", "hungary.html");
+const PAGE = join(import.meta.dirname, "..", "out", "countries", "hungary", "index.html");
 const html = readFileSync(PAGE, "utf-8");
 const failures: string[] = [];
 
@@ -80,17 +80,16 @@ check(
   inner(cabinetRow("HUN-2010-orban-2", "demography-cabinets"), "span", "data-cell", "tfr-level-change"),
   "+8.72",
 );
-// The 1960 row is in the exported HTML, marked as an earlier year, inside the wrapper that hides
-// earlier years by default.
+// The 1960 row is in the exported HTML, inside the closed <details> element that holds the
+// earlier years (1960–1989), and not in the main table (rows from 1990).
 {
-  const label = "Demography 1960 row exported and hidden by default";
-  const standard = table("demography-standard");
-  const row1960 = /<tr\b[^>]*\bdata-year="1960"[^>]*>/.exec(standard)?.[0];
-  const tableAt = html.indexOf('id="demography-standard"');
-  const wrapperAt = html.lastIndexOf('<div class="hide-early">', tableAt);
-  const panelAt = html.lastIndexOf('id="panel-demography"', tableAt);
-  if (!row1960 || !/\bdata-early=""/.test(row1960) || wrapperAt < 0 || wrapperAt < panelAt) {
-    failures.push(`${label}: row ${JSON.stringify(row1960)}, hide-early wrapper at ${wrapperAt}, panel at ${panelAt}`);
+  const label = "Demography 1960 row exported inside the closed earlier-years details element";
+  const details = /<details\b([^>]*)\bid="demography-standard-earlier"[^>]*>([\s\S]*?)<\/details>/.exec(html);
+  const inDetails = details ? /<tr\b[^>]*\bdata-year="1960"/.test(details[2]!) : false;
+  const closed = details ? !/\bopen\b/.test(details[0]!.slice(0, details[0]!.indexOf(">") + 1)) : false;
+  const inMain = /<tr\b[^>]*\bdata-year="1960"/.test(table("demography-standard"));
+  if (!inDetails || !closed || inMain) {
+    failures.push(`${label}: details found ${!!details}, 1960 row inside ${inDetails}, closed ${closed}, 1960 row in main table ${inMain}`);
   } else {
     console.log(`check: ${label} OK`);
   }

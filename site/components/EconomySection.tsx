@@ -28,7 +28,7 @@ import { Th } from "./Th.tsx";
 
 const LABEL = "GDP per capita";
 
-export function EconomyTab({
+export function EconomySection({
   data,
   cabinets,
   cabinetYears,

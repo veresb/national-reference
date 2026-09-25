@@ -33,8 +33,9 @@ export function Note({ children }: { children: ReactNode }) {
   return <p className="mt-1.5 max-w-4xl text-xs leading-relaxed text-[var(--muted)]">{children}</p>;
 }
 
+/** A table's title within a page section (the section itself has the h2). */
 export function TableTitle({ children, first = false }: { children: ReactNode; first?: boolean }) {
-  return <h2 className={`mb-1 text-base font-bold${first ? "" : " mt-8"}`}>{children}</h2>;
+  return <h3 className={`mb-1 text-base font-bold${first ? "" : " mt-8"}`}>{children}</h3>;
 }
 
 export function Caption({ children }: { children: ReactNode }) {

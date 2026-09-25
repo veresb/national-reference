@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { DemographyTab } from "../../../components/DemographyTab.tsx";
-import { EconomyTab } from "../../../components/EconomyTab.tsx";
-import { LabourTab } from "../../../components/LabourTab.tsx";
-import { Tabs } from "../../../components/Tabs.tsx";
+import { DemographySection } from "../../../components/DemographySection.tsx";
+import { EconomySection } from "../../../components/EconomySection.tsx";
+import { LabourSection } from "../../../components/LabourSection.tsx";
 import { cabinetYears, cabinets, demographyData, gdpVsPeers, labourData, peerGroupsOf, vintages } from "../../../lib/data.ts";
 import { COUNTRY_NAMES, MARK, SOURCE_NAMES, fixed2, longDate, notesText } from "../../../lib/format.ts";
 
@@ -19,6 +18,29 @@ export const metadata: Metadata = {
 function ComingSoon() {
   return <p className="text-sm text-[var(--muted)]">Coming soon.</p>;
 }
+
+/**
+ * One page section. Everything is in the static HTML and reachable by the nav bar's
+ * anchor links (#economy, #labour, …) without any script. scroll-margin keeps the
+ * heading clear of the sticky nav bar when a link jumps to it.
+ */
+function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
+  return (
+    <section id={id} aria-labelledby={`${id}-heading`} className="mb-10 scroll-mt-14">
+      <h2 id={`${id}-heading`} className="mb-3 border-b-2 border-[var(--rule)] pb-1 text-xl font-bold">
+        {title}
+      </h2>
+      {children}
+    </section>
+  );
+}
+
+const SECTIONS = [
+  { id: "economy", title: "Economy" },
+  { id: "labour", title: "Labour" },
+  { id: "demography", title: "Demography" },
+  { id: "cabinets", title: "Cabinets" },
+] as const;
 
 export default function HungaryPage() {
   const cabs = cabinets();
@@ -68,7 +90,7 @@ export default function HungaryPage() {
 
   return (
     <div>
-      <div className="mb-5 rounded border border-[var(--rule)] bg-[var(--band)] px-4 py-3">
+      <div className="mb-3 rounded border border-[var(--rule)] bg-[var(--band)] px-4 py-3">
         <h1 className="mb-2 text-2xl font-bold">Hungary</h1>
         <dl className="grid grid-cols-[max-content_1fr] gap-x-4 gap-y-0.5 text-sm">
           {facts.map(([k, v]) => (
@@ -79,37 +101,36 @@ export default function HungaryPage() {
           ))}
         </dl>
       </div>
-      <Tabs
-        tabs={[
-          {
-            id: "economy",
-            label: "Economy",
-            content: <EconomyTab data={gdp} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />,
-          },
-          {
-            id: "labour",
-            label: "Labour",
-            content: (
-              <LabourTab data={labourData(COUNTRY, PEER_GROUP)} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />
-            ),
-          },
-          {
-            id: "demography",
-            label: "Demography",
-            content: (
-              <DemographyTab
-                data={demographyData(COUNTRY, PEER_GROUP)}
-                cabinets={cabs}
-                cabinetYears={years}
-                terms={gdp.growthByCabinet.records}
-                peerGroup={group}
-                country={COUNTRY}
-              />
-            ),
-          },
-          { id: "cabinets", label: "Cabinets", content: <ComingSoon /> },
-        ]}
-      />
+      <nav aria-label="Sections" className="sticky top-0 z-30 -mx-4 mb-5 border-b border-[var(--rule)] bg-[var(--bg)] px-4 py-2">
+        <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm font-semibold">
+          {SECTIONS.map((sec) => (
+            <li key={sec.id}>
+              <a href={`#${sec.id}`} className="text-[var(--accent)] hover:underline">
+                {sec.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+      <Section id="economy" title="Economy">
+        <EconomySection data={gdp} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />
+      </Section>
+      <Section id="labour" title="Labour">
+        <LabourSection data={labourData(COUNTRY, PEER_GROUP)} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />
+      </Section>
+      <Section id="demography" title="Demography">
+        <DemographySection
+          data={demographyData(COUNTRY, PEER_GROUP)}
+          cabinets={cabs}
+          cabinetYears={years}
+          terms={gdp.growthByCabinet.records}
+          peerGroup={group}
+          country={COUNTRY}
+        />
+      </Section>
+      <Section id="cabinets" title="Cabinets">
+        <ComingSoon />
+      </Section>
     </div>
   );
 }

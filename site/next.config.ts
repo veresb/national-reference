@@ -7,6 +7,9 @@ const here = dirname(fileURLToPath(import.meta.url));
 const config: NextConfig = {
   // Static export: every page is rendered at build time from data/processed; no server runtime.
   output: "export",
+  // Write each page as <route>/index.html (countries/hungary/index.html), so a plain static
+  // server resolves /countries/hungary/ to the page rather than to a directory.
+  trailingSlash: true,
   // The repo root, so pages can import the data layer's CSV parser and types from ../scripts/lib.
   turbopack: { root: join(here, "..") },
 };

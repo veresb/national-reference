@@ -9,8 +9,9 @@ commands at the repo root are unaffected.
 ```
 cd site
 npm install            # once
-npm run dev            # dev server at http://localhost:3000/countries/hungary
+npm run dev            # dev server at http://localhost:3000/countries/hungary/
 npm run build          # type-check, static export to site/out/, then the rendering checks
+npm run verify:browser # after a build: headless Chrome checks, JavaScript off and on
 ```
 
 Pages read `../data/processed` (and `../data/manual` for cabinet names and peer groups) at
@@ -19,10 +20,26 @@ build time through `lib/data.ts`. Files are located through the published index 
 values; it never computes a statistic. After changing data, re-run the data layer at the root
 (`npm run build` there must pass), then rebuild the site.
 
-`out/` is plain static HTML: serve it with any static file server, e.g.
-`python3 -m http.server -d out` and open `/countries/hungary.html`.
+`out/` is plain static HTML. Each page is written as `<route>/index.html`
+(`countries/hungary/index.html`), so any static file server serves it at
+`/countries/hungary/`, e.g. `python3 -m http.server -d out`. Opened directly from disk
+(`file://`), the page's text and tables are all there, but its stylesheet and scripts do not
+load: their paths are absolute from the site root (`/_next/...`). Serve it instead.
+
+**No content depends on JavaScript.** The country page stacks its sections (Economy, Labour,
+Demography, Cabinets) with a sticky navigation bar of plain anchor links (`#economy`,
+`#labour`, …). Demography's rows before 1990 sit in a second table inside a closed `<details>`
+element. Column-header definitions are CSS tooltips.
 
 **Rendering checks** (`scripts/check-render.ts`, run by `npm run build`) read the exported HTML
-for `/countries/hungary` and assert values already validated in the data layer (18 checks: Economy, Labour and Demography tabs, plus the Demography earlier-years rows). Cells are
-located by `data-year`, `data-cabinet` and `data-cell` attributes. They check rendering, not
-computation.
+(`out/countries/hungary/index.html`) and assert values already validated in the data layer
+(18 checks: Economy, Labour and Demography sections, plus that the 1960 row is inside the closed
+earlier-years `<details>`). Cells are located by `data-year`, `data-cabinet` and `data-cell`
+attributes. They check rendering, not computation.
+
+**Browser checks** (`scripts/check-browser.ts`, `npm run verify:browser`, not part of the build
+because they need Google Chrome; set `CHROME_PATH` if it is not in the default macOS location)
+serve `out/` over a local static server and load the page in headless Chrome with JavaScript
+disabled and then enabled. Each run checks that the four section headings and a value from each
+section are visible, that each nav link (a real mouse click) brings its heading into view below
+the sticky bar, that the earlier-years `<details>` opens, and that no request fails.

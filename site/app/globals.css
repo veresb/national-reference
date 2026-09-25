@@ -80,8 +80,3 @@ body {
 .neg { color: var(--neg); }
 .na, .mark { color: var(--muted); }
 .unq { font-style: italic; }
-
-/* Rows before a tab's default start year, until "Show earlier years" is pressed. */
-.hide-early tr[data-early] {
-  display: none;
-}
