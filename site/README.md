@@ -33,8 +33,9 @@ element. Column-header definitions are CSS tooltips.
 
 **Rendering checks** (`scripts/check-render.ts`, run by `npm run build`) read the exported HTML
 (`out/countries/hungary/index.html`) and assert values already validated in the data layer
-(18 checks: Economy, Labour and Demography sections, plus that the 1960 row is inside the closed
-earlier-years `<details>`). Cells are located by `data-year`, `data-cabinet` and `data-cell`
+(28 checks: values in the Economy, Labour and Demography sections; in the Cabinets section,
+formation dates and citations, seat shares, party display names and the Gyurcsány II segment row
+with its minority label; and that the 1960 row is inside the closed earlier-years `<details>`). Cells are located by `data-year`, `data-cabinet` and `data-cell`
 attributes. They check rendering, not computation.
 
 **Browser checks** (`scripts/check-browser.ts`, `npm run verify:browser`, not part of the build

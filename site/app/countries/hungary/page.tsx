@@ -1,9 +1,20 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { CabinetsSection } from "../../../components/CabinetsSection.tsx";
 import { DemographySection } from "../../../components/DemographySection.tsx";
 import { EconomySection } from "../../../components/EconomySection.tsx";
 import { LabourSection } from "../../../components/LabourSection.tsx";
-import { cabinetYears, cabinets, demographyData, gdpVsPeers, labourData, peerGroupsOf, vintages } from "../../../lib/data.ts";
+import {
+  cabinetRegister,
+  cabinetYears,
+  cabinets,
+  demographyData,
+  gdpVsPeers,
+  labourData,
+  partyDisplayNames,
+  peerGroupsOf,
+  vintages,
+} from "../../../lib/data.ts";
 import { COUNTRY_NAMES, MARK, SOURCE_NAMES, fixed2, longDate, notesText } from "../../../lib/format.ts";
 
 const COUNTRY = "HUN";
@@ -14,10 +25,6 @@ export const metadata: Metadata = {
   description:
     "Hungary compared with the other Visegrád countries: economy, labour and demography, by year and by cabinet.",
 };
-
-function ComingSoon() {
-  return <p className="text-sm text-[var(--muted)]">Coming soon.</p>;
-}
 
 /**
  * One page section. Everything is in the static HTML and reachable by the nav bar's
@@ -49,6 +56,7 @@ export default function HungaryPage() {
   const group = groups.find((g) => g.key === PEER_GROUP);
   if (!group) throw new Error(`${COUNTRY} is not in peer group ${PEER_GROUP}`);
   const gdp = gdpVsPeers(COUNTRY, PEER_GROUP);
+  const register = cabinetRegister();
 
   const current = gdp.growthByCabinet.records.find((c) => c.end_date === null);
   const currentCabinet = current ? cabs.get(current.cabinet_key) : undefined;
@@ -129,7 +137,7 @@ export default function HungaryPage() {
         />
       </Section>
       <Section id="cabinets" title="Cabinets">
-        <ComingSoon />
+        <CabinetsSection register={register.records} cabinets={cabs} partyNames={partyDisplayNames()} asOf={register.as_of} />
       </Section>
     </div>
   );

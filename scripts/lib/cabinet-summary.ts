@@ -143,7 +143,7 @@ function dayBefore(iso: string): string {
 }
 
 /** One cabinet's term, shared by every summary kind. */
-interface CabinetTerm {
+export interface CabinetTerm {
   key: string;
   name: string;
   primeMinister: string;
@@ -157,7 +157,7 @@ interface CabinetTerm {
 }
 
 /** cabinets.csv in formation order, each joined with its days per year. */
-function cabinetTerms(cabinetsCsv: string, cabinetYears: CabinetYearsFile): CabinetTerm[] {
+export function cabinetTerms(cabinetsCsv: string, cabinetYears: CabinetYearsFile): CabinetTerm[] {
   const cabinets = parseCsv(cabinetsCsv).sort((a, b) => a["formation_date"]!.localeCompare(b["formation_date"]!));
   return cabinets.map((c, i) => {
     const key = c["cabinet_key"]!;

@@ -1,0 +1,16 @@
+cabinet_key,party_data,parlgov_cabinet_id,parlgov_cabinet_name,segment_start,segment_start_source,note
+HUN-1988-nemeth,none,,,,,"No party data: a pre-election transitional cabinet, formed 1988-11-24 before the 1990 elections. ParlGov's Hungarian cabinets start with Antall (1990), after the first free election, so it has no party composition for this cabinet."
+HUN-1990-antall,parlgov,369,Antall,1990-05-23,cabinets.csv,
+HUN-1993-boross,parlgov,13,Boross,1993-12-21,cabinets.csv,
+HUN-1994-horn,parlgov,488,Horn,1994-07-15,cabinets.csv,
+HUN-1998-orban-1,parlgov,827,Orban I,1998-07-08,cabinets.csv,ParlGov start_date 1998-07-06.
+HUN-2002-medgyessy,parlgov,302,Medgyessy,2002-05-27,cabinets.csv,
+HUN-2004-gyurcsany-1,parlgov,188,Gyurcsany I,2004-10-04,cabinets.csv,ParlGov start_date 2004-09-29.
+HUN-2006-gyurcsany-2,parlgov,325,Gyurcsany II,2006-06-09,cabinets.csv,
+HUN-2006-gyurcsany-2,parlgov,706,Gyurcsany III,2008-05-02,parlgov,"SZDSZ left the coalition; ParlGov starts a new cabinet on 2008-05-02, our rule does not (no new appointment of the ministers), so this is a second segment of Gyurcsány II."
+HUN-2009-bajnai,parlgov,162,Bajnai,2009-04-16,cabinets.csv,ParlGov start_date 2009-04-14.
+HUN-2010-orban-2,parlgov,846,Orban II,2010-05-29,cabinets.csv,
+HUN-2014-orban-3,parlgov,1104,Orban III,2014-06-06,cabinets.csv,ParlGov start_date 2014-05-10.
+HUN-2018-orban-4,parlgov,1531,Orban IV,2018-05-18,cabinets.csv,ParlGov start_date 2018-05-10.
+HUN-2022-orban-5,parlgov,1670,Orban V,2022-05-24,cabinets.csv,ParlGov start_date 2022-05-16.
+HUN-2026-magyar,manual,,,,,"Formed 2026-05-13, after the ParlGov data used here (development version, last modified 2025-09-20); parties in cabinet_parties_manual.csv."

@@ -1,0 +1,9 @@
+{
+  "source_url": "https://www.parlgov.org/data/parlgov-development_csv-utf-8/view_cabinet.csv",
+  "dataset": "ParlGov development version (parlgov.org download page)",
+  "retrieved": "2026-09-25",
+  "last_modified": "Sat, 20 Sep 2025 20:06:24 GMT",
+  "etag": "\"1b3637-68cf0940-8bb715bd7227e4c6;br\"",
+  "size": 1783351,
+  "sha256": "bd39f73335e8bc49c00d5000ab5a68e7a8c41ca0eb17d8c89ff6d05ba93e6063"
+}

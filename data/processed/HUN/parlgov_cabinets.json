@@ -1,0 +1,261 @@
+[
+  {
+    "cabinet_id": 369,
+    "cabinet_name": "Antall",
+    "start_date": "1990-05-23",
+    "parties": [
+      {
+        "party_name_short": "FKgP",
+        "party_name_english": "Independent Small Holders Party",
+        "seats": 44,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "KDNP",
+        "party_name_english": "Christian Democratic People's Party",
+        "seats": 21,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "MDF",
+        "party_name_english": "Hungarian Democratic Forum",
+        "seats": 164,
+        "election_seats_total": 386
+      }
+    ]
+  },
+  {
+    "cabinet_id": 13,
+    "cabinet_name": "Boross",
+    "start_date": "1993-12-21",
+    "parties": [
+      {
+        "party_name_short": "FKgP",
+        "party_name_english": "Independent Small Holders Party",
+        "seats": 44,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "KDNP",
+        "party_name_english": "Christian Democratic People's Party",
+        "seats": 21,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "MDF",
+        "party_name_english": "Hungarian Democratic Forum",
+        "seats": 164,
+        "election_seats_total": 386
+      }
+    ]
+  },
+  {
+    "cabinet_id": 488,
+    "cabinet_name": "Horn",
+    "start_date": "1994-07-15",
+    "parties": [
+      {
+        "party_name_short": "MSZP",
+        "party_name_english": "Hungarian Socialist Party",
+        "seats": 209,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "SzDSz",
+        "party_name_english": "Alliance of Free Democrats",
+        "seats": 69,
+        "election_seats_total": 386
+      }
+    ]
+  },
+  {
+    "cabinet_id": 827,
+    "cabinet_name": "Orban I",
+    "start_date": "1998-07-06",
+    "parties": [
+      {
+        "party_name_short": "FKgP",
+        "party_name_english": "Independent Small Holders Party",
+        "seats": 48,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "Fi-MPSz",
+        "party_name_english": "Fidesz -- Hungarian Civic Union",
+        "seats": 148,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "MDF",
+        "party_name_english": "Hungarian Democratic Forum",
+        "seats": 17,
+        "election_seats_total": 386
+      }
+    ]
+  },
+  {
+    "cabinet_id": 302,
+    "cabinet_name": "Medgyessy",
+    "start_date": "2002-05-27",
+    "parties": [
+      {
+        "party_name_short": "MSZP",
+        "party_name_english": "Hungarian Socialist Party",
+        "seats": 178,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "SzDSz",
+        "party_name_english": "Alliance of Free Democrats",
+        "seats": 20,
+        "election_seats_total": 386
+      }
+    ]
+  },
+  {
+    "cabinet_id": 188,
+    "cabinet_name": "Gyurcsany I",
+    "start_date": "2004-09-29",
+    "parties": [
+      {
+        "party_name_short": "MSZP",
+        "party_name_english": "Hungarian Socialist Party",
+        "seats": 178,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "SzDSz",
+        "party_name_english": "Alliance of Free Democrats",
+        "seats": 20,
+        "election_seats_total": 386
+      }
+    ]
+  },
+  {
+    "cabinet_id": 325,
+    "cabinet_name": "Gyurcsany II",
+    "start_date": "2006-06-09",
+    "parties": [
+      {
+        "party_name_short": "MSZP",
+        "party_name_english": "Hungarian Socialist Party",
+        "seats": 190,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "SzDSz",
+        "party_name_english": "Alliance of Free Democrats",
+        "seats": 20,
+        "election_seats_total": 386
+      }
+    ]
+  },
+  {
+    "cabinet_id": 706,
+    "cabinet_name": "Gyurcsany III",
+    "start_date": "2008-05-02",
+    "parties": [
+      {
+        "party_name_short": "MSZP",
+        "party_name_english": "Hungarian Socialist Party",
+        "seats": 190,
+        "election_seats_total": 386
+      }
+    ]
+  },
+  {
+    "cabinet_id": 162,
+    "cabinet_name": "Bajnai",
+    "start_date": "2009-04-14",
+    "parties": [
+      {
+        "party_name_short": "MSZP",
+        "party_name_english": "Hungarian Socialist Party",
+        "seats": 190,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "none",
+        "party_name_english": "no party affiliation",
+        "seats": 0,
+        "election_seats_total": 386
+      }
+    ]
+  },
+  {
+    "cabinet_id": 846,
+    "cabinet_name": "Orban II",
+    "start_date": "2010-05-29",
+    "parties": [
+      {
+        "party_name_short": "Fi-MPSz",
+        "party_name_english": "Fidesz -- Hungarian Civic Union",
+        "seats": 227,
+        "election_seats_total": 386
+      },
+      {
+        "party_name_short": "KDNP",
+        "party_name_english": "Christian Democratic People's Party",
+        "seats": 36,
+        "election_seats_total": 386
+      }
+    ]
+  },
+  {
+    "cabinet_id": 1104,
+    "cabinet_name": "Orban III",
+    "start_date": "2014-05-10",
+    "parties": [
+      {
+        "party_name_short": "Fi-MPSz",
+        "party_name_english": "Fidesz -- Hungarian Civic Union",
+        "seats": 117,
+        "election_seats_total": 199
+      },
+      {
+        "party_name_short": "KDNP",
+        "party_name_english": "Christian Democratic People's Party",
+        "seats": 16,
+        "election_seats_total": 199
+      }
+    ]
+  },
+  {
+    "cabinet_id": 1531,
+    "cabinet_name": "Orban IV",
+    "start_date": "2018-05-10",
+    "parties": [
+      {
+        "party_name_short": "Fi-MPSz",
+        "party_name_english": "Fidesz -- Hungarian Civic Union",
+        "seats": 117,
+        "election_seats_total": 199
+      },
+      {
+        "party_name_short": "KDNP",
+        "party_name_english": "Christian Democratic People's Party",
+        "seats": 16,
+        "election_seats_total": 199
+      }
+    ]
+  },
+  {
+    "cabinet_id": 1670,
+    "cabinet_name": "Orban V",
+    "start_date": "2022-05-16",
+    "parties": [
+      {
+        "party_name_short": "Fi+KDNP",
+        "party_name_english": "Fidesz -- Hungarian Civic Party / Christian Democratic People's Party",
+        "seats": 0,
+        "election_seats_total": 199
+      },
+      {
+        "party_name_short": "KDNP",
+        "party_name_english": "Christian Democratic People's Party",
+        "seats": 18,
+        "election_seats_total": 199
+      }
+    ]
+  }
+]

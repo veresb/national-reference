@@ -22,8 +22,7 @@ const SECTIONS = [
   { id: "economy", title: "Economy", value: { selector: '#economy-standard tr[data-year="2015"] [data-cell="std-gdp-pc"]', text: "31,486" } },
   { id: "labour", title: "Labour", value: { selector: '#labour-standard tr[data-year="2015"] [data-cell="ls-gross"]', text: "247,924" } },
   { id: "demography", title: "Demography", value: { selector: '#demography-standard tr[data-year="2015"] [data-cell="ds-tfr"]', text: "1.46" } },
-  // The Cabinets section has no statistics yet; its placeholder text is its content.
-  { id: "cabinets", title: "Cabinets", value: { selector: "#cabinets p", text: "Coming soon." } },
+  { id: "cabinets", title: "Cabinets", value: { selector: '#cabinets-register tr[data-cabinet="HUN-2026-magyar"] [data-cell="formed"]', text: "2026-05-13" } },
 ];
 
 if (!existsSync(CHROME)) {

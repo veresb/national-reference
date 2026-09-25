@@ -29,8 +29,10 @@ import {
   type GrowthVsPeers,
   type LevelVsPeers,
 } from "./lib/vs-peers.ts";
-import { PROCESSED_DIR, V4_COUNTRIES, recordKey, type ObservationRecord } from "./lib/records.ts";
+import { PROCESSED_DIR, RAW_DIR, V4_COUNTRIES, recordKey, type ObservationRecord } from "./lib/records.ts";
 import { readSourceNotes, sourceNoteKey } from "./lib/source-notes.ts";
+import { CABINET_REGISTER_FILE, parseManual, registerFromDisk } from "./lib/cabinet-parties.ts";
+import { parseCsv } from "./lib/csv.ts";
 
 const failures: string[] = [];
 
@@ -365,6 +367,57 @@ for (const stat of LEVEL_STATS) {
       console.log(`check: ${label}: sum ${sum} = ${span} (${spanLabel}, no gap) OK`);
     }
   }
+}
+
+// ---- cabinet register (Cabinets section) ---------------------------------------------
+
+const register = await registerFromDisk();
+await requireFresh(CABINET_REGISTER_FILE, register, "npm run compute:cabinet-register");
+
+// Every cabinet in cabinets.csv has party data from ParlGov, a manual party record, or an
+// explicit, documented "no party data" entry: nothing is silently unmapped.
+{
+  const keys = parseCsv(cabinetsCsv).map((r) => r["cabinet_key"]!);
+  const problems = keys.flatMap((k) => {
+    const r = register.records.find((x) => x.cabinet_key === k);
+    if (!r) return [`${k}: not in the register`];
+    if (r.party_data === "none") return r.no_party_data_reason ? [] : [`${k}: "none" without a reason`];
+    if (r.segments.length === 0 || r.segments.some((s) => s.parties.length === 0)) return [`${k}: ${r.party_data} without parties`];
+    return [];
+  });
+  const summary = ["parlgov", "manual", "none"]
+    .map((st) => `${st} ${register.records.filter((r) => r.party_data === st).length}`)
+    .join(", ");
+  if (problems.length > 0 || register.records.length !== keys.length) failures.push(`cabinet party data: ${problems.join("; ")} (${register.records.length} of ${keys.length})`);
+  else console.log(`check: every cabinet has party data or a documented reason (${summary}) OK`);
+}
+
+// Hand corrections regroup ParlGov's own figures: each corrected party's seats and seat
+// total must equal ParlGov's row for that party in that cabinet in the raw file (whether
+// or not ParlGov marks it as governing).
+{
+  const raw = parseCsv(await readFile(join(RAW_DIR, "parlgov", "view_cabinet.csv"), "utf-8"));
+  const corrections = parseManual(await readFile(join(MANUAL_DIR, "cabinet_parties_manual.csv"), "utf-8")).filter((c) => c.kind === "correction");
+  const problems = corrections.flatMap((c) => {
+    const row = raw.find((r) => r["cabinet_id"] === String(c.parlgov_cabinet_id) && r["party_name_short"] === c.party_name_short);
+    if (!row) return [`${c.cabinet_key} ${c.party_name_short}: no ParlGov row in cabinet ${c.parlgov_cabinet_id}`];
+    return Number(row["seats"]) === c.seats && Number(row["election_seats_total"]) === c.election_seats_total
+      ? []
+      : [`${c.cabinet_key} ${c.party_name_short}: ${c.seats}/${c.election_seats_total}, ParlGov ${row["seats"]}/${row["election_seats_total"]}`];
+  });
+  if (problems.length > 0) failures.push(`cabinet party corrections: ${problems.join("; ")}`);
+  else console.log(`check: all ${corrections.length} hand-corrected party seats equal ParlGov's own figures OK`);
+}
+
+// Days in the register (shown in the Cabinets section) equal the total days in
+// cabinet_years.json for every cabinet.
+{
+  const mismatches = register.records.flatMap((r) => {
+    const days = cabinetYears.records.filter((y) => y.cabinet_key === r.cabinet_key).reduce((s, y) => s + y.days, 0);
+    return days === r.days_total ? [] : [`${r.cabinet_key}: register ${r.days_total}, cabinet_years ${days}`];
+  });
+  if (mismatches.length > 0) failures.push(`cabinet register days: ${mismatches.join("; ")}`);
+  else console.log(`check: register days equal cabinet_years.json totals for all ${register.records.length} cabinets OK`);
 }
 
 // ---- ingested data: source footnotes ---------------------------------------------

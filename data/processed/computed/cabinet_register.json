@@ -1,0 +1,503 @@
+{
+  "as_of": "2026-09-23",
+  "records": [
+    {
+      "cabinet_key": "HUN-1988-nemeth",
+      "prime_minister": "Németh Miklós",
+      "formation_date": "1988-11-24",
+      "end_date": "1990-05-22",
+      "days_total": 142,
+      "formation_tier": "derived",
+      "citation": "Hungarian Wikipedia, Németh-kormány (revision 28660153), inferred",
+      "citation_detail": "Most common start of office among the ministers listed (17/26); an inference, not a stated date.",
+      "party_data": "none",
+      "no_party_data_reason": "No party data: a pre-election transitional cabinet, formed 1988-11-24 before the 1990 elections. ParlGov's Hungarian cabinets start with Antall (1990), after the first free election, so it has no party composition for this cabinet.",
+      "segments": []
+    },
+    {
+      "cabinet_key": "HUN-1990-antall",
+      "prime_minister": "Antall József",
+      "formation_date": "1990-05-23",
+      "end_date": "1993-12-20",
+      "days_total": 1308,
+      "formation_tier": "derived",
+      "citation": "Hungarian Wikipedia, Antall-kormány (revision 28295895), inferred",
+      "citation_detail": "Most common start of office among the ministers listed (16/35); an inference, not a stated date.",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "1990-05-23",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 369,
+          "parlgov_cabinet_name": "Antall",
+          "parties": [
+            {
+              "party_name_short": "MDF",
+              "party_name_english": "Hungarian Democratic Forum",
+              "seats": 164
+            },
+            {
+              "party_name_short": "FKgP",
+              "party_name_english": "Independent Small Holders Party",
+              "seats": 44
+            },
+            {
+              "party_name_short": "KDNP",
+              "party_name_english": "Christian Democratic People's Party",
+              "seats": 21
+            }
+          ],
+          "election_seats_total": 386,
+          "coalition_seats": 229,
+          "seat_share_pct": 59.32642487046632,
+          "party_source": "ParlGov cabinet 369 (Antall)"
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-1993-boross",
+      "prime_minister": "Boross Péter",
+      "formation_date": "1993-12-21",
+      "end_date": "1994-07-14",
+      "days_total": 206,
+      "formation_tier": "derived",
+      "citation": "Hungarian Wikipedia, Boross-kormány (revision 29300879), inferred",
+      "citation_detail": "Most common start of office among the ministers listed (17/17); an inference, not a stated date.",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "1993-12-21",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 13,
+          "parlgov_cabinet_name": "Boross",
+          "parties": [
+            {
+              "party_name_short": "MDF",
+              "party_name_english": "Hungarian Democratic Forum",
+              "seats": 164
+            },
+            {
+              "party_name_short": "FKgP",
+              "party_name_english": "Independent Small Holders Party",
+              "seats": 44
+            },
+            {
+              "party_name_short": "KDNP",
+              "party_name_english": "Christian Democratic People's Party",
+              "seats": 21
+            }
+          ],
+          "election_seats_total": 386,
+          "coalition_seats": 229,
+          "seat_share_pct": 59.32642487046632,
+          "party_source": "ParlGov cabinet 13 (Boross)"
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-1994-horn",
+      "prime_minister": "Horn Gyula",
+      "formation_date": "1994-07-15",
+      "end_date": "1998-07-07",
+      "days_total": 1454,
+      "formation_tier": "stated",
+      "citation": "Hungarian Wikipedia, Horn-kormány (revision 28817270)",
+      "citation_detail": "\"A kormány 1994. július 15-én tette le a hivatali esküt\"",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "1994-07-15",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 488,
+          "parlgov_cabinet_name": "Horn",
+          "parties": [
+            {
+              "party_name_short": "MSZP",
+              "party_name_english": "Hungarian Socialist Party",
+              "seats": 209
+            },
+            {
+              "party_name_short": "SzDSz",
+              "party_name_english": "Alliance of Free Democrats",
+              "seats": 69
+            }
+          ],
+          "election_seats_total": 386,
+          "coalition_seats": 278,
+          "seat_share_pct": 72.02072538860104,
+          "party_source": "ParlGov cabinet 488 (Horn)"
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-1998-orban-1",
+      "prime_minister": "Orbán Viktor",
+      "formation_date": "1998-07-08",
+      "end_date": "2002-05-26",
+      "days_total": 1419,
+      "formation_tier": "official",
+      "citation": "Presidential Decision 91/1998. (VII. 8.) KE, Magyar Közlöny 1998/62",
+      "citation_detail": "91/1998. (VII. 8.) KE határozat: \"— 1998. július 8-i hatállyal —\"",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "1998-07-08",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 827,
+          "parlgov_cabinet_name": "Orban I",
+          "parties": [
+            {
+              "party_name_short": "Fi-MPSz",
+              "party_name_english": "Fidesz -- Hungarian Civic Union",
+              "seats": 148
+            },
+            {
+              "party_name_short": "FKgP",
+              "party_name_english": "Independent Small Holders Party",
+              "seats": 48
+            },
+            {
+              "party_name_short": "MDF",
+              "party_name_english": "Hungarian Democratic Forum",
+              "seats": 17
+            }
+          ],
+          "election_seats_total": 386,
+          "coalition_seats": 213,
+          "seat_share_pct": 55.181347150259064,
+          "party_source": "ParlGov cabinet 827 (Orban I)"
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-2002-medgyessy",
+      "prime_minister": "Medgyessy Péter",
+      "formation_date": "2002-05-27",
+      "end_date": "2004-10-03",
+      "days_total": 861,
+      "formation_tier": "official",
+      "citation": "Presidential Decision 65/2002. (V. 27.) KE, Magyar Közlöny 2002/74",
+      "citation_detail": "65/2002. (V. 27.) KE határozat: \"— 2002. május 27-i hatállyal —\"",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "2002-05-27",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 302,
+          "parlgov_cabinet_name": "Medgyessy",
+          "parties": [
+            {
+              "party_name_short": "MSZP",
+              "party_name_english": "Hungarian Socialist Party",
+              "seats": 178
+            },
+            {
+              "party_name_short": "SzDSz",
+              "party_name_english": "Alliance of Free Democrats",
+              "seats": 20
+            }
+          ],
+          "election_seats_total": 386,
+          "coalition_seats": 198,
+          "seat_share_pct": 51.29533678756477,
+          "party_source": "ParlGov cabinet 302 (Medgyessy)"
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-2004-gyurcsany-1",
+      "prime_minister": "Gyurcsány Ferenc",
+      "formation_date": "2004-10-04",
+      "end_date": "2006-06-08",
+      "days_total": 613,
+      "formation_tier": "official",
+      "citation": "Presidential Decision 122/2004. (X. 4.) KE, Magyar Közlöny 2004/140",
+      "citation_detail": "122/2004. (X. 4.) KE határozat: \"– 2004. október 4-i hatállyal –\"",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "2004-10-04",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 188,
+          "parlgov_cabinet_name": "Gyurcsany I",
+          "parties": [
+            {
+              "party_name_short": "MSZP",
+              "party_name_english": "Hungarian Socialist Party",
+              "seats": 178
+            },
+            {
+              "party_name_short": "SzDSz",
+              "party_name_english": "Alliance of Free Democrats",
+              "seats": 20
+            }
+          ],
+          "election_seats_total": 386,
+          "coalition_seats": 198,
+          "seat_share_pct": 51.29533678756477,
+          "party_source": "ParlGov cabinet 188 (Gyurcsany I)"
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-2006-gyurcsany-2",
+      "prime_minister": "Gyurcsány Ferenc",
+      "formation_date": "2006-06-09",
+      "end_date": "2009-04-15",
+      "days_total": 1042,
+      "formation_tier": "official",
+      "citation": "Presidential Decision 119/2006. (VI. 9.) KE, Magyar Közlöny 2006/70",
+      "citation_detail": "119/2006. (VI. 9.) KE határozat: \"kinevezem. Budapest, 2006. június 9.\"",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "2006-06-09",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 325,
+          "parlgov_cabinet_name": "Gyurcsany II",
+          "parties": [
+            {
+              "party_name_short": "MSZP",
+              "party_name_english": "Hungarian Socialist Party",
+              "seats": 190
+            },
+            {
+              "party_name_short": "SzDSz",
+              "party_name_english": "Alliance of Free Democrats",
+              "seats": 20
+            }
+          ],
+          "election_seats_total": 386,
+          "coalition_seats": 210,
+          "seat_share_pct": 54.40414507772021,
+          "party_source": "ParlGov cabinet 325 (Gyurcsany II)"
+        },
+        {
+          "start": "2008-05-02",
+          "start_source": "parlgov",
+          "parlgov_cabinet_id": 706,
+          "parlgov_cabinet_name": "Gyurcsany III",
+          "parties": [
+            {
+              "party_name_short": "MSZP",
+              "party_name_english": "Hungarian Socialist Party",
+              "seats": 190
+            }
+          ],
+          "election_seats_total": 386,
+          "coalition_seats": 190,
+          "seat_share_pct": 49.22279792746114,
+          "party_source": "ParlGov cabinet 706 (Gyurcsany III)"
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-2009-bajnai",
+      "prime_minister": "Bajnai Gordon",
+      "formation_date": "2009-04-16",
+      "end_date": "2010-05-28",
+      "days_total": 408,
+      "formation_tier": "official",
+      "citation": "Presidential Decision 51/2009. (IV. 16.) KE, Magyar Közlöny 2009/53",
+      "citation_detail": "51/2009. (IV. 16.) KE határozat: \"kinevezem. Budapest, 2009. április 16.\"",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "2009-04-16",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 162,
+          "parlgov_cabinet_name": "Bajnai",
+          "parties": [
+            {
+              "party_name_short": "MSZP",
+              "party_name_english": "Hungarian Socialist Party",
+              "seats": 190
+            },
+            {
+              "party_name_short": "none",
+              "party_name_english": "no party affiliation",
+              "seats": 0
+            }
+          ],
+          "election_seats_total": 386,
+          "coalition_seats": 190,
+          "seat_share_pct": 49.22279792746114,
+          "party_source": "ParlGov cabinet 162 (Bajnai)"
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-2010-orban-2",
+      "prime_minister": "Orbán Viktor",
+      "formation_date": "2010-05-29",
+      "end_date": "2014-06-05",
+      "days_total": 1469,
+      "formation_tier": "official",
+      "citation": "Presidential Decision 175/2010. (V. 29.) KE, Magyar Közlöny 2010/88",
+      "citation_detail": "175/2010. (V. 29.) KE határozat: \"kinevezem. Budapest, 2010. május 29.\"",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "2010-05-29",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 846,
+          "parlgov_cabinet_name": "Orban II",
+          "parties": [
+            {
+              "party_name_short": "Fi-MPSz",
+              "party_name_english": "Fidesz -- Hungarian Civic Union",
+              "seats": 227
+            },
+            {
+              "party_name_short": "KDNP",
+              "party_name_english": "Christian Democratic People's Party",
+              "seats": 36
+            }
+          ],
+          "election_seats_total": 386,
+          "coalition_seats": 263,
+          "seat_share_pct": 68.13471502590673,
+          "party_source": "ParlGov cabinet 846 (Orban II)"
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-2014-orban-3",
+      "prime_minister": "Orbán Viktor",
+      "formation_date": "2014-06-06",
+      "end_date": "2018-05-17",
+      "days_total": 1442,
+      "formation_tier": "official",
+      "citation": "Presidential Decision 214/2014. (VI. 6.) KE, Magyar Közlöny 2014/79",
+      "citation_detail": "214/2014. (VI. 6.) KE határozat: \"2014. június 6-ai hatállyal kinevezem.\"",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "2014-06-06",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 1104,
+          "parlgov_cabinet_name": "Orban III",
+          "parties": [
+            {
+              "party_name_short": "Fi-MPSz",
+              "party_name_english": "Fidesz -- Hungarian Civic Union",
+              "seats": 117
+            },
+            {
+              "party_name_short": "KDNP",
+              "party_name_english": "Christian Democratic People's Party",
+              "seats": 16
+            }
+          ],
+          "election_seats_total": 199,
+          "coalition_seats": 133,
+          "seat_share_pct": 66.83417085427136,
+          "party_source": "ParlGov cabinet 1104 (Orban III)"
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-2018-orban-4",
+      "prime_minister": "Orbán Viktor",
+      "formation_date": "2018-05-18",
+      "end_date": "2022-05-23",
+      "days_total": 1467,
+      "formation_tier": "official",
+      "citation": "Presidential Decision 194/2018. (V. 18.) KE, Magyar Közlöny 2018/69",
+      "citation_detail": "194/2018. (V. 18.) KE határozat: \"2018. május 18-ai hatállyal kinevezem.\"",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "2018-05-18",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 1531,
+          "parlgov_cabinet_name": "Orban IV",
+          "parties": [
+            {
+              "party_name_short": "Fi-MPSz",
+              "party_name_english": "Fidesz -- Hungarian Civic Union",
+              "seats": 117
+            },
+            {
+              "party_name_short": "KDNP",
+              "party_name_english": "Christian Democratic People's Party",
+              "seats": 16
+            }
+          ],
+          "election_seats_total": 199,
+          "coalition_seats": 133,
+          "seat_share_pct": 66.83417085427136,
+          "party_source": "ParlGov cabinet 1531 (Orban IV)"
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-2022-orban-5",
+      "prime_minister": "Orbán Viktor",
+      "formation_date": "2022-05-24",
+      "end_date": "2026-05-12",
+      "days_total": 1450,
+      "formation_tier": "official",
+      "citation": "Presidential Decision 186/2022. (V. 24.) KE, Magyar Közlöny 2022/86",
+      "citation_detail": "186/2022. (V. 24.) KE határozat: \"2022. május 24-ei hatállyal kinevezem.\"",
+      "party_data": "parlgov",
+      "segments": [
+        {
+          "start": "2022-05-24",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": 1670,
+          "parlgov_cabinet_name": "Orban V",
+          "parties": [
+            {
+              "party_name_short": "Fi-MPSz",
+              "party_name_english": "Fidesz -- Hungarian Civic Union",
+              "seats": 117
+            },
+            {
+              "party_name_short": "KDNP",
+              "party_name_english": "Christian Democratic People's Party",
+              "seats": 18
+            }
+          ],
+          "election_seats_total": 199,
+          "coalition_seats": 135,
+          "seat_share_pct": 67.8391959798995,
+          "party_source": "ParlGov cabinet 1670 (Orban V), corrected by hand: ParlGov view_cabinet.csv (data/raw/parlgov/view_cabinet.csv), cabinet 1670 (Orban V): Fi-MPSz (party_id 921) 117 of 199 seats, cabinet_party 0; KDNP (party_id 434) 18 seats, cabinet_party 1; Fi+KDNP (party_id 437) 0 seats, cabinet_party 1.",
+          "party_source_tier": "derived",
+          "correction_note": "ParlGov records the Fidesz–KDNP alliance with 0 seats and Fidesz's 117 seats on an entry marked not in government; seats regrouped from ParlGov's own figures."
+        }
+      ]
+    },
+    {
+      "cabinet_key": "HUN-2026-magyar",
+      "prime_minister": "Magyar Péter",
+      "formation_date": "2026-05-13",
+      "end_date": null,
+      "days_total": 134,
+      "formation_tier": "official",
+      "citation": "Presidential Decision 76/2026. (V. 12.) KE, Magyar Közlöny 2026/45",
+      "citation_detail": "76/2026. (V. 12.) KE határozat: \"2026. május 13-ai hatállyal kinevezem.\"",
+      "party_data": "manual",
+      "segments": [
+        {
+          "start": "2026-05-13",
+          "start_source": "cabinets.csv",
+          "parlgov_cabinet_id": null,
+          "parlgov_cabinet_name": null,
+          "parties": [
+            {
+              "party_name_short": "TISZA",
+              "party_name_english": "Respect and Freedom Party",
+              "seats": 141
+            }
+          ],
+          "election_seats_total": 199,
+          "coalition_seats": 141,
+          "seat_share_pct": 70.85427135678391,
+          "party_source": "Hungarian Wikipedia, Magyar-kormány (revision 29354547, saved as data/raw/wikipedia/Magyar-kormány.rev29354547.json), infobox: \"pártok\" lists TISZA as the governing party; \"Minősített többség\" (two-thirds majority) with 141 of 199 seats (Párt_infobox/Mandátumok|141|199).",
+          "party_source_tier": "stated"
+        }
+      ]
+    }
+  ]
+}

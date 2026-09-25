@@ -80,6 +80,40 @@ check(
   inner(cabinetRow("HUN-2010-orban-2", "demography-cabinets"), "span", "data-cell", "tfr-level-change"),
   "+8.72",
 );
+// Cabinets: formation dates and citations from the validated cabinets.csv.
+function checkText(label: string, fragment: string | undefined, expected: string, mode: "equals" | "contains"): void {
+  const actual = fragment === undefined ? undefined : text(fragment);
+  const ok = actual !== undefined && (mode === "equals" ? actual === expected : actual.includes(expected));
+  if (!ok) failures.push(`${label}: rendered ${JSON.stringify(actual)}, expected it to ${mode === "equals" ? "be" : "contain"} ${JSON.stringify(expected)}`);
+  else console.log(`check: rendered ${label} ${mode === "equals" ? "=" : "contains"} ${expected} OK`);
+}
+const register = (key: string) => cabinetRow(key, "cabinets-register");
+checkText("Cabinets Magyar formed", cell(register("HUN-2026-magyar"), "formed"), "2026-05-13", "equals");
+checkText("Cabinets Magyar citation", cell(register("HUN-2026-magyar"), "source"), "76/2026", "contains");
+checkText("Cabinets Orbán I formed", cell(register("HUN-1998-orban-1"), "formed"), "1998-07-08", "equals");
+checkText("Cabinets Orbán I citation", cell(register("HUN-1998-orban-1"), "source"), "91/1998", "contains");
+// Seat shares and party names: from ParlGov's figures (Orbán V regrouped by hand) and the saved
+// Magyar-kormány revision; arithmetic by the Strategist (135/199, 141/199).
+checkText("Cabinets Orbán V seat share", cell(register("HUN-2022-orban-5"), "seat-share"), "67.8%", "contains");
+checkText("Cabinets Orbán V parties", cell(register("HUN-2022-orban-5"), "parties"), "Fidesz–KDNP", "equals");
+checkText("Cabinets Magyar seat share", cell(register("HUN-2026-magyar"), "seat-share"), "70.9%", "contains");
+checkText("Cabinets Horn parties", cell(register("HUN-1994-horn"), "parties"), "MSZP–SZDSZ", "equals");
+{
+  const label = "Cabinets Gyurcsány II second segment seat share with minority label";
+  const segment = inner(table("cabinets-register"), "tr", "data-segment-of", "HUN-2006-gyurcsany-2") ?? "";
+  const share = cell(segment, "seat-share");
+  const shareText = share === undefined ? undefined : text(share);
+  const minority = share !== undefined && /data-cell="minority"[^>]*>\s*minority\s*</.test(share);
+  if (!shareText?.includes("49.2%") || !minority) failures.push(`${label}: rendered ${JSON.stringify(shareText)}, minority label ${minority}`);
+  else console.log(`check: rendered ${label} = ${JSON.stringify(shareText)} OK`);
+}
+{
+  const label = "Cabinets Gyurcsány II segment row";
+  const segment = inner(table("cabinets-register"), "tr", "data-segment-of", "HUN-2006-gyurcsany-2");
+  if (segment === undefined) failures.push(`${label}: missing`);
+  else console.log(`check: rendered ${label} exists ("${text(segment).slice(0, 60)}…") OK`);
+}
+
 // The 1960 row is in the exported HTML, inside the closed <details> element that holds the
 // earlier years (1960–1989), and not in the main table (rows from 1990).
 {

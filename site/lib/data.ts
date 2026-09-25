@@ -15,8 +15,18 @@ import type {
 } from "../../scripts/lib/cabinet-summary.ts";
 import type { ObservationRecord, SourceKey } from "../../scripts/lib/records.ts";
 import type { GrowthVsPeers, InheritedNotes, LevelVsPeers } from "../../scripts/lib/vs-peers.ts";
+import type { CabinetRegisterFile, RegisterEntry, RegisterSegment } from "../../scripts/lib/cabinet-parties.ts";
 
-export type { CabinetLevelSummary, CabinetSummary, GrowthVsPeers, InheritedNotes, LevelVsPeers, ObservationRecord };
+export type {
+  CabinetLevelSummary,
+  CabinetSummary,
+  GrowthVsPeers,
+  InheritedNotes,
+  LevelVsPeers,
+  ObservationRecord,
+  RegisterEntry,
+  RegisterSegment,
+};
 
 // `next build` runs in site/, one level below the repo root.
 const DATA_DIR = join(process.cwd(), "..", "data");
@@ -292,4 +302,19 @@ export function demographyData(country: string, peerGroup: string): DemographyDa
     fertilityVsPeers: tfr,
     lifeExpectancyVsPeers: le,
   };
+}
+
+/** The cabinet register (computed/cabinet_register.json): dates, days, citation and parties per cabinet. */
+export function cabinetRegister(): CabinetRegisterFile {
+  return readJson<CabinetRegisterFile>(join(COMPUTED_DIR, "cabinet_register.json"));
+}
+
+/**
+ * ParlGov short code -> the name shown to readers (data/manual/party_display_names.csv).
+ * Presentation only: processed and computed data keep ParlGov's codes. Codes not listed
+ * are shown as they are.
+ */
+export function partyDisplayNames(): Map<string, string> {
+  const rows = parseCsv(readFileSync(join(DATA_DIR, "manual", "party_display_names.csv"), "utf-8"));
+  return new Map(rows.map((r) => [r["party_name_short"]!, r["display_name"]!]));
 }

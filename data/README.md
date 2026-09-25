@@ -11,15 +11,21 @@ data/raw/          unmodified source payloads, exactly as downloaded
                    mun0191.html        the table's web page, kept for its "last updated" date
   magyarkozlony/    MK_<year>_<issue>.pdf  Magyar Közlöny issues cited by data/manual/cabinets.csv
   wikipedia/       <article>.rev<id>.json  hu.wikipedia API responses (wikitext) pinned to a revision
+  parlgov/         view_cabinet.csv    ParlGov cabinets and parties, all countries, unmodified
+                   view_cabinet.manifest.json  where it came from: URL, retrieval date, size, SHA-256
 data/manual/       hand-maintained, reviewed by hand; not produced by any script
   cabinets.csv                         Hungarian cabinets in office since 1990, with formation-date provenance
   peer_groups.csv                      peer group membership (V4)
   reconstructed.csv                    input values flagged as reconstructed
   derived_series.csv                   series the source computes from others (for note inheritance)
   source_notes.csv                     notes a source shows only on its web page, attached at ingest
+  parlgov_cabinet_map.csv              our cabinets -> ParlGov cabinets (party composition)
+  cabinet_parties_manual.csv           party records ParlGov lacks, and hand corrections to ParlGov
+  party_display_names.csv              ParlGov party codes -> names shown on the site
 data/processed/    normalised records
   <ISO3>/<source>.json                 worldbank.json and ameco.json for HUN, CZE, POL, SVK; ksh.json for HUN
   HUN/cabinet_years.json               days in office per cabinet per year (from data/manual/cabinets.csv)
+  HUN/parlgov_cabinets.json            Hungary's ParlGov cabinets and governing parties
   computed/growth_vs_peers.json        GDP per capita growth versus the peer-group average
   computed/growth_vs_peers.<indicator>.<series>.json  the same statistic for other indicators/series
   computed/growth_vs_peers.index.json  which file holds which (indicator, source, series); the default series
@@ -28,6 +34,7 @@ data/processed/    normalised records
   computed/cabinet_summary_vs_peers.json  provisional average vs V4 per Hungarian cabinet (GDP)
   computed/cabinet_summary_vs_peers.<indicator>.<series>.json  the same for the other growth statistics
   computed/cabinet_summary_level_vs_peers.<indicator>.<series>.json  entry and exit level index per cabinet
+  computed/cabinet_register.json       per cabinet: dates, days, formation citation, governing parties
 ```
 
 Regenerate with `npm run ingest` (or `npm run ingest:worldbank` / `ingest:ameco` / `ingest:ksh`).
@@ -342,6 +349,56 @@ a flag instead of excluding them.
 Czech and Slovak fertility and life expectancy before 1993 are deliberately not listed; see
 [`level_vs_peers*.json`](#level_vs_peersjson-level-index-versus-the-peer-average) for why.
 
+### ParlGov (party composition of cabinets)
+
+`npm run ingest:parlgov` downloads `view_cabinet.csv` from ParlGov's download page
+(`https://www.parlgov.org/data/parlgov-development_csv-utf-8/view_cabinet.csv`, the
+continuously updated development version; stable releases are published separately on Harvard
+Dataverse). The raw file covers all countries and is saved unmodified, with a manifest (URL,
+dataset, retrieval date, `Last-Modified`, ETag, size, SHA-256). Processing keeps Hungary only
+and writes `processed/HUN/parlgov_cabinets.json`: per ParlGov cabinet, `cabinet_id`,
+`cabinet_name`, `start_date`, and per governing party (`cabinet_party` = 1)
+`party_name_short`, `party_name_english`, `seats` and `election_seats_total`. `left_right` is not
+read. The file used here was last modified 2025-09-20 and has 13 Hungarian cabinets, Antall
+(1990) to Orbán V (2022).
+
+ParlGov dates a cabinet from the prime minister's election, and it starts a new cabinet when
+the coalition changes. Our cabinets (`cabinets.csv`) start on the ministers' appointment and
+change only with a new appointment, so the two are matched by hand (next section).
+
+### `parlgov_cabinet_map.csv` and `cabinet_parties_manual.csv`: governing parties
+
+Hand-maintained. `parlgov_cabinet_map.csv` gives every cabinet in `cabinets.csv` exactly one
+`party_data` status:
+- `parlgov`: one row per ParlGov cabinet, with `parlgov_cabinet_id`, its name as ParlGov spells it
+  (checked against the extract), and the `segment_start` of that party composition. The first
+  segment starts on our formation date (`segment_start_source` = `cabinets.csv`). A later segment
+  starts on ParlGov's `start_date` (`parlgov`). Only Gyurcsány II has one: ParlGov's Gyurcsány III
+  from 2008-05-02, when the SZDSZ left the coalition, which under our rule is not a new cabinet.
+- `manual`: the parties are in `cabinet_parties_manual.csv`, with a source. Only Magyar (formed
+  2026-05-13, after the ParlGov data): TISZA, 141 of 199 seats, from the infobox of the Hungarian
+  Wikipedia article Magyar-kormány (revision 29354547; `source_tier` stated).
+- `none`: no party data, with a `note` saying why. Only Németh: a pre-election transitional
+  cabinet formed in 1988, before ParlGov's Hungarian coverage starts in 1990.
+
+`cabinet_parties_manual.csv` rows have a `kind`. A `record` supplies the parties of a `manual`
+cabinet. A `correction` replaces ParlGov's party list for one mapped ParlGov cabinet
+(`parlgov_cabinet_id`), with a `note` saying why. The one correction is Orbán V (ParlGov 1670):
+ParlGov records the Fidesz–KDNP alliance (`Fi+KDNP`) as governing with 0 seats, and Fidesz's
+117 seats on an entry (`Fi-MPSz`) marked not in government. The correction regroups ParlGov's
+own figures as Fidesz 117 and KDNP 18 of 199 (`source_tier` derived). A build check requires
+every corrected party's seats and seat total to equal ParlGov's row for that party and cabinet in
+the raw file.
+
+`party_display_names.csv` maps ParlGov party codes to the names shown on the site: `Fi-MPSz` →
+Fidesz, `SzDSz` → SZDSZ, `FKgP` → FKGP, and `none` (ministers with no party affiliation) →
+non-party. Codes not listed are shown as they are. It is presentation only: processed and
+computed files keep ParlGov's codes.
+
+Every ParlGov Hungarian cabinet must be mapped exactly once, or the build fails. ParlGov start
+dates that differ from ours are noted in the map (Orbán I, Gyurcsány I, Bajnai, Orbán III, IV
+and V).
+
 ## Computed statistics (`data/processed/computed/`)
 
 ### `growth_vs_peers*.json`: growth versus the peer average
@@ -619,6 +676,30 @@ GDP per capita, Horn: `change` = −7.2194. Lag 0, fertility, Második Orbán: `
 (tolerance 0.0001 each). The Strategist computed both by hand as exit minus entry from the
 full-precision level-index values reported by an earlier run (GDP 1998 97.57249072472214 and
 1994 104.79191431680688; fertility 2013 99.7555012224939 and 2009 91.0344827586207).
+
+### `cabinet_register.json`: the Cabinets section
+
+Built by `npm run compute:cabinet-register` from `cabinets.csv`, `cabinet_years.json`, the
+ParlGov extract and the two files above. One record per cabinet: `prime_minister`,
+`formation_date`, `end_date` (`null` while in office), `days_total` (days since 1990-01-01, from
+`cabinet_years.json`), `formation_tier` and `citation` (official citations in their Hungarian
+form with an English gloss, e.g. "Presidential Decision 76/2026. (V. 12.) KE, Magyar Közlöny
+2026/45"), `citation_detail` (the quoted phrase), `party_data`, and `segments`. Each segment
+has its `start`, the governing `parties` (largest first by seats), `coalition_seats`,
+`election_seats_total` and `seat_share_pct`.
+
+The seat share is the governing parties' seats after the election preceding the cabinet, as a
+share of all seats; later changes in party strength are not reflected. It is left empty
+(`null`) when seats are unknown, or when a governing party other than ParlGov's `none` entry has
+0 seats (the seats cannot then be summed; `seat_share_note` says why, and the parties keep the
+source's order). With the Orbán V correction and Magyar's seats, no cabinet is affected now. A
+corrected segment carries `correction_note`, and hand-maintained parties carry
+`party_source_tier`.
+
+**Build checks.** The register must match a fresh computation. Every cabinet in `cabinets.csv`
+must have ParlGov parties, a manual party record, or a documented "no party data" entry. Hand
+corrections must equal ParlGov's own figures. Each cabinet's `days_total` must equal its total
+days in `cabinet_years.json`.
 
 ## Preview page
 
