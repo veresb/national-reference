@@ -1,0 +1,5038 @@
+[
+  {
+    "country": "CZE",
+    "year": 1960,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.2861901981731734,
+    "peer_avg": 0.248022446805108,
+    "diff_pp": 0.03816775136806544,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1961,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.5958285119589729,
+    "peer_avg": 0.12056134934801788,
+    "diff_pp": -0.7163898613069908,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1962,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.7154538446033418,
+    "peer_avg": -1.1080965278382588,
+    "diff_pp": 0.392642683234917,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1963,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.5948906411489981,
+    "peer_avg": -0.8420326095775569,
+    "diff_pp": 0.24714196842855873,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1964,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.6293301139702239,
+    "peer_avg": -0.9365390501136975,
+    "diff_pp": 0.30720893614347367,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1965,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.7715230386289161,
+    "peer_avg": -0.9112256135422409,
+    "diff_pp": 0.13970257491332472,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1966,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.883307674136344,
+    "peer_avg": -0.8704922995196599,
+    "diff_pp": -0.012815374616684139,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1967,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.8258483112432189,
+    "peer_avg": -0.9439837553545051,
+    "diff_pp": 0.11813544411128618,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1968,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.821255148412176,
+    "peer_avg": -0.7936213043403866,
+    "diff_pp": -0.02763384407178937,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1969,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.8217990457309495,
+    "peer_avg": -0.948442315180619,
+    "diff_pp": 0.12664326944966953,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1970,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.9487657372319594,
+    "peer_avg": -1.0466810035319631,
+    "diff_pp": 0.09791526630000369,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1971,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.2643786415028674,
+    "peer_avg": -0.5791055847980998,
+    "diff_pp": 0.31472694329523243,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1972,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.2791956570735512,
+    "peer_avg": -0.40652670081175674,
+    "diff_pp": 0.12733104373820553,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1973,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.26455650352449733,
+    "peer_avg": -0.6182343604916133,
+    "diff_pp": 0.35367785696711596,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1974,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.2922372710345009,
+    "peer_avg": -0.4744767652556318,
+    "diff_pp": 0.1822394942211309,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1975,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.3039184301623881,
+    "peer_avg": -0.6449770903898163,
+    "diff_pp": 0.3410586602274282,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1976,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.2693083574767733,
+    "peer_avg": -0.5727996892808688,
+    "diff_pp": 0.3034913318040955,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1977,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.19319204201926912,
+    "peer_avg": -0.6417773034680788,
+    "diff_pp": 0.4485852614488097,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1978,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.07762081557899564,
+    "peer_avg": -0.9105568012186117,
+    "diff_pp": 0.8329359856396161,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1979,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.0012630751351903322,
+    "peer_avg": -0.4145920106797109,
+    "diff_pp": 0.4133289355445206,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1980,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.16866920097478766,
+    "peer_avg": -1.3208908861745343,
+    "diff_pp": 1.489560087149322,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1981,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.03611443265731063,
+    "peer_avg": -1.0617593873051352,
+    "diff_pp": 1.0256449546478246,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1982,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.09869289118401028,
+    "peer_avg": -1.237989474658416,
+    "diff_pp": 1.1392965834744055,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1983,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.19091703720005393,
+    "peer_avg": -1.1603821059130246,
+    "diff_pp": 0.9694650687129707,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1984,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.14336587251395494,
+    "peer_avg": -1.080924761767813,
+    "diff_pp": 0.9375588892538581,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1985,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.11347456805658986,
+    "peer_avg": -1.1336602800798536,
+    "diff_pp": 1.0201857120232638,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1986,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.07454874080795172,
+    "peer_avg": -1.1069893162906592,
+    "diff_pp": 1.0324405754827075,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1987,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.14631810871184203,
+    "peer_avg": -1.2024820289262583,
+    "diff_pp": 1.0561639202144164,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1988,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.13123744842725585,
+    "peer_avg": -1.8135880275466096,
+    "diff_pp": 1.6823505791193538,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1989,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.2099204444947181,
+    "peer_avg": -1.4305904327042178,
+    "diff_pp": 1.2206699882094998,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1990,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.3415154129515535,
+    "peer_avg": -0.4857492406017289,
+    "diff_pp": 0.1442338276501754,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.5401326933743916,
+    "peer_avg": 0.07079340069301093,
+    "diff_pp": 0.4693392926813807,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.651024316698231,
+    "peer_avg": 0.10191516792242876,
+    "diff_pp": 0.5491091487758023,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.6967183953695382,
+    "peer_avg": 0.08164825763161455,
+    "diff_pp": 0.6150701377379236,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.6194364067385313,
+    "peer_avg": 0.11983681974785433,
+    "diff_pp": 0.49959958699067697,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.6254325327364402,
+    "peer_avg": 0.022204817705136905,
+    "diff_pp": 0.6032277150313032,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.6339163573589798,
+    "peer_avg": 0.09603128945685256,
+    "diff_pp": 0.5378850679021272,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.6467309082153555,
+    "peer_avg": 0.09335166073292339,
+    "diff_pp": 0.5533792474824322,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.6191732123947714,
+    "peer_avg": 0.09915869351559509,
+    "diff_pp": 0.5200145188791763,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.5800351229985629,
+    "peer_avg": -0.047239174096957,
+    "diff_pp": 0.6272742970955199,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.4310066159515548,
+    "peer_avg": 0.24777754055437243,
+    "diff_pp": 0.1832290753971824,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 2.1287893581086865,
+    "peer_avg": 0.1414427869931136,
+    "diff_pp": 1.987346571115573,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 2.558518673685259,
+    "peer_avg": -0.08689159259327965,
+    "diff_pp": 2.645410266278539,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 2.5502261232540953,
+    "peer_avg": 0.2505278340025215,
+    "diff_pp": 2.2996982892515736,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 2.552686297801699,
+    "peer_avg": 0.1826709968451091,
+    "diff_pp": 2.37001530095659,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 2.5660998650895253,
+    "peer_avg": 0.1581748457795795,
+    "diff_pp": 2.4079250193099457,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 2.564629713821937,
+    "peer_avg": 0.022252718102879904,
+    "diff_pp": 2.5423769957190574,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 2.7077838371511787,
+    "peer_avg": -0.029387737300550557,
+    "diff_pp": 2.7371715744517293,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 2.8708849052775536,
+    "peer_avg": 0.13641936620252068,
+    "diff_pp": 2.7344655390750328,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 2.994081924669014,
+    "peer_avg": 0.46882116517084477,
+    "diff_pp": 2.525260759498169,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 3.33450762381843,
+    "peer_avg": 1.2890566984819902,
+    "diff_pp": 2.04545092533644,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.6045025537133455,
+    "peer_avg": 0.31685293569922773,
+    "diff_pp": 1.2876496180141177,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.5087155716723346,
+    "peer_avg": 0.6079042319808796,
+    "diff_pp": -0.099188660308545,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.5161555645507364,
+    "peer_avg": 0.2262082734673531,
+    "diff_pp": 0.28994729108338335,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.598840114249915,
+    "peer_avg": 0.3698025438355261,
+    "diff_pp": 0.22903757041438894,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.47761917508711077,
+    "peer_avg": 0.6621644006649142,
+    "diff_pp": -0.18454522557780345,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.5172088100203551,
+    "peer_avg": 0.16652879399433534,
+    "diff_pp": 0.3506800160260198,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.5424544463802611,
+    "peer_avg": 0.7041673626569569,
+    "diff_pp": -0.16171291627669582,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.5502389103670317,
+    "peer_avg": 1.383003211014514,
+    "diff_pp": -0.8327643006474824,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.5203399216819545,
+    "peer_avg": 1.4394040599781548,
+    "diff_pp": -0.9190641382962003,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.405314783576301,
+    "peer_avg": 0.61574605457817,
+    "diff_pp": -0.21043127100186898,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series",
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.39130870154044844,
+    "peer_avg": 0.2253095289138772,
+    "diff_pp": 0.16599917262657124,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "CZE",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 30.8972408288589,
+    "peer_avg": 15.87285938827884,
+    "diff_pp": 15.024381440580061,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.3473806526152974,
+    "peer_avg": 1.9420953008785327,
+    "diff_pp": -3.28947595349383,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -7.901767881751428,
+    "peer_avg": -2.897706379761161,
+    "diff_pp": -5.004061501990266,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -10.280527130390636,
+    "peer_avg": -5.532095216341013,
+    "diff_pp": -4.748431914049624,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1960,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.11098298875185406,
+    "peer_avg": 0.38041350911345045,
+    "diff_pp": -0.4913964978653045,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1961,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.11737185177680241,
+    "peer_avg": -0.03892420404603899,
+    "diff_pp": -0.07844764773076343,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1962,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.1727492526706309,
+    "peer_avg": -1.2889980584824958,
+    "diff_pp": 1.116248805811865,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1963,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.08148337813432208,
+    "peer_avg": -1.0131683639157822,
+    "diff_pp": 0.9316849857814602,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1964,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.07302490603848778,
+    "peer_avg": -1.1219741194242763,
+    "diff_pp": 1.0489492133857885,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1965,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.052917169847855744,
+    "peer_avg": -1.1507609031359276,
+    "diff_pp": 1.097843733288072,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1966,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.07132574418245716,
+    "peer_avg": -1.1411529428376221,
+    "diff_pp": 1.069827198655165,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1967,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.04052227139272502,
+    "peer_avg": -1.2057591019713365,
+    "diff_pp": 1.1652368305786114,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1968,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.03159183351103739,
+    "peer_avg": -1.0568424093074327,
+    "diff_pp": 1.0252505757963952,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1969,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.03233410588866212,
+    "peer_avg": -1.2115972951280483,
+    "diff_pp": 1.1792631892393861,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1970,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.009286209688418645,
+    "peer_avg": -1.3598408460464768,
+    "diff_pp": 1.350554636358058,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1971,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.0014468238695458718,
+    "peer_avg": -0.666749524009207,
+    "diff_pp": 0.6653027001396611,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1972,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.0007693425458256483,
+    "peer_avg": -0.4993354723209986,
+    "diff_pp": 0.49856612977517295,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1973,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.14493788615953423,
+    "peer_avg": -0.658107232946601,
+    "diff_pp": 0.5131693467870668,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1974,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.012596958407133697,
+    "peer_avg": -0.57608817506951,
+    "diff_pp": 0.5886851334766438,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1975,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.0317820981402729,
+    "peer_avg": -0.7356892010638546,
+    "diff_pp": 0.7039071029235817,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1976,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.044533860216704406,
+    "peer_avg": -0.6477245217008917,
+    "diff_pp": 0.6031906614841873,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1977,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.005071360141607402,
+    "peer_avg": -0.7044841974272994,
+    "diff_pp": 0.699412837285692,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1978,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.027141303804593096,
+    "peer_avg": -0.9454775076798082,
+    "diff_pp": 0.9726188114844013,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1979,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.33902732322934126,
+    "peer_avg": -0.5280221434678881,
+    "diff_pp": 0.8670494666972294,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1980,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.6613572322301995,
+    "peer_avg": -0.7108820751062052,
+    "diff_pp": -0.9504751571239943,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1981,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.5747982981087858,
+    "peer_avg": -0.5488647654879768,
+    "diff_pp": -1.025933532620809,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1982,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.544154495781855,
+    "peer_avg": -0.7561689397924676,
+    "diff_pp": -0.7879855559893874,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1983,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.5011979554071144,
+    "peer_avg": -0.7236217998440045,
+    "diff_pp": -0.7775761555631099,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1984,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.5200464562792138,
+    "peer_avg": -0.6220312338460602,
+    "diff_pp": -0.8980152224331536,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1985,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.4921991042485603,
+    "peer_avg": -0.6740854346825301,
+    "diff_pp": -0.8181136695660302,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1986,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.5369833623126674,
+    "peer_avg": -0.6195111091224206,
+    "diff_pp": -0.9174722531902468,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1987,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.5241114430287144,
+    "peer_avg": -0.7432175841539675,
+    "diff_pp": -0.7808938588747468,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1988,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.514841664034505,
+    "peer_avg": -1.3523866223441932,
+    "diff_pp": -0.16245504169031189,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1989,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.6210127365559026,
+    "peer_avg": -0.9602263353504896,
+    "diff_pp": -0.660786401205413,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1990,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.6378465060881118,
+    "peer_avg": -1.1455365469482839,
+    "diff_pp": 2.7833830530363954,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.6265640966317696,
+    "peer_avg": -0.2913504003927817,
+    "diff_pp": 1.9179144970245514,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.5659625814215195,
+    "peer_avg": -0.20306425365200073,
+    "diff_pp": 1.76902683507352,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.5003587247645986,
+    "peer_avg": -0.1862318521667389,
+    "diff_pp": 1.6865905769313376,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.4655786251172853,
+    "peer_avg": -0.162210586378397,
+    "diff_pp": 1.6277892114956822,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.4451593165433323,
+    "peer_avg": -0.2510374435638271,
+    "diff_pp": 1.6961967601071595,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.4164157591939979,
+    "peer_avg": -0.16480184448815346,
+    "diff_pp": 1.5812176036821513,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.3785549098458518,
+    "peer_avg": -0.15058967314390873,
+    "diff_pp": 1.5291445829897605,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.3215708849206698,
+    "peer_avg": -0.1349738639930377,
+    "diff_pp": 1.4565447489137076,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.2521575028351566,
+    "peer_avg": -0.27127996737582155,
+    "diff_pp": 1.523437470210978,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.313685055025619,
+    "peer_avg": -0.046448605803648936,
+    "diff_pp": 1.3601336608292678,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.0194770571527514,
+    "peer_avg": 0.5112135539784253,
+    "diff_pp": 0.5082635031743261,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.27779396547243485,
+    "peer_avg": 0.6733499768109951,
+    "diff_pp": -0.3955560113385602,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.370149439975233,
+    "peer_avg": 0.6438867284288088,
+    "diff_pp": 0.7262627115464242,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.6460630923902753,
+    "peer_avg": 0.4848787319822503,
+    "diff_pp": 1.161184360408025,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.6778914381933694,
+    "peer_avg": 0.45424432141163146,
+    "diff_pp": 1.223647116781738,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.974905102284992,
+    "peer_avg": 0.218827588615195,
+    "diff_pp": 1.756077513669797,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.3621021939620794,
+    "peer_avg": 0.41917281042914917,
+    "diff_pp": 0.9429293835329302,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.61045001348849,
+    "peer_avg": 0.5565643301322085,
+    "diff_pp": 1.0538856833562815,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.7241946990067496,
+    "peer_avg": 0.8921169070582663,
+    "diff_pp": 0.8320777919484833,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.0591975638456033,
+    "peer_avg": 2.047493385139599,
+    "diff_pp": -0.9882958212939958,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.1864270852982638,
+    "peer_avg": 0.7895447585042551,
+    "diff_pp": -0.6031176732059913,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.540871189982785,
+    "peer_avg": 0.2638523592107295,
+    "diff_pp": 1.2770188307720554,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.5707638836415526,
+    "peer_avg": 0.20800550043708102,
+    "diff_pp": 0.3627583832044716,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.177764186409124,
+    "peer_avg": 0.17682785311578975,
+    "diff_pp": 1.000936333293334,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.4142015186131924,
+    "peer_avg": 0.34997028615622033,
+    "diff_pp": 1.064231232456972,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.006967388013326154,
+    "peer_avg": 0.33660926799667834,
+    "diff_pp": -0.3296418799833522,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 2.076745833862801,
+    "peer_avg": 0.192736900162777,
+    "diff_pp": 1.8840089337000239,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 3.5222135365908436,
+    "peer_avg": 0.3923450022732436,
+    "diff_pp": 3.1298685343176,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 3.5419931295297364,
+    "peer_avg": 0.43218632402889434,
+    "diff_pp": 3.109806805500842,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.9458742170323747,
+    "peer_avg": 0.4355595767594787,
+    "diff_pp": 0.510314640272896,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series",
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 2.1152677643243667,
+    "peer_avg": -0.3493434920140956,
+    "diff_pp": 2.464611256338462,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "CZE",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 4.341466484772517,
+    "peer_avg": 24.72478416964097,
+    "diff_pp": -20.38331768486845,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 5.130530204481023,
+    "peer_avg": -0.21720831815357403,
+    "diff_pp": 5.347738522634597,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.6966000544861386,
+    "peer_avg": -6.097162358507017,
+    "diff_pp": 7.793762412993155,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.716529333458763,
+    "peer_avg": -8.386761148651638,
+    "diff_pp": 6.670231815192875,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1960,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.21277134166400954,
+    "peer_avg": 0.414342960084169,
+    "diff_pp": -0.6271143017481785,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1961,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.6689360566012548,
+    "peer_avg": 0.14493053089544516,
+    "diff_pp": -0.8138665874966999,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1962,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.0235082567596547,
+    "peer_avg": -1.0054117237861544,
+    "diff_pp": -0.018096532973500334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1963,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.44835894764261525,
+    "peer_avg": -0.8908765074130178,
+    "diff_pp": 0.4425175597704026,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1964,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.7473799312447714,
+    "peer_avg": -0.8971891110221817,
+    "diff_pp": 0.14980917977741026,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1965,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.6887592443301707,
+    "peer_avg": -0.9388135449751559,
+    "diff_pp": 0.25005430064498524,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1966,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.5415864398219753,
+    "peer_avg": -0.9843993776244494,
+    "diff_pp": 0.4428129378024741,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1967,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.7965384855264558,
+    "peer_avg": -0.9537536972600927,
+    "diff_pp": 0.15721521173363695,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1968,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.36863685337403357,
+    "peer_avg": -0.9444940693531008,
+    "diff_pp": 0.5758572159790671,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1969,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.8216711779109815,
+    "peer_avg": -0.9484849377872752,
+    "diff_pp": 0.12681375987629362,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1970,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -2.0468523739985245,
+    "peer_avg": -0.6806521246097749,
+    "diff_pp": -1.3662002493887497,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1971,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.9689935485838913,
+    "peer_avg": -0.3442339491044251,
+    "diff_pp": -0.6247595994794661,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1972,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.45390122414776296,
+    "peer_avg": -0.3482915117870195,
+    "diff_pp": -0.10560971236074346,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1973,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.8794203350401113,
+    "peer_avg": -0.4132797499864087,
+    "diff_pp": -0.4661405850537026,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1974,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.5425652424089042,
+    "peer_avg": -0.39103410813083067,
+    "diff_pp": -0.15153113427807358,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1975,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.9215292258028536,
+    "peer_avg": -0.43910682517632776,
+    "diff_pp": -0.4824224006265258,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1976,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.7485090070816706,
+    "peer_avg": -0.4130661394125697,
+    "diff_pp": -0.33544286766910086,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1977,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.9656073025926049,
+    "peer_avg": -0.3843055499436336,
+    "diff_pp": -0.5813017526489712,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1978,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.7999405129613104,
+    "peer_avg": -0.3364502354245069,
+    "diff_pp": -1.4634902775368035,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1979,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.628758860593164,
+    "peer_avg": -0.20542674886038637,
+    "diff_pp": -0.4233321117327776,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1980,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.1924388917233442,
+    "peer_avg": -0.8671881886084903,
+    "diff_pp": -0.3252507031148538,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1981,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.45001771239631244,
+    "peer_avg": -0.9237916273921346,
+    "diff_pp": 0.47377391499582217,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1982,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.9654853878423529,
+    "peer_avg": -0.9490586424389683,
+    "diff_pp": -0.016426745403384624,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1983,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.7307267937095152,
+    "peer_avg": -0.9804455204098711,
+    "diff_pp": 0.2497187267003559,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1984,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.4986433227236819,
+    "peer_avg": -0.9624989450312377,
+    "diff_pp": 0.4638556223075558,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1985,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.7332155346429354,
+    "peer_avg": -0.9270799578844051,
+    "diff_pp": 0.19386442324146969,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1986,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.6012368766769457,
+    "peer_avg": -0.9314266043343279,
+    "diff_pp": 0.3301897276573822,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1987,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.8577562228143245,
+    "peer_avg": -0.9653359908920974,
+    "diff_pp": 0.10757976807777292,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1988,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -2.6879677178437342,
+    "peer_avg": -0.9613446044077835,
+    "diff_pp": -1.7266231134359509,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1989,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.2958382155787245,
+    "peer_avg": -1.0686178423428823,
+    "diff_pp": -0.2272203732358422,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1990,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.3208598028767817,
+    "peer_avg": -0.15930111062665278,
+    "diff_pp": -1.1615586922501289,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.44699369163357,
+    "peer_avg": 0.7331688623623315,
+    "diff_pp": -2.1801625539959013,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.2223284077614374,
+    "peer_avg": 0.7263660760756516,
+    "diff_pp": -1.948694483837089,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.26893430422516,
+    "peer_avg": 0.7368658241631806,
+    "diff_pp": -2.0058001283883407,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.0856803522497622,
+    "peer_avg": 0.6882090727439522,
+    "diff_pp": -1.7738894249937145,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.3729499351185355,
+    "peer_avg": 0.6883323069901288,
+    "diff_pp": -2.061282242108664,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.1741032928174622,
+    "peer_avg": 0.6987045061823332,
+    "diff_pp": -1.8728077989997953,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.1443826413996914,
+    "peer_avg": 0.6903895106046057,
+    "diff_pp": -1.8347721520042972,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.021868672404329,
+    "peer_avg": 0.6461726551152952,
+    "diff_pp": -1.6680413275196244,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.3718217339966396,
+    "peer_avg": 0.6033797782347772,
+    "diff_pp": -1.9752015122314168,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.4161414147903732,
+    "peer_avg": 0.5301602174683485,
+    "diff_pp": -0.9463016322587217,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.43526372411516856,
+    "peer_avg": 0.9961271477343988,
+    "diff_pp": -1.4313908718495674,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.430600137628823,
+    "peer_avg": 0.9094813445114144,
+    "diff_pp": -1.3400814821402374,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.49834352277751065,
+    "peer_avg": 1.2667177160130567,
+    "diff_pp": -1.7650612387905673,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.0008846525485082,
+    "peer_avg": 1.3671946469618448,
+    "diff_pp": -2.3680792995103532,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.098952206636134,
+    "peer_avg": 1.3798588696881326,
+    "diff_pp": -2.4788110763242663,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.8059704204372655,
+    "peer_avg": 1.479119429522614,
+    "diff_pp": -3.2850898499598795,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.344025376332352,
+    "peer_avg": 1.3212153338606263,
+    "diff_pp": -2.665240710192978,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.1091713610212979,
+    "peer_avg": 1.4631047883021377,
+    "diff_pp": -2.572276149323436,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.217107522323505,
+    "peer_avg": 1.5392176475016843,
+    "diff_pp": -1.7563251698251894,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 3.144432556662373,
+    "peer_avg": 1.3524150542006759,
+    "diff_pp": 1.7920175024616973,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.2072272852124706,
+    "peer_avg": 0.4492780251995194,
+    "diff_pp": 0.7579492600129512,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.12177127471589066,
+    "peer_avg": 0.7368856642996943,
+    "diff_pp": -0.6151143895838036,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.3260235567661113,
+    "peer_avg": 0.2895856093955615,
+    "diff_pp": 0.036437947370549784,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.14534985051326912,
+    "peer_avg": 0.5209659650810746,
+    "diff_pp": -0.3756161145678055,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.1023260633302245,
+    "peer_avg": 0.7872621045838764,
+    "diff_pp": -0.6849360412536518,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.14945975762446898,
+    "peer_avg": 0.38875164987594335,
+    "diff_pp": -0.5382114075004123,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.5670862060039459,
+    "peer_avg": 1.074014246785026,
+    "diff_pp": -1.6411004527889719,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.005872323056767984,
+    "peer_avg": 1.5683736221557807,
+    "diff_pp": -1.5742459452125486,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.20271048893764662,
+    "peer_avg": 1.5452805375595908,
+    "diff_pp": -1.3425700486219443,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.10448945333570318,
+    "peer_avg": 0.7160211646583692,
+    "diff_pp": -0.611531711322666,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series",
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.06086817486520782,
+    "peer_avg": 0.3354563711389574,
+    "diff_pp": -0.27458819627374953,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "CZE",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 26.281858583089033,
+    "peer_avg": 17.411320136868795,
+    "diff_pp": 8.870538446220237,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.21326150185869228,
+    "peer_avg": 1.5640555839596644,
+    "diff_pp": -1.7773170858183567,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -6.511679279485978,
+    "peer_avg": -3.3610692471829773,
+    "diff_pp": -3.150610032303001,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -9.084685404116366,
+    "peer_avg": -5.930709125099103,
+    "diff_pp": -3.1539762790172627,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1960,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.0678216708311876,
+    "peer_avg": -0.012521377414230058,
+    "diff_pp": 1.0803430482454177,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1961,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 1.1479919564221108,
+    "peer_avg": -0.46071214011234335,
+    "diff_pp": 1.6087040965344541,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1962,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -2.1280320740844907,
+    "peer_avg": -0.6372371180112092,
+    "diff_pp": -1.4907949560732816,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1963,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.9962555029557332,
+    "peer_avg": -0.3749109889753118,
+    "diff_pp": -1.6213445139804215,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1964,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.9892123130578336,
+    "peer_avg": -0.483244983751161,
+    "diff_pp": -1.5059673293066727,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1965,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.9920004264486961,
+    "peer_avg": -0.5043998176023142,
+    "diff_pp": -1.4876006088463818,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1966,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.998564714554547,
+    "peer_avg": -0.4987399527135922,
+    "diff_pp": -1.4998247618409548,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1967,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.9948905091443343,
+    "peer_avg": -0.5543030227207999,
+    "diff_pp": -1.4405874864235344,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1968,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.9806352261360887,
+    "peer_avg": -0.4071612784324157,
+    "diff_pp": -1.573473947703673,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1969,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.9913216617422138,
+    "peer_avg": -0.5586014431768644,
+    "diff_pp": -1.4327202185653494,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1970,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.0839044269089464,
+    "peer_avg": -1.0016347736396343,
+    "diff_pp": -0.08226965326931213,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1971,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.766876381940862,
+    "peer_avg": -0.41160633798543483,
+    "diff_pp": -0.3552700439554272,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1972,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.7649095357416816,
+    "peer_avg": -0.2446220745890466,
+    "diff_pp": -0.520287461152635,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1973,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.8303448602751945,
+    "peer_avg": -0.42963824157471425,
+    "diff_pp": -0.40070661870048024,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1974,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.8934620117651249,
+    "peer_avg": -0.27406851834542384,
+    "diff_pp": -0.619393493419701,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1975,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.9816199472263223,
+    "peer_avg": -0.41907658470183823,
+    "diff_pp": -0.562543362524484,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1976,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.9253562005442314,
+    "peer_avg": -0.35411707492504946,
+    "diff_pp": -0.571239125619182,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1977,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.9546532476700242,
+    "peer_avg": -0.38795690158449375,
+    "diff_pp": -0.5666963460855305,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1978,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.9588711944991182,
+    "peer_avg": -0.6168066749119043,
+    "diff_pp": -0.34206451958721384,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1979,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.95404449467531,
+    "peer_avg": -0.09699820416633768,
+    "diff_pp": -0.8570462905089724,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1980,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.1088765345700593,
+    "peer_avg": -0.8950423076595854,
+    "diff_pp": -0.21383422691047393,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1981,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.1604621514103073,
+    "peer_avg": -0.6869768143874696,
+    "diff_pp": -0.4734853370228377,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1982,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.2043285403510398,
+    "peer_avg": -0.8694442582694061,
+    "diff_pp": -0.3348842820816337,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1983,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.2492215686224448,
+    "peer_avg": -0.8076139287722279,
+    "diff_pp": -0.4416076398502169,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1984,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.2240845063005439,
+    "peer_avg": -0.7206852171722836,
+    "diff_pp": -0.5033992891282603,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1985,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.1755662013480652,
+    "peer_avg": -0.7796297356493618,
+    "diff_pp": -0.39593646569870344,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1986,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.1827477098823644,
+    "peer_avg": -0.7375896599325217,
+    "diff_pp": -0.44515804994984276,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1987,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.225578420935736,
+    "peer_avg": -0.8427285915182936,
+    "diff_pp": -0.3828498294174425,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1988,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.2379547007615896,
+    "peer_avg": -1.4446822767684984,
+    "diff_pp": 0.20672757600690872,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1989,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.3749203459780264,
+    "peer_avg": -1.0422571322097818,
+    "diff_pp": -0.3326632137682446,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1990,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.7742344250165167,
+    "peer_avg": -0.008176236580074455,
+    "diff_pp": -1.7660581884364424,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1991,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.03280979708083316,
+    "peer_avg": 0.2399010327908638,
+    "diff_pp": -0.20709123571003063,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1992,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.037888669892795795,
+    "peer_avg": 0.3315528301194377,
+    "diff_pp": -0.3694415000122335,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1993,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.013520352355404996,
+    "peer_avg": 0.30938093863632554,
+    "diff_pp": -0.29586058628092055,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1994,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.02038781362396006,
+    "peer_avg": 0.33311155986868474,
+    "diff_pp": -0.3534993734926448,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.005594928309386108,
+    "peer_avg": 0.23254730472041238,
+    "diff_pp": -0.23814223302979848,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.045781401994021996,
+    "peer_avg": 0.2920762745785051,
+    "diff_pp": -0.2462948725844831,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.045882713752609695,
+    "peer_avg": 0.29363439222050536,
+    "diff_pp": -0.24775167846789567,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.0022261319695554196,
+    "peer_avg": 0.306291808303704,
+    "diff_pp": -0.3085179402732594,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.022053291129387954,
+    "peer_avg": 0.1534569639456933,
+    "diff_pp": -0.17551025507508125,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.15421101857212843,
+    "peer_avg": 0.44285008539560017,
+    "diff_pp": -0.5970611039677286,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.159884972058242,
+    "peer_avg": 0.9043342303820898,
+    "diff_pp": -1.0642192024403319,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.10786860562345078,
+    "peer_avg": 0.8019041671762902,
+    "diff_pp": -0.909772772799741,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.12022241519015799,
+    "peer_avg": 1.1406773468172724,
+    "diff_pp": -1.2608997620074305,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.09716544930643972,
+    "peer_avg": 1.065954912547822,
+    "diff_pp": -1.1631203618542618,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.10441469421849696,
+    "peer_avg": 1.0483463655489205,
+    "diff_pp": -1.1527610597674174,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.10217652753908671,
+    "peer_avg": 0.9111881318898879,
+    "diff_pp": -1.0133646594289747,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.10624002953137913,
+    "peer_avg": 0.9086202182603019,
+    "diff_pp": -1.014860247791681,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.09202055385963018,
+    "peer_avg": 1.1240545192482483,
+    "diff_pp": -1.2160750731078784,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.10062368117071012,
+    "peer_avg": 1.5003897004507527,
+    "diff_pp": -1.601013381621463,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.33646002506200584,
+    "peer_avg": 2.5127125814421354,
+    "diff_pp": -2.8491726065041414,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.443095563413051,
+    "peer_avg": 0.9993856414080265,
+    "diff_pp": -1.4424812048210776,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.16107023124396333,
+    "peer_avg": 0.7237860121236701,
+    "diff_pp": -0.5627157808797068,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.21816262000560463,
+    "peer_avg": 0.47098100165280005,
+    "diff_pp": -0.6891436216584047,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -0.2137064054158149,
+    "peer_avg": 0.6406513837241027,
+    "diff_pp": -0.8543577891399176,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.46996562005132564,
+    "peer_avg": 0.6647155856768426,
+    "diff_pp": -0.194749965625517,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.6420787515941488,
+    "peer_avg": 0.12490548013640412,
+    "diff_pp": 0.5171732714577447,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.6028424601120158,
+    "peer_avg": 0.6840380247463719,
+    "diff_pp": -0.08119556463435607,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.6326684195094672,
+    "peer_avg": 1.3555267079670357,
+    "diff_pp": -0.7228582884575685,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.5735085614670818,
+    "peer_avg": 1.421681180049779,
+    "diff_pp": -0.8481726185826972,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.796874493366432,
+    "peer_avg": 0.485226151314793,
+    "diff_pp": 0.311648342051639,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series",
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -1.500207352447943,
+    "peer_avg": 0.855814880243341,
+    "diff_pp": -2.356022232691284,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "CZE",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 16.99525309697497,
+    "peer_avg": 20.506855298906817,
+    "diff_pp": -3.511602201931847,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": 0.9090172000132676,
+    "peer_avg": 1.1899626833356778,
+    "diff_pp": -0.2809454833224102,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -3.8780399142836433,
+    "peer_avg": -4.238949035583755,
+    "diff_pp": 0.3609091213001121,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "source_series": "SM.POP.NETM.PER1000",
+    "own_value": -5.795070911447911,
+    "peer_avg": -7.027247289321921,
+    "diff_pp": 1.2321763778740102,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-16"
+  }
+]

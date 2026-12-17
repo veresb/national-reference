@@ -4,6 +4,7 @@ import { CabinetsSection } from "../../../components/CabinetsSection.tsx";
 import { DemographySection } from "../../../components/DemographySection.tsx";
 import { EconomyExtras } from "../../../components/EconomyExtras.tsx";
 import { EconomySection } from "../../../components/EconomySection.tsx";
+import { EducationGovernanceSection } from "../../../components/EducationGovernanceSection.tsx";
 import { HealthSection } from "../../../components/HealthSection.tsx";
 import { LabourSection } from "../../../components/LabourSection.tsx";
 import { PublicFinanceSection } from "../../../components/PublicFinanceSection.tsx";
@@ -14,6 +15,7 @@ import {
   cabinets,
   demographyData,
   economyExtraData,
+  educationGovernanceData,
   gdpVsPeers,
   healthData,
   labourData,
@@ -31,7 +33,7 @@ const PEER_GROUP = "V4";
 export const metadata: Metadata = {
   title: "Hungary",
   description:
-    "Hungary compared with the other Visegrád countries: economy, labour, demography, health spending, public finance and living standards, by year and by cabinet.",
+    "Hungary compared with the other Visegrád countries: economy, labour, demography, health, public finance, living standards, education and governance, by year and by cabinet.",
 };
 
 /**
@@ -57,6 +59,7 @@ const SECTIONS = [
   { id: "health", title: "Health" },
   { id: "publicfinance", title: "Public finance" },
   { id: "living-standards", title: "Living standards" },
+  { id: "education-governance", title: "Education and governance" },
   { id: "cabinets", title: "Cabinets" },
 ] as const;
 
@@ -169,6 +172,15 @@ export default function HungaryPage() {
       <Section id="living-standards" title="Living standards">
         <LivingStandardsSection
           data={livingStandardsData(COUNTRY, PEER_GROUP)}
+          cabinets={cabs}
+          cabinetYears={years}
+          peerGroup={group}
+          country={COUNTRY}
+        />
+      </Section>
+      <Section id="education-governance" title="Education and governance">
+        <EducationGovernanceSection
+          data={educationGovernanceData(COUNTRY, PEER_GROUP)}
           cabinets={cabs}
           cabinetYears={years}
           peerGroup={group}

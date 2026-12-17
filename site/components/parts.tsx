@@ -217,7 +217,7 @@ export function GrowthAvgCell({
 }: {
   col: string;
   avg: number | null;
-  /** Plain colour instead of green/red; see Signed. */
+  /** Plain colour instead of green/red (no better or worse direction); see Signed. */
   neutral?: boolean;
   summary: Pick<CabinetSummary, "flags" | "qualified" | "days_covered" | "notes_inherited">;
   daysTotal: number;

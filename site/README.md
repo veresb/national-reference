@@ -27,13 +27,19 @@ values; it never computes a statistic (inflation and the exchange rate's change 
 load: their paths are absolute from the site root (`/_next/...`). Serve it instead.
 
 **No content depends on JavaScript.** The country page stacks its sections (Economy, Labour,
-Demography, Health, Public finance, Living standards, Cabinets) with a sticky navigation bar of plain anchor links (`#economy`,
-`#labour`, …). Demography's rows before 1990 sit in a second table inside a closed `<details>`
+Demography, Health, Public finance, Living standards, Education and governance, Cabinets) with a sticky navigation bar of plain anchor links (`#economy`,
+`#labour`, …, `#education-governance`). Demography's rows before 1990 sit in a second table inside a closed `<details>`
 element. Column-header definitions are CSS tooltips.
+
+**Colours.** Green and red mean above and below the peer average. They are used where higher is
+better (education spending, the six governance estimates, health and economic gaps as before) and
+are deliberately left off the net migration gaps: more net immigration than the peers is not better
+or worse in itself. Education spending as a share of GDP is read as "more is better" only as a
+simplification (it says nothing about outcomes or efficiency).
 
 **Rendering checks** (`scripts/check-render.ts`, run by `npm run build`) read the exported HTML
 (`out/countries/hungary/index.html`) and assert values already validated in the data layer
-(58 checks: values in the Economy (incl. investment, inflation, exchange rate), Labour, Demography, Health, Public finance and Living standards sections (incl. the Eurostat Labour rates), the sign colouring and the neutral-colouring convention; in the Cabinets section,
+(71 checks: values in the Economy (incl. investment, inflation, exchange rate), Labour, Demography (incl. net migration), Health, Public finance, Living standards and Education and governance sections (incl. the Eurostat Labour rates), that a year without a governance value shows "—", the sign colouring and the neutral-colouring convention; in the Cabinets section,
 formation dates and citations, seat shares, party display names and the Gyurcsány II segment row
 with its minority label; and that the 1960 row is inside the closed earlier-years `<details>`). Cells are located by `data-year`, `data-cabinet` and `data-cell`
 attributes. They check rendering, not computation.
@@ -41,7 +47,7 @@ attributes. They check rendering, not computation.
 **Browser checks** (`scripts/check-browser.ts`, `npm run verify:browser`, not part of the build
 because they need Google Chrome; set `CHROME_PATH` if it is not in the default macOS location)
 serve `out/` over a local static server and load the page in headless Chrome with JavaScript
-disabled and then enabled. Each run checks that the seven section headings and a value from each
+disabled and then enabled. Each run checks that the eight section headings and a value from each
 section are visible, that each nav link (a real mouse click) brings its heading into view below
 the sticky bar, that the earlier-years `<details>` opens, and that no request fails.
 

@@ -23,6 +23,7 @@ import {
 import {
   FOOTNOTE_EXTRACT_FILE,
   FOOTNOTE_MANIFEST_FILE,
+  FOOTNOTE_SERIES,
   WB_SERIES,
   parseFootnotes,
   toNote,
@@ -140,6 +141,40 @@ function normalise(
   return records;
 }
 
+/**
+ * Net migration per 1,000 population: SM.POP.NETM / SP.POP.TOTL x 1000 for the same
+ * country and year, so that countries of different size can be compared. A derived
+ * record (not published by the World Bank), made here so the statistics layer treats it
+ * like any other series. Both inputs must share one vintage; notes on either input are
+ * kept (net migration's own first), as they apply to the ratio.
+ */
+function netMigrationPer1000(country: string, records: ObservationRecord[]): ObservationRecord[] {
+  const pick = (indicator: IndicatorKey) =>
+    new Map(records.filter((r) => r.indicator === indicator).map((r) => [r.year, r]));
+  const netm = pick("net_migration");
+  const pop = pick("population");
+  const out: ObservationRecord[] = [];
+  for (const [year, m] of netm) {
+    const p = pop.get(year);
+    if (!p) continue; // no population that year: no ratio, never a guess
+    if (m.vintage !== p.vintage) throw new Error(`${country} ${year}: net migration (${m.vintage}) and population (${p.vintage}) have different vintages`);
+    const notes = [...(m.notes ?? []), ...(p.notes ?? [])];
+    out.push({
+      country,
+      indicator: "net_migration_per_1000",
+      year,
+      value: (m.value / p.value) * 1000,
+      source: "worldbank",
+      source_series: "SM.POP.NETM.PER1000",
+      unit: "per 1,000 population",
+      vintage: m.vintage,
+      forecast: false,
+      ...(notes.length > 0 ? { notes } : {}),
+    });
+  }
+  return out;
+}
+
 async function main(): Promise<void> {
   const countries = countriesFromArgs(process.argv.slice(2));
 
@@ -149,7 +184,7 @@ async function main(): Promise<void> {
   for (const c of countries) {
     if (!manifest.filter.countries.includes(c)) throw new Error(`Footnote extract does not cover ${c}; run npm run fetch:wdi-footnotes`);
   }
-  for (const { code } of SERIES) {
+  for (const code of FOOTNOTE_SERIES) {
     if (!manifest.filter.series.includes(code)) throw new Error(`Footnote extract does not cover ${code}; run npm run fetch:wdi-footnotes`);
   }
   const footnotes = parseFootnotes(await readFile(FOOTNOTE_EXTRACT_FILE, "utf-8"));
@@ -178,7 +213,8 @@ async function main(): Promise<void> {
   }
 
   for (const country of countries) {
-    const records = fetched.filter((f) => f.country === country).flatMap((f) => f.records);
+    const fetchedRecords = fetched.filter((f) => f.country === country).flatMap((f) => f.records);
+    const records = [...fetchedRecords, ...netMigrationPer1000(country, fetchedRecords)];
     const out = join(PROCESSED_DIR, country, "worldbank.json");
     await writeRecords(out, records);
     console.log(`Wrote ${records.length} records to ${out}\n${summarise(records)}`);

@@ -319,11 +319,17 @@ export interface DemographyData {
   lifeExpectancy: Map<number, ObservationRecord>;
   fertilityVsPeers: LevelStatData;
   lifeExpectancyVsPeers: LevelStatData;
+  /** Net migration, people (negative = net emigration), and per 1,000 population (derived at ingest). */
+  netMigration: Map<number, ObservationRecord>;
+  netMigrationPer1000: Map<number, ObservationRecord>;
+  /** Net migration per 1,000: own minus peers' mean, in persons per 1,000. */
+  netMigrationVsPeers: DiffStatData;
 }
 
 export function demographyData(country: string, peerGroup: string): DemographyData {
   const tfr = levelStat(country, peerGroup, "tfr");
   const le = levelStat(country, peerGroup, "life_expectancy");
+  const netMigrationVsPeers = diffStat(country, peerGroup, "net_migration_per_1000");
   return {
     population: onlySeries(country, "worldbank", "population"),
     // The same series the level statistics use, as named in their index.
@@ -331,6 +337,9 @@ export function demographyData(country: string, peerGroup: string): DemographyDa
     lifeExpectancy: rawSeries(country, le.source, "life_expectancy", le.series),
     fertilityVsPeers: tfr,
     lifeExpectancyVsPeers: le,
+    netMigration: rawSeries(country, "worldbank", "net_migration", "SM.POP.NETM"),
+    netMigrationPer1000: rawSeries(country, netMigrationVsPeers.source, "net_migration_per_1000", netMigrationVsPeers.series),
+    netMigrationVsPeers,
   };
 }
 
@@ -481,6 +490,42 @@ export function livingStandardsData(country: string, peerGroup: string): LivingS
     aicVsPeers,
     gini: eurostatRate(country, peerGroup, "gini"),
     arope: eurostatRate(country, peerGroup, "arope"),
+  };
+}
+
+/** The Worldwide Governance Indicators shown, in display order: indicator key and name. */
+export const WGI_INDICATORS = [
+  { indicator: "wgi_corruption", name: "Control of corruption", short: "Corruption", key: "cc" },
+  { indicator: "wgi_rule_of_law", name: "Rule of law", short: "Rule of law", key: "rl" },
+  { indicator: "wgi_gov_effectiveness", name: "Government effectiveness", short: "Gov. effectiveness", key: "ge" },
+  { indicator: "wgi_voice", name: "Voice and accountability", short: "Voice & accountability", key: "va" },
+  { indicator: "wgi_reg_quality", name: "Regulatory quality", short: "Regulatory quality", key: "rq" },
+  { indicator: "wgi_pol_stability", name: "Political stability", short: "Political stability", key: "ps" },
+] as const;
+
+export interface EducationGovernanceData {
+  /** Government expenditure on education, % of GDP: raw series and the gap vs peers (pp). */
+  educationGdp: Map<number, ObservationRecord>;
+  educationVsPeers: DiffStatData;
+  /** The six governance estimates, in WGI_INDICATORS order: raw series and the gap vs peers (index points). */
+  governance: { key: string; name: string; short: string; raw: Map<number, ObservationRecord>; vsPeers: DiffStatData }[];
+}
+
+export function educationGovernanceData(country: string, peerGroup: string): EducationGovernanceData {
+  const educationVsPeers = diffStat(country, peerGroup, "edu_exp_gdp");
+  return {
+    educationGdp: rawSeries(country, educationVsPeers.source, "edu_exp_gdp", educationVsPeers.series),
+    educationVsPeers,
+    governance: WGI_INDICATORS.map((w) => {
+      const vsPeers = diffStat(country, peerGroup, w.indicator);
+      return {
+        key: w.key,
+        name: w.name,
+        short: w.short,
+        raw: rawSeries(country, vsPeers.source, w.indicator, vsPeers.series),
+        vsPeers,
+      };
+    }),
   };
 }
 

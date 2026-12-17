@@ -31,7 +31,9 @@
       "SH.XPD.PVTD.CH.ZS",
       "SH.XPD.OOPC.CH.ZS",
       "SH.XPD.GHED.GE.ZS",
-      "SH.XPD.GHED.PP.CD"
+      "SH.XPD.GHED.PP.CD",
+      "SE.XPD.TOTL.GD.ZS",
+      "SM.POP.NETM"
     ],
     "rule": "header kept; every record whose CountryCode is in countries and SeriesCode is in series, copied byte for byte in original order"
   },

@@ -15,7 +15,7 @@ import { countriesFromArgs, writeFileAtomic } from "./lib/records.ts";
 import {
   FOOTNOTE_EXTRACT_FILE,
   FOOTNOTE_MANIFEST_FILE,
-  WB_SERIES,
+  FOOTNOTE_SERIES,
   WDI_BULK_URL,
   WDI_FOOTNOTE_ENTRY,
   type FootnoteManifest,
@@ -30,7 +30,7 @@ function today(): string {
 
 async function main(): Promise<void> {
   const countries = countriesFromArgs(process.argv.slice(2));
-  const series = WB_SERIES.map((s) => s.code);
+  const series = FOOTNOTE_SERIES;
 
   const entry = await readRemoteZipEntry(WDI_BULK_URL, WDI_FOOTNOTE_ENTRY);
   const text = entry.data.toString("utf-8");

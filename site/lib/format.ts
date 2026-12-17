@@ -92,6 +92,14 @@ export const INDICATOR_LABELS: Record<string, string> = {
   gdp_pc_pps_eu: "GDP per capita (PPS)",
   gini: "Gini coefficient",
   arope: "at-risk-of-poverty-or-social-exclusion rate",
+  edu_exp_gdp: "education spending (% of GDP)",
+  net_migration_per_1000: "net migration per 1,000 population",
+  wgi_corruption: "control of corruption",
+  wgi_rule_of_law: "rule of law",
+  wgi_gov_effectiveness: "government effectiveness",
+  wgi_voice: "voice and accountability",
+  wgi_reg_quality: "regulatory quality",
+  wgi_pol_stability: "political stability",
 };
 
 /** National currency codes, for the exchange rate columns. */

@@ -47,7 +47,16 @@ export type IndicatorKey =
   | "aic_pc_pps_eu"
   | "gdp_pc_pps_eu"
   | "gini"
-  | "arope";
+  | "arope"
+  | "edu_exp_gdp"
+  | "net_migration"
+  | "net_migration_per_1000"
+  | "wgi_corruption"
+  | "wgi_rule_of_law"
+  | "wgi_gov_effectiveness"
+  | "wgi_voice"
+  | "wgi_reg_quality"
+  | "wgi_pol_stability";
 
 /** Identifier of the providing body. */
 export type SourceKey = "worldbank" | "ameco" | "ksh" | "eurostat";
