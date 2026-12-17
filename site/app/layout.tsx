@@ -14,7 +14,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body className="font-sans antialiased">
         <header className="border-b border-[var(--rule)]">
           <div className="mx-auto max-w-6xl px-4 py-2 text-sm font-semibold">
-            <Link href="/" className="text-[var(--accent)] hover:underline">National Reference</Link>
+            <Link href="/" prefetch={false} className="text-[var(--accent)] hover:underline">National Reference</Link>
           </div>
         </header>
         <main className="mx-auto max-w-6xl px-4 py-5">{children}</main>
