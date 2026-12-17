@@ -79,7 +79,17 @@ export const INDICATOR_LABELS: Record<string, string> = {
   health_exp_oop_share: "out-of-pocket share of health spending",
   health_exp_gov_share_of_gge: "health share of government spending",
   health_exp_gov_pc_ppp: "government health spending per capita",
+  gg_net_lending_gdp: "government net lending/borrowing (% of GDP)",
+  gg_gross_debt_gdp: "government gross debt (% of GDP)",
+  gg_revenue_gdp: "government revenue (% of GDP)",
+  gg_expenditure_gdp: "government expenditure (% of GDP)",
+  gfcf_gdp: "investment rate (% of GDP)",
+  hicp_index: "HICP inflation",
+  eur_exchange_rate: "exchange rate against the euro",
 };
+
+/** National currency codes, for the exchange rate columns. */
+export const CURRENCY: Record<string, string> = { HUN: "HUF", CZE: "CZK", POL: "PLN" };
 
 export const MARK = { unqualified: "‡", reconstructed: "†", notes: "§" } as const;
 

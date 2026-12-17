@@ -48,5 +48,55 @@
     "series": "SH.XPD.GHED.GE.ZS",
     "default": true,
     "cabinet_summary_file": "cabinet_summary_diff_vs_peers.health_exp_gov_share_of_gge.SH.XPD.GHED.GE.ZS.json"
+  },
+  {
+    "file": "diff_vs_peers.gg_net_lending_gdp.UBLG.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "gg_net_lending_gdp",
+    "source": "ameco",
+    "series": "1.0.319.0.UBLG",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.gg_net_lending_gdp.UBLG.json"
+  },
+  {
+    "file": "diff_vs_peers.gg_gross_debt_gdp.UDGG.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "series": "1.0.319.0.UDGG",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.gg_gross_debt_gdp.UDGG.json"
+  },
+  {
+    "file": "diff_vs_peers.gg_revenue_gdp.URTG.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "series": "1.0.319.0.URTG",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.gg_revenue_gdp.URTG.json"
+  },
+  {
+    "file": "diff_vs_peers.gg_expenditure_gdp.UUTG.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "gg_expenditure_gdp",
+    "source": "ameco",
+    "series": "1.0.319.0.UUTG",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.gg_expenditure_gdp.UUTG.json"
+  },
+  {
+    "file": "diff_vs_peers.gfcf_gdp.UIGT_UVGD.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "gfcf_gdp",
+    "source": "ameco",
+    "series": "1.0.0.0.UIGT_UVGD",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.gfcf_gdp.UIGT_UVGD.json"
   }
 ]

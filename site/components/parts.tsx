@@ -25,8 +25,12 @@ export function Na({ title }: { title?: string }) {
   );
 }
 
-export function Signed({ n, format = signed }: { n: number; format?: (n: number) => string }) {
-  return <span className={sign(n)}>{format(n)}</span>;
+/**
+ * A signed number. Green/red by default (above/below the peers is good/bad); `neutral`
+ * for indicators where higher is not simply better (debt, spending, inflation, ...).
+ */
+export function Signed({ n, format = signed, neutral = false }: { n: number; format?: (n: number) => string; neutral?: boolean }) {
+  return <span className={neutral ? undefined : sign(n)}>{format(n)}</span>;
 }
 
 export function Note({ children }: { children: ReactNode }) {
@@ -209,9 +213,12 @@ export function GrowthAvgCell({
   daysTotal,
   label,
   extraTitle,
+  neutral = false,
 }: {
   col: string;
   avg: number | null;
+  /** Plain colour instead of green/red; see Signed. */
+  neutral?: boolean;
   summary: Pick<CabinetSummary, "flags" | "qualified" | "days_covered" | "notes_inherited">;
   daysTotal: number;
   label: string;
@@ -230,7 +237,7 @@ export function GrowthAvgCell({
     );
   return (
     <td className={`num${qualified ? "" : " unq"}`} title={title} data-cell={col}>
-      <Signed n={avg} />
+      <Signed n={avg} neutral={neutral} />
       {!qualified && <Mark kind="unqualified" />}
       {flags.includes("reconstructed") && <Mark kind="reconstructed" />}
       {notes && <Mark kind="notes" />}

@@ -1,0 +1,14 @@
+[
+  {
+    "file": "change.hicp_index.ZCPIH.json",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "series": "1.0.0.0.ZCPIH"
+  },
+  {
+    "file": "change.eur_exchange_rate.XNE.json",
+    "indicator": "eur_exchange_rate",
+    "source": "ameco",
+    "series": "1.0.99.0.XNE"
+  }
+]

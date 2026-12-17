@@ -1,7 +1,7 @@
 /**
  * Computes every statistic in PEER_STATS (growth versus peers, level index versus
  * peers and level difference versus peers; one file per statistic, indicator and
- * series) plus the three indexes naming
+ * series; plus own year-on-year changes without comparison) and the indexes naming
  * the default series. See data/README.md.
  *
  *   npm run compute:vs-peers
@@ -15,6 +15,10 @@ import {
   diffStatsIndex,
   growthStatsIndex,
   levelStatsIndex,
+  OWN_CHANGES,
+  OWN_CHANGES_INDEX_FILE,
+  ownChangesIndex,
+  ownChangeFromDisk,
 } from "./lib/vs-peers.ts";
 import { writeFileAtomic } from "./lib/records.ts";
 
@@ -33,6 +37,12 @@ async function main(): Promise<void> {
       console.log(`  skipped ${year}: ${reasons.join("; ")}`);
     }
   }
+  for (const spec of OWN_CHANGES) {
+    const results = await ownChangeFromDisk(spec);
+    await writeFileAtomic(spec.file, JSON.stringify(results, null, 2) + "\n");
+    console.log(`own change ${spec.indicator} ${spec.series}: ${results.length} records -> ${spec.file}`);
+  }
+  await writeFileAtomic(OWN_CHANGES_INDEX_FILE, JSON.stringify(ownChangesIndex(), null, 2) + "\n");
   await writeFileAtomic(GROWTH_STATS_INDEX_FILE, JSON.stringify(growthStatsIndex(), null, 2) + "\n");
   await writeFileAtomic(LEVEL_STATS_INDEX_FILE, JSON.stringify(levelStatsIndex(), null, 2) + "\n");
   await writeFileAtomic(DIFF_STATS_INDEX_FILE, JSON.stringify(diffStatsIndex(), null, 2) + "\n");

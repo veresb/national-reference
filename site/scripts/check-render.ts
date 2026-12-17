@@ -87,6 +87,33 @@ check("Health Advanced 2015 government gap", cell(yearRow("health-advanced", 201
 check("Health Advanced 2015 per capita vs V4", cell(yearRow("health-advanced", 2015), "ha-pc-idx"), "76.59");
 check("Health cabinet Bajnai government gap t", cell(cabinetRow("HUN-2009-bajnai", "health-cabinets"), "gov-t"), "\u22120.53");
 check("Health cabinet Bajnai government gap t+1", cell(cabinetRow("HUN-2009-bajnai", "health-cabinets"), "gov-t1"), "\u22120.45");
+// Public finance and the Economy additions: values validated in the data layer by a separate
+// Python script from the raw AMECO files (check-computed: HUN 2015 net lending gap +0.0113,
+// debt gap +28.3466, investment gap -1.0392, inflation diff +0.3192; Bajnai net lending +2.0922
+// / +0.7754, debt +37.6645, inflation +2.5603; HUF/EUR 2015 +0.4122 %).
+check("Public finance Standard 2015 net lending", cell(yearRow("publicfinance-standard", 2015), "ps-nl"), "\u22122.00");
+check("Public finance Standard 2015 gross debt", cell(yearRow("publicfinance-standard", 2015), "ps-debt"), "75.72");
+check("Public finance Advanced 2015 net lending gap", cell(yearRow("publicfinance-advanced", 2015), "pa-nl-diff"), "+0.01");
+check("Public finance Advanced 2015 debt gap", cell(yearRow("publicfinance-advanced", 2015), "pa-debt-diff"), "+28.35");
+check("Public finance cabinet Bajnai net lending gap t", cell(cabinetRow("HUN-2009-bajnai", "publicfinance-cabinets"), "nl-t"), "+2.09");
+check("Public finance cabinet Bajnai net lending gap t+1", cell(cabinetRow("HUN-2009-bajnai", "publicfinance-cabinets"), "nl-t1"), "+0.78");
+check("Public finance cabinet Bajnai debt gap t", cell(cabinetRow("HUN-2009-bajnai", "publicfinance-cabinets"), "debt-t"), "+37.66");
+check("Economy Standard 2015 investment rate", cell(yearRow("economy-extra-standard", 2015), "xs-inv"), "22.37");
+check("Economy Standard 2015 inflation", cell(yearRow("economy-extra-standard", 2015), "xs-infl"), "+0.07");
+check("Economy Standard 2015 HUF per EUR change", cell(yearRow("economy-extra-standard", 2015), "xs-fx-chg"), "+0.41");
+check("Economy Advanced 2015 investment gap", cell(yearRow("economy-extra-advanced", 2015), "xa-inv-diff"), "\u22121.04");
+check("Economy Advanced 2015 inflation diff", cell(yearRow("economy-extra-advanced", 2015), "xa-infl-diff"), "+0.32");
+check("Economy cabinet Bajnai investment gap t", cell(cabinetRow("HUN-2009-bajnai", "economy-extra-cabinets"), "inv-t"), "\u22121.45");
+check("Economy cabinet Bajnai inflation diff t+1", cell(cabinetRow("HUN-2009-bajnai", "economy-extra-cabinets"), "infl-t1"), "+2.24");
+// Sign colouring: only the net lending gap is green/red; debt gap and inflation are plain text.
+{
+  const nl = cell(yearRow("publicfinance-advanced", 2015), "pa-nl-diff") ?? "";
+  const debt = cell(yearRow("publicfinance-advanced", 2015), "pa-debt-diff") ?? "";
+  const infl = cell(yearRow("economy-extra-advanced", 2015), "xa-infl-diff") ?? "";
+  const ok = /class="pos"/.test(nl) && !/class="(pos|neg)"/.test(debt) && !/class="(pos|neg)"/.test(infl);
+  if (!ok) failures.push("sign colouring: net lending gap must be coloured, debt gap and inflation diff plain");
+  else console.log("check: net lending gap is coloured, debt gap and inflation diff are plain OK");
+}
 // Cabinets: formation dates and citations from the validated cabinets.csv.
 function checkText(label: string, fragment: string | undefined, expected: string, mode: "equals" | "contains"): void {
   const actual = fragment === undefined ? undefined : text(fragment);

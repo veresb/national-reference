@@ -25,5 +25,14 @@
     "series": "3.1.0.0.RWCDV",
     "default": false,
     "cabinet_summary_file": "cabinet_summary_vs_peers.real_compensation_per_employee.RWCDV.json"
+  },
+  {
+    "file": "growth_vs_peers.hicp_index.ZCPIH.json",
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "series": "1.0.0.0.ZCPIH",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_vs_peers.hicp_index.ZCPIH.json"
   }
 ]

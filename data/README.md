@@ -5,8 +5,9 @@ data/raw/          unmodified source payloads, exactly as downloaded
   worldbank/       <ISO3>_<series>.json  one World Bank v2 API response per country and series
                    WDIfootnote_extract.csv            FILTERED EXTRACT of WDIfootnote.csv (see below)
                    WDIfootnote_extract.manifest.json  where the extract came from and how it was filtered
-  ameco/           ameco7.zip          AMECO bulk archive, chapter 7 (contains AMECO7.TXT; all countries)
-                   AMECO7.TXT          extracted from ameco7.zip, byte-for-byte; refreshed with it
+  ameco/           ameco<N>.zip        AMECO bulk archive of chapter N (contains AMECO<N>.TXT; all countries):
+                                       N = 2, 3, 6, 7, 13, 16, 18
+                   AMECO<N>.TXT        extracted from ameco<N>.zip, byte-for-byte; refreshed with it
   ksh/             mun0191.csv         KSH STADAT table 20.1.1.63, CSV export (ISO-8859-2)
                    mun0191.html        the table's web page, kept for its "last updated" date
   magyarkozlony/    MK_<year>_<issue>.pdf  Magyar Közlöny issues cited by data/manual/cabinets.csv
@@ -36,6 +37,8 @@ data/processed/    normalised records
   computed/cabinet_summary_level_vs_peers.<indicator>.<series>.json  entry and exit level index per cabinet
   computed/diff_vs_peers.<indicator>.<series>.json  level gap versus the peer-group average, in pp (percentage indicators)
   computed/diff_vs_peers.index.json    the same index for the level-gap files
+  computed/change.<indicator>.<series>.json  a series' own year-on-year change, no comparison (inflation, exchange rate)
+  computed/change.index.json           which file holds which
   computed/cabinet_summary_diff_vs_peers.<indicator>.<series>.json  day-weighted average gap per cabinet
   computed/cabinet_register.json       per cabinet: dates, days, formation citation, governing parties
 ```
@@ -72,13 +75,13 @@ Each file is a JSON array of records sorted by indicator, source, source_series 
 | Field | Type | Meaning |
 |---|---|---|
 | `country` | string | ISO 3166-1 alpha-3 code, e.g. `HUN`. |
-| `indicator` | string | Our stable indicator key: `gdp_pc_ppp`, `gdp_ppp`, `population`, `tfr`, `life_expectancy`, `real_compensation_per_employee`, `gross_earnings_monthly`, `real_earnings_index_yoy`, `cpi_yoy`. |
+| `indicator` | string | Our stable indicator key: `gdp_pc_ppp`, `gdp_ppp`, `population`, `tfr`, `life_expectancy`, `real_compensation_per_employee`, `gross_earnings_monthly`, `real_earnings_index_yoy`, `cpi_yoy`, `health_exp_*` (see below), `gg_net_lending_gdp`, `gg_gross_debt_gdp`, `gg_revenue_gdp`, `gg_expenditure_gdp`, `gfcf_gdp`, `hicp_index`, `eur_exchange_rate`. |
 | `year` | integer | Calendar year of the observation. |
 | `value` | number | Value as published. Missing source values (null / `NA`) produce no record; there are no zero placeholders. |
 | `source` | string | Providing body: `worldbank`, `ameco`, `ksh`. |
 | `source_series` | string | The source's own series code, e.g. `NY.GDP.PCAP.PP.KD`, `HUN.3.1.0.0.RWCDC`. KSH publishes no per-column codes, so KSH records use the table identifier (`20.1.1.63`). |
 | `unit` | string | Human-readable unit. When the source's unit field is empty (World Bank), it comes from the trailing parenthetical of the series name, which is the only place the base year appears. A World Bank series whose name has no parenthetical (`SP.POP.TOTL`, "Population, total") has its unit stated in `WB_SERIES` instead (`people`); the ingest fails if a series has both. |
-| `vintage` | string | The source's own last-updated date (YYYY-MM-DD). World Bank: the response header's `lastupdated`. AMECO: the modification date of `AMECO7.TXT` inside the archive. KSH: the "Utolsó frissítés" (last updated) date stated on the table's web page. |
+| `vintage` | string | The source's own last-updated date (YYYY-MM-DD). World Bank: the response header's `lastupdated`. AMECO: the modification date of the chapter's `AMECO<N>.TXT` inside its archive (chapters are published on different days, so vintages differ between chapters). KSH: the "Utolsó frissítés" (last updated) date stated on the table's web page. |
 | `forecast` | boolean | `true` for projections rather than outturns. Only AMECO sets this; see below. |
 | `notes` | array, optional | Source footnotes on this observation. It is present only when there is at least one; records without footnotes have no `notes` field (never an empty array). Each entry is `{ "text": <the footnote verbatim>, "codes": [...] }`. World Bank notes come from its footnote file; KSH notes come from `data/manual/source_notes.csv` (see there); AMECO records carry none. |
 
@@ -164,15 +167,58 @@ country-years still match exactly.
 
 ### AMECO (European Commission, DG ECFIN)
 
-| Series | Indicator | Measures | Unit |
-|---|---|---|---|
-| `HUN.3.1.0.0.RWCDC` | `real_compensation_per_employee` | Real compensation per employee, total economy, deflated by the private consumption deflator | `National currency: 2020 = 100` (index) |
-| `HUN.3.1.0.0.RWCDV` | `real_compensation_per_employee` | Real compensation per employee, total economy, deflated by the GDP deflator | `National currency: 2020 = 100` (index) |
+One bulk archive per chapter (`https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco<N>.zip`),
+all countries. `npm run ingest:ameco` downloads each used chapter once (seven small requests);
+`npm run ingest:ameco -- --download=2,3,6,13,16,18` downloads only those chapters and reads the
+others (here chapter 7) from the raw files already on disk. The processed file is always written
+from all chapters.
 
-Compensation per employee includes employers' social contributions. It is a national-accounts
-measure, not survey-based gross or net earnings. RWCDC (consumption deflator) is closer to
-workers' purchasing power. RWCDV (GDP deflator) is closer to the real cost of labour to
-producers.
+| Series | Indicator | Measures | Unit | Chapter / vintage |
+|---|---|---|---|---|
+| `HUN.3.1.0.0.RWCDC` | `real_compensation_per_employee` | Real compensation per employee, total economy, deflated by the private consumption deflator | `National currency: 2020 = 100` (index) | 7 / 2026-06-02 |
+| `HUN.3.1.0.0.RWCDV` | `real_compensation_per_employee` | Real compensation per employee, total economy, deflated by the GDP deflator | `National currency: 2020 = 100` (index) | 7 / 2026-06-02 |
+| `HUN.1.0.319.0.UBLG` | `gg_net_lending_gdp` | General government net lending (+) / net borrowing (−), ESA 2010 | `Percentage of GDP at current prices (excessive deficit procedure)` | 16 / 2026-11-27 |
+| `HUN.1.0.319.0.UDGG` | `gg_gross_debt_gdp` | General government consolidated gross debt (Maastricht, ESA 2010 based), year-end | same | 18 / 2026-11-24 |
+| `HUN.1.0.319.0.URTG` | `gg_revenue_gdp` | Total revenue, general government, ESA 2010 | same | 16 / 2026-11-27 |
+| `HUN.1.0.319.0.UUTG` | `gg_expenditure_gdp` | Total expenditure, general government, ESA 2010 | same | 16 / 2026-11-27 |
+| `HUN.1.0.0.0.UIGT_UVGD` | `gfcf_gdp` | Gross fixed capital formation, total economy, as % of GDP (**derived**, see below) | `Percentage of GDP at current prices (derived: ...)` | 3 and 6 / 2026-11-24 |
+| `HUN.1.0.0.0.ZCPIH` | `hicp_index` | Harmonised index of consumer prices, all items, annual average | `2025 = 100` (index) | 2 / 2026-11-24 |
+| `HUN.1.0.99.0.XNE` | `eur_exchange_rate` | National currency units per euro, annual average | `Annual average, 1 ECU/EUR = ... units of national currency` | 13 / 2026-11-24 |
+
+Years: public finance 1995–2028 for all four; investment rate 1990–2028 (HU 1970, PL 1980);
+HICP from 1995 (HU, CZ), 1996 (PL), 1997 (SK); exchange rate from 1980 (HU, PL), 1990 (CZ), 1993
+(SK). Last actual year 2025; 2026 onward are Commission forecasts (see below).
+
+**Choices.** The "319" unit variant is the percentage of GDP at current prices; the same code
+exists in national currency and EUR variants. UBLG (ESA 2010) rather than UBLGE (excessive deficit
+procedure notification) for net lending, and UDGG rather than UDGGL (linked series): in the V4
+they are identical to the last digit in 1995–2025 (UBLG and UBLGE differ only in Slovakia's
+2026–2027 forecasts, by 0.0001). **HICP rather than the national CPI (ZCPIN):** the HICP has one
+definition across countries, so the V4 inflation rates are comparable, while ZCPIN follows each
+national statistical office's own basket; the cost is a shorter history (from 1995–1997, against
+1960–1991 for ZCPIN). The bulk files publish the HICP only as an index (rebased to 2025 = 100
+in this vintage, which does not affect rates), so inflation is computed from it (see
+`change.hicp_index.ZCPIH.json` and `growth_vs_peers.hicp_index.ZCPIH.json` below).
+
+**One derived series.** AMECO's bulk files carry no investment-to-GDP ratio, so the ingest
+computes `gfcf_gdp` as UIGT (gross fixed capital formation at current prices, total economy,
+chapter 3) / UVGD (GDP at current prices, chapter 6) × 100 for each country and year in which
+both exist, always in the same national currency unit (the ingest fails if the two units
+differ, so Slovakia's koruna-to-euro switch cancels). The record carries the later of the two
+chapters' vintages (both 2026-11-24 now). This is the only place an ingest computes a value.
+`source_series` is `<ISO3>.1.0.0.0.UIGT_UVGD`.
+
+**Exchange rate.** Units of national currency per euro: HUF 309.95, CZK 27.28 and PLN 4.18 in
+2015. Slovakia's series is 1 from 2009 (the euro) and, before that, in AMECO's "euro-koruna"
+units (1.038 in 2008, not koruna per euro), so it is not comparable with the others. The series
+is shown for Hungary only and has no peer statistic: different currencies make a gap or an
+index meaningless, and a growth difference of an exchange rate has no sensible reading. Its
+year-on-year change is published as an own-change file instead.
+
+**Data caveats.** Revenue and expenditure include EU transfers. A one-off item can move a
+single year (Hungary's 1995 net lending is −8.6 % of GDP). No V4 country or year is missing
+within the years above through 2025. HICP years before a country joined the EU are as AMECO
+publishes them; the source gives no per-value notes, so none are attached.
 
 **Not directly comparable to the KSH earnings series.** AMECO compensation includes employer
 social contributions, and KSH gross earnings do not. When the employer contribution rate
@@ -181,8 +227,9 @@ AMECO uses the private consumption deflator (RWCDC) or the GDP deflator (RWCDV),
 uses the consumer price index.
 
 **Forecasts:** AMECO publishes the current year onwards as Commission forecasts. A record is
-flagged `forecast: true` when `year >= year(vintage)`. With the 2026-06-02 vintage, 2026 and
-2027 are forecasts and 2025 is the last actual year.
+flagged `forecast: true` when `year >= year(vintage)`. With the 2026 vintages, 2026 and
+onward are forecasts (public finance and exchange rate to 2028, compensation to 2027) and 2025 is the last actual year.
+A build check requires that no computed statistic uses a year from 2026 onward.
 
 ### KSH (Hungarian Central Statistical Office), STADAT 20.1.1.63 "Reálkeresetek alakulása"
 
@@ -439,6 +486,7 @@ reconstructed flag and note inheritance.
 | `growth_vs_peers.json` | `gdp_pc_ppp` | `worldbank` | `NY.GDP.PCAP.PP.KD` | yes |
 | `growth_vs_peers.real_compensation_per_employee.RWCDC.json` | `real_compensation_per_employee` | `ameco` | `<ISO3>.3.1.0.0.RWCDC` (private consumption deflator) | yes |
 | `growth_vs_peers.real_compensation_per_employee.RWCDV.json` | `real_compensation_per_employee` | `ameco` | `<ISO3>.3.1.0.0.RWCDV` (GDP deflator) | no |
+| `growth_vs_peers.hicp_index.ZCPIH.json` | `hicp_index` | `ameco` | `<ISO3>.1.0.0.0.ZCPIH` (HICP): **inflation** vs peers, 1998–2025 | yes |
 
 `growth_vs_peers.index.json` lists the same table in machine-readable form. It includes
 `default`, marking the series to show first when an indicator has several (exactly one per
@@ -470,7 +518,8 @@ Values are stored at full precision. Rules:
 - A year is computed only if the country and **all** its peers have values for both the year
   and the year before. Otherwise it is skipped; no partial peer sets are used. The compute
   script prints the skipped years. GDP: 1990 for every country, since there is no 1989 value.
-  Real compensation (both series): 1991–1995, because Hungary's and Slovakia's AMECO series
+  HICP inflation: 1995–1997 (the Slovak HICP starts in 1997, so 1998 is the first year all
+  four have this and the year before). Real compensation (both series): 1991–1995, because Hungary's and Slovakia's AMECO series
   start in 1995 (Czechia 1993, Poland 1991). The first computed year is 1996.
 - A comparison fails if any member has no records for its named series.
 - Only actual values are used (`forecast: false`). AMECO's 2026–2027 forecasts are therefore
@@ -720,11 +769,36 @@ vintage, flags and notes inherited.
 | `diff_vs_peers.health_exp_oop_share.SH.XPD.OOPC.CH.ZS.json` | `health_exp_oop_share` | `SH.XPD.OOPC.CH.ZS` | 2000–2023 |
 | `diff_vs_peers.health_exp_gov_share_of_gge.SH.XPD.GHED.GE.ZS.json` | `health_exp_gov_share_of_gge` | `SH.XPD.GHED.GE.ZS` | 2000–2023 |
 
+| `diff_vs_peers.gg_net_lending_gdp.UBLG.json` | `gg_net_lending_gdp` (`ameco`) | `<ISO3>.1.0.319.0.UBLG` | 1995–2025 |
+| `diff_vs_peers.gg_gross_debt_gdp.UDGG.json` | `gg_gross_debt_gdp` (`ameco`) | `<ISO3>.1.0.319.0.UDGG` | 1995–2025 |
+| `diff_vs_peers.gg_revenue_gdp.URTG.json` | `gg_revenue_gdp` (`ameco`) | `<ISO3>.1.0.319.0.URTG` | 1995–2025 |
+| `diff_vs_peers.gg_expenditure_gdp.UUTG.json` | `gg_expenditure_gdp` (`ameco`) | `<ISO3>.1.0.319.0.UUTG` | 1995–2025 |
+| `diff_vs_peers.gfcf_gdp.UIGT_UVGD.json` | `gfcf_gdp` (`ameco`, derived) | `<ISO3>.1.0.0.0.UIGT_UVGD` | 1990–2025 |
+
+(In the AMECO files the series is the code with the country's prefix; file names carry the last
+part only.) No new statistic type was needed: public finance and the investment rate are
+percentages of GDP, which is exactly what `level_diff_pp` is for. **Sign reading:** a positive
+gap means Hungary's value is above the V4 mean. For net lending that is a smaller deficit; for
+debt, revenue, expenditure and investment it is simply a higher share, and whether that is good
+depends on the use. The site therefore colours only the net lending gap (green above, red
+below); the others are plain text.
+
 `diff_vs_peers.index.json` lists them with `type` (`level_diff_pp`), `default` and
 `cabinet_summary_file`. The government health spending per capita series is a level index
 (`level_vs_peers.health_exp_gov_pc_ppp.SH.XPD.GHED.PP.CD.json`, 2000–2023), since it is an
 amount, not a share. Record fields are those of the level index, with `diff_pp`
 (`own_value - peer_avg`, in pp) in place of `index`.
+
+### `change.*.json`: a series' own year-on-year change
+
+For a series shown with its own change and no peer comparison: `change.eur_exchange_rate.XNE.json`
+(units of national currency per euro) and `change.hicp_index.ZCPIH.json` (HICP inflation for
+every V4 country, so the site can show Hungary's inflation from 1996 although the peer
+statistic starts in 1998). One record per country and year, defined in `OWN_CHANGES`
+(`scripts/lib/vs-peers.ts`) and written by `npm run compute:vs-peers`: `value`, `previous`,
+`change_pct` = `(value / previous - 1) * 100`, `vintage`; actual values only, a year needs both
+it and the year before, one vintage. `change.index.json` lists them. A build check compares each
+with a fresh computation, and HUF per EUR 2014 308.680768 → 2015 309.953158 gives +0.4122 %.
 
 ### `cabinet_summary_diff_vs_peers*.json`: average gap per cabinet
 
@@ -746,6 +820,17 @@ are Németh, Antall, Boross, Horn and Magyar under both lags, plus Orbán V unde
 only gap year after 2022 is 2023). **Identity check:** for every V4 country-year, current ×
 (1 − private share) − government must lie between −0.001 and 0.02 pp of GDP (the external
 financing remainder; largest found 0.009, Poland 2013).
+
+**AMECO build checks.** Known values (tolerance 0.0001), computed by hand in a separate Python
+script that reads the raw `AMECO*.TXT` files, not the processed JSON, vintage 2026-11-24
+(chapter 16: 2026-11-27); Hungary, 2015, V4: net lending gap +0.0113 (HUN −2.00281, CZE
+−0.66574, POL −2.59453, SVK −2.78204), debt gap +28.3466 (75.72155 against a mean of
+47.37498), investment rate 22.37337 (7827.534 / 34985.945 × 100) and gap −1.0392, inflation 0.06819 % and
+diff +0.3192 pp. Bajnai cabinet (2009-04-16 to 2010-05-28, 260 and 148 days): net lending +2.0922
+(lag 0) and +0.7754 (lag 1), debt +37.6645 and +35.8126, investment −1.4490 and −3.0406,
+inflation diff +2.5603 and +2.2448. **Identity check:** net lending = revenue − expenditure
+within 0.01 pp for every V4 country-year (largest 0.0004, Slovakia 1997). Every new file and
+index must match a fresh computation.
 
 ### `cabinet_register.json`: the Cabinets section
 

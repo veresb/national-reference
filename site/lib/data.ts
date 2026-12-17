@@ -14,7 +14,7 @@ import type {
   CabinetYearsFile,
 } from "../../scripts/lib/cabinet-summary.ts";
 import type { ObservationRecord, SourceKey } from "../../scripts/lib/records.ts";
-import type { DiffVsPeers, GrowthVsPeers, InheritedNotes, LevelVsPeers } from "../../scripts/lib/vs-peers.ts";
+import type { DiffVsPeers, GrowthVsPeers, InheritedNotes, LevelVsPeers, OwnChangeRecord } from "../../scripts/lib/vs-peers.ts";
 import type { CabinetRegisterFile, RegisterEntry, RegisterSegment } from "../../scripts/lib/cabinet-parties.ts";
 
 export type {
@@ -25,6 +25,7 @@ export type {
   InheritedNotes,
   LevelVsPeers,
   ObservationRecord,
+  OwnChangeRecord,
   RegisterEntry,
   RegisterSegment,
 };
@@ -366,6 +367,72 @@ export function healthData(country: string, peerGroup: string): HealthData {
     oopShareVsPeers,
     govShareOfGgeVsPeers,
     govPerCapitaVsPeers,
+  };
+}
+
+export interface PublicFinanceData {
+  /** Raw AMECO series (the ones the statistics use), % of GDP, year -> record; actual values only. */
+  netLending: Map<number, ObservationRecord>;
+  debt: Map<number, ObservationRecord>;
+  revenue: Map<number, ObservationRecord>;
+  expenditure: Map<number, ObservationRecord>;
+  /** Level differences vs peers, in pp. */
+  netLendingVsPeers: DiffStatData;
+  debtVsPeers: DiffStatData;
+  revenueVsPeers: DiffStatData;
+  expenditureVsPeers: DiffStatData;
+}
+
+export function publicFinanceData(country: string, peerGroup: string): PublicFinanceData {
+  const diff = (indicator: string) => diffStat(country, peerGroup, indicator);
+  const raw = (d: DiffStatData) => rawSeries(country, d.source, d.indicator, `${country}.${d.series}`);
+  const netLendingVsPeers = diff("gg_net_lending_gdp");
+  const debtVsPeers = diff("gg_gross_debt_gdp");
+  const revenueVsPeers = diff("gg_revenue_gdp");
+  const expenditureVsPeers = diff("gg_expenditure_gdp");
+  return {
+    netLending: raw(netLendingVsPeers),
+    debt: raw(debtVsPeers),
+    revenue: raw(revenueVsPeers),
+    expenditure: raw(expenditureVsPeers),
+    netLendingVsPeers,
+    debtVsPeers,
+    revenueVsPeers,
+    expenditureVsPeers,
+  };
+}
+
+/** A country's own year-on-year change series (computed/change.*.json), year -> record. */
+export function ownChange(country: string, indicator: string): Map<number, OwnChangeRecord> {
+  const entries = readJson<{ file: string; indicator: string }[]>(join(COMPUTED_DIR, "change.index.json")).filter(
+    (e) => e.indicator === indicator,
+  );
+  if (entries.length !== 1) throw new Error(`change.index.json: expected one ${indicator}, found ${entries.length}`);
+  const rows = readJson<OwnChangeRecord[]>(join(COMPUTED_DIR, entries[0]!.file)).filter((r) => r.country === country);
+  return new Map(rows.map((r) => [r.year, r]));
+}
+
+export interface EconomyExtraData {
+  /** Gross fixed capital formation, % of GDP (derived by the AMECO ingest), actual values. */
+  investment: Map<number, ObservationRecord>;
+  investmentVsPeers: DiffStatData;
+  /** Inflation: HICP year-on-year change, own series; and its growth difference vs peers. */
+  inflation: Map<number, OwnChangeRecord>;
+  inflationVsPeers: GrowthStatData;
+  /** National currency per euro, annual average, and its year-on-year change. No peer statistic. */
+  exchangeRate: Map<number, ObservationRecord>;
+  exchangeChange: Map<number, OwnChangeRecord>;
+}
+
+export function economyExtraData(country: string, peerGroup: string): EconomyExtraData {
+  const investmentVsPeers = diffStat(country, peerGroup, "gfcf_gdp");
+  return {
+    investment: rawSeries(country, investmentVsPeers.source, "gfcf_gdp", `${country}.${investmentVsPeers.series}`),
+    investmentVsPeers,
+    inflation: ownChange(country, "hicp_index"),
+    inflationVsPeers: growthStat(country, peerGroup, "hicp_index"),
+    exchangeRate: onlySeries(country, "ameco", "eur_exchange_rate"),
+    exchangeChange: ownChange(country, "eur_exchange_rate"),
   };
 }
 

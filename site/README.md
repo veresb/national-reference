@@ -17,7 +17,7 @@ npm run verify:browser # after a build: headless Chrome checks, JavaScript off a
 Pages read `../data/processed` (and `../data/manual` for cabinet names and peer groups) at
 build time through `lib/data.ts`. Files are located through the published index files
 (`growth_vs_peers.index.json`, `level_vs_peers.index.json`). The site selects and formats
-values; it never computes a statistic. After changing data, re-run the data layer at the root
+values; it never computes a statistic (inflation and the exchange rate's change come from `change.*.json`). After changing data, re-run the data layer at the root
 (`npm run build` there must pass), then rebuild the site.
 
 `out/` is plain static HTML. Each page is written as `<route>/index.html`
@@ -27,13 +27,13 @@ values; it never computes a statistic. After changing data, re-run the data laye
 load: their paths are absolute from the site root (`/_next/...`). Serve it instead.
 
 **No content depends on JavaScript.** The country page stacks its sections (Economy, Labour,
-Demography, Health, Cabinets) with a sticky navigation bar of plain anchor links (`#economy`,
+Demography, Health, Public finance, Cabinets) with a sticky navigation bar of plain anchor links (`#economy`,
 `#labour`, …). Demography's rows before 1990 sit in a second table inside a closed `<details>`
 element. Column-header definitions are CSS tooltips.
 
 **Rendering checks** (`scripts/check-render.ts`, run by `npm run build`) read the exported HTML
 (`out/countries/hungary/index.html`) and assert values already validated in the data layer
-(33 checks: values in the Economy, Labour, Demography and Health sections; in the Cabinets section,
+(47 checks: values in the Economy (incl. investment, inflation, exchange rate), Labour, Demography, Health and Public finance sections, and the sign colouring; in the Cabinets section,
 formation dates and citations, seat shares, party display names and the Gyurcsány II segment row
 with its minority label; and that the 1960 row is inside the closed earlier-years `<details>`). Cells are located by `data-year`, `data-cabinet` and `data-cell`
 attributes. They check rendering, not computation.
@@ -41,6 +41,16 @@ attributes. They check rendering, not computation.
 **Browser checks** (`scripts/check-browser.ts`, `npm run verify:browser`, not part of the build
 because they need Google Chrome; set `CHROME_PATH` if it is not in the default macOS location)
 serve `out/` over a local static server and load the page in headless Chrome with JavaScript
-disabled and then enabled. Each run checks that the five section headings and a value from each
+disabled and then enabled. Each run checks that the six section headings and a value from each
 section are visible, that each nav link (a real mouse click) brings its heading into view below
 the sticky bar, that the earlier-years `<details>` opens, and that no request fails.
+
+**Public finance and the Economy additions.** `PublicFinanceSection` (net lending, gross debt,
+revenue, expenditure) has the usual three tables, and `EconomyExtras` adds investment rate,
+inflation and the exchange rate (units of national currency per euro, own change only, no V4
+comparison) under the GDP per capita tables of the Economy section. **Colour convention:**
+green/red for above/below the V4 mean is used only where the direction is unambiguous, i.e. the
+net lending gap (above = smaller deficit). Debt, revenue, expenditure, investment rate,
+inflation and exchange-rate changes are plain text (`Signed`/`GrowthAvgCell` take `neutral`),
+because "higher" is not simply better. The tables show actual outturns only, not AMECO's
+forecasts (2026 onward).

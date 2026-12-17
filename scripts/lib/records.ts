@@ -34,7 +34,14 @@ export type IndicatorKey =
   | "health_exp_private_share"
   | "health_exp_oop_share"
   | "health_exp_gov_share_of_gge"
-  | "health_exp_gov_pc_ppp";
+  | "health_exp_gov_pc_ppp"
+  | "gg_net_lending_gdp"
+  | "gg_gross_debt_gdp"
+  | "gg_revenue_gdp"
+  | "gg_expenditure_gdp"
+  | "gfcf_gdp"
+  | "hicp_index"
+  | "eur_exchange_rate";
 
 /** Identifier of the providing body. */
 export type SourceKey = "worldbank" | "ameco" | "ksh";

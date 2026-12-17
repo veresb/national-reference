@@ -3,7 +3,7 @@
  *
  * Serves site/out/ over a local static server and loads /countries/hungary/ in headless
  * Chrome, once with JavaScript disabled and once enabled. In each run it checks that the
- * five section headings and a value from each section are present and visible, that
+ * six section headings and a value from each section are present and visible, that
  * every nav link jumps to its section (a real mouse click, then the heading must be in
  * view below the sticky nav bar), that the earlier-years <details> element opens, and
  * that no request fails. Needs Google Chrome; set CHROME_PATH if it is not in the default
@@ -23,6 +23,7 @@ const SECTIONS = [
   { id: "labour", title: "Labour", value: { selector: '#labour-standard tr[data-year="2015"] [data-cell="ls-gross"]', text: "247,924" } },
   { id: "demography", title: "Demography", value: { selector: '#demography-standard tr[data-year="2015"] [data-cell="ds-tfr"]', text: "1.46" } },
   { id: "health", title: "Health", value: { selector: '#health-standard tr[data-year="2015"] [data-cell="hs-gov"]', text: "4.64" } },
+  { id: "publicfinance", title: "Public finance", value: { selector: '#publicfinance-standard tr[data-year="2015"] [data-cell="ps-debt"]', text: "75.72" } },
   { id: "cabinets", title: "Cabinets", value: { selector: '#cabinets-register tr[data-cabinet="HUN-2026-magyar"] [data-cell="formed"]', text: "2026-05-13" } },
 ];
 

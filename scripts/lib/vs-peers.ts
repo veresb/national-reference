@@ -507,6 +507,22 @@ const worldbankDiff = (indicator: IndicatorKey, series: string): DiffStat => ({
   cabinetSummaryFile: join(COMPUTED_DIR, `cabinet_summary_diff_vs_peers.${indicator}.${series}.json`),
 });
 
+/** An AMECO level-difference statistic (a percentage of GDP, own minus peers in pp). */
+const amecoDiff = (indicator: IndicatorKey, suffix: string): DiffStat => {
+  const label = suffix.split(".").pop()!; // e.g. "UBLG"; unique per indicator, used in file names
+  return {
+    type: "level_diff_pp",
+    peerGroup: "V4",
+    indicator,
+    source: "ameco",
+    series: suffix,
+    seriesFor: ameco(suffix),
+    isDefault: true,
+    file: join(COMPUTED_DIR, `diff_vs_peers.${indicator}.${label}.json`),
+    cabinetSummaryFile: join(COMPUTED_DIR, `cabinet_summary_diff_vs_peers.${indicator}.${label}.json`),
+  };
+};
+
 export const PEER_STATS: PeerStat[] = [
   {
     type: "growth_diff_pp",
@@ -550,7 +566,118 @@ export const PEER_STATS: PeerStat[] = [
   worldbankDiff("health_exp_oop_share", "SH.XPD.OOPC.CH.ZS"),
   worldbankDiff("health_exp_gov_share_of_gge", "SH.XPD.GHED.GE.ZS"),
   worldbankLevel("health_exp_gov_pc_ppp", "SH.XPD.GHED.PP.CD"),
+  amecoDiff("gg_net_lending_gdp", "1.0.319.0.UBLG"),
+  amecoDiff("gg_gross_debt_gdp", "1.0.319.0.UDGG"),
+  amecoDiff("gg_revenue_gdp", "1.0.319.0.URTG"),
+  amecoDiff("gg_expenditure_gdp", "1.0.319.0.UUTG"),
+  amecoDiff("gfcf_gdp", "1.0.0.0.UIGT_UVGD"),
+  {
+    // Inflation: growth of the HICP index (own inflation minus the peers' mean, in pp).
+    type: "growth_diff_pp",
+    peerGroup: "V4",
+    indicator: "hicp_index",
+    source: "ameco",
+    series: "1.0.0.0.ZCPIH",
+    seriesFor: ameco("1.0.0.0.ZCPIH"),
+    isDefault: true,
+    file: join(COMPUTED_DIR, "growth_vs_peers.hicp_index.ZCPIH.json"),
+    cabinetSummaryFile: join(COMPUTED_DIR, "cabinet_summary_vs_peers.hicp_index.ZCPIH.json"),
+  },
 ];
+
+// ---- Own change (no comparison) ---------------------------------------------------
+
+/**
+ * A series shown with its own year-on-year change and no peer comparison, because a
+ * comparison would be meaningless: the exchange rate of the national currency against
+ * the euro (different currencies; Slovakia on the euro since 2009).
+ */
+export interface OwnChange {
+  indicator: IndicatorKey;
+  source: SourceKey;
+  series: string;
+  seriesFor: (country: string) => string;
+  file: string;
+}
+
+export interface OwnChangeRecord {
+  country: string;
+  year: number;
+  indicator: IndicatorKey;
+  source: SourceKey;
+  source_series: string;
+  value: number;
+  previous: number;
+  /** (value[year] / value[year-1] - 1) * 100 */
+  change_pct: number;
+  vintage: string;
+}
+
+export const OWN_CHANGES: OwnChange[] = [
+  {
+    // Inflation: HICP index year-on-year, own series for every country (no comparison needed).
+    indicator: "hicp_index",
+    source: "ameco",
+    series: "1.0.0.0.ZCPIH",
+    seriesFor: ameco("1.0.0.0.ZCPIH"),
+    file: join(COMPUTED_DIR, "change.hicp_index.ZCPIH.json"),
+  },
+  {
+    indicator: "eur_exchange_rate",
+    source: "ameco",
+    series: "1.0.99.0.XNE",
+    seriesFor: ameco("1.0.99.0.XNE"),
+    file: join(COMPUTED_DIR, "change.eur_exchange_rate.XNE.json"),
+  },
+];
+
+/** Year-on-year change of each country's actual values; a year needs both it and the year before. */
+export function computeOwnChange(spec: OwnChange, recordsByCountry: Map<string, ObservationRecord[]>): OwnChangeRecord[] {
+  const out: OwnChangeRecord[] = [];
+  for (const [country, records] of [...recordsByCountry].sort((a, b) => a[0].localeCompare(b[0]))) {
+    const series = selectSeries(country, records, spec.indicator, spec.source, spec.seriesFor(country), []);
+    for (const year of [...series.values.keys()].sort((a, b) => a - b)) {
+      const prev = series.values.get(year - 1);
+      if (prev === undefined) continue;
+      const value = series.values.get(year)!;
+      const v0 = series.vintages.get(year)!;
+      if (series.vintages.get(year - 1) !== v0) throw new Error(`${country} ${year}: inputs have mixed vintages`);
+      out.push({
+        country,
+        year,
+        indicator: spec.indicator,
+        source: spec.source,
+        source_series: spec.seriesFor(country),
+        value,
+        previous: prev,
+        change_pct: (value / prev - 1) * 100,
+        vintage: v0,
+      });
+    }
+  }
+  return out;
+}
+
+export const OWN_CHANGES_INDEX_FILE = join(COMPUTED_DIR, "change.index.json");
+
+/** The index written next to the own-change files: which file holds which (indicator, source, series). */
+export function ownChangesIndex(): object {
+  return OWN_CHANGES.map((c) => ({
+    file: c.file.split("/").pop(),
+    indicator: c.indicator,
+    source: c.source,
+    series: c.series,
+  }));
+}
+
+export async function ownChangeFromDisk(spec: OwnChange): Promise<OwnChangeRecord[]> {
+  const groups = parsePeerGroups(await readFile(join(MANUAL_DIR, "peer_groups.csv"), "utf-8"));
+  const recordsByCountry = new Map<string, ObservationRecord[]>();
+  for (const c of groups.get("V4")!) {
+    recordsByCountry.set(c, JSON.parse(await readFile(join(PROCESSED_DIR, c, `${spec.source}.json`), "utf-8")) as ObservationRecord[]);
+  }
+  return computeOwnChange(spec, recordsByCountry);
+}
 
 export const GROWTH_STATS = PEER_STATS.filter((s): s is GrowthStat => s.type === "growth_diff_pp");
 export const LEVEL_STATS = PEER_STATS.filter((s): s is LevelStat => s.type === "level_index");

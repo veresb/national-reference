@@ -1,0 +1,2234 @@
+[
+  {
+    "country": "CZE",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 13.47638,
+    "peer_avg": 50.83973666666666,
+    "diff_pp": -37.36335666666666,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 11.50614,
+    "peer_avg": 47.894373333333334,
+    "diff_pp": -36.38823333333333,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 12.1236,
+    "peer_avg": 45.70365,
+    "diff_pp": -33.58005,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 13.877,
+    "peer_avg": 44.17069333333333,
+    "diff_pp": -30.29369333333333,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 15.08785,
+    "peer_avg": 48.72511,
+    "diff_pp": -33.63726,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 16.89453,
+    "peer_avg": 47.488110000000006,
+    "diff_pp": -30.593580000000006,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 22.59689,
+    "peer_avg": 46.87808666666667,
+    "diff_pp": -24.28119666666667,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 25.70315,
+    "peer_avg": 47.590466666666664,
+    "diff_pp": -21.887316666666663,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 28.06159,
+    "peer_avg": 49.406906666666664,
+    "diff_pp": -21.345316666666665,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 28.28873,
+    "peer_avg": 48.60416,
+    "diff_pp": -20.31543,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 27.67781,
+    "peer_avg": 47.34584000000001,
+    "diff_pp": -19.66803000000001,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 27.5648,
+    "peer_avg": 47.706073333333336,
+    "diff_pp": -20.141273333333334,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 27.34598,
+    "peer_avg": 46.793389999999995,
+    "diff_pp": -19.447409999999994,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 28.15495,
+    "peer_avg": 48.99780333333334,
+    "diff_pp": -20.842853333333338,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 33.4305,
+    "peer_avg": 54.76536333333333,
+    "diff_pp": -21.33486333333333,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 36.70009,
+    "peer_avg": 58.19188,
+    "diff_pp": -21.491789999999995,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 39.40196,
+    "peer_avg": 59.506236666666666,
+    "diff_pp": -20.104276666666664,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 43.8353,
+    "peer_avg": 61.50791666666666,
+    "diff_pp": -17.672616666666663,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 44.14109,
+    "peer_avg": 62.89666,
+    "diff_pp": -18.75557,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 41.54618,
+    "peer_avg": 60.33707999999999,
+    "diff_pp": -18.790899999999993,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 39.46949,
+    "peer_avg": 59.458999999999996,
+    "diff_pp": -19.989509999999996,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 36.23221,
+    "peer_avg": 60.30221666666667,
+    "diff_pp": -24.07000666666667,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 33.78183,
+    "peer_avg": 57.94105,
+    "diff_pp": -24.159219999999998,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 31.67776,
+    "peer_avg": 55.46983,
+    "diff_pp": -23.792070000000002,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 29.55174,
+    "peer_avg": 52.76045,
+    "diff_pp": -23.20871,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 36.88294,
+    "peer_avg": 64.52411,
+    "diff_pp": -27.641169999999995,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 40.69201,
+    "peer_avg": 63.13865666666666,
+    "diff_pp": -22.44664666666666,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 42.52037,
+    "peer_avg": 60.19641333333333,
+    "diff_pp": -17.676043333333332,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 42.22255,
+    "peer_avg": 59.397549999999995,
+    "diff_pp": -17.174999999999997,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 43.23162,
+    "peer_avg": 62.38930666666666,
+    "diff_pp": -19.157686666666663,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.UDGG",
+    "own_value": 44.17588,
+    "peer_avg": 64.83906,
+    "diff_pp": -20.663180000000004,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 83.86841,
+    "peer_avg": 27.37572666666667,
+    "diff_pp": 56.49268333333333,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 71.16823,
+    "peer_avg": 28.007009999999998,
+    "diff_pp": 43.16122,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 62.19574,
+    "peer_avg": 29.01293666666666,
+    "diff_pp": 33.18280333333334,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 60.42212,
+    "peer_avg": 28.655653333333333,
+    "diff_pp": 31.766466666666666,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 60.2966,
+    "peer_avg": 33.65552666666667,
+    "diff_pp": 26.64107333333333,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 55.63761,
+    "peer_avg": 34.57375,
+    "diff_pp": 21.063860000000005,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 52.20472,
+    "peer_avg": 37.008810000000004,
+    "diff_pp": 15.195909999999998,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 55.55673,
+    "peer_avg": 37.639273333333335,
+    "diff_pp": 17.917456666666666,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 58.17443,
+    "peer_avg": 39.36929333333333,
+    "diff_pp": 18.80513666666667,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 58.9071,
+    "peer_avg": 38.39803666666666,
+    "diff_pp": 20.509063333333337,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 60.57876,
+    "peer_avg": 36.37885666666667,
+    "diff_pp": 24.19990333333333,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 64.48894,
+    "peer_avg": 35.398026666666674,
+    "diff_pp": 29.090913333333326,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 65.57994,
+    "peer_avg": 34.04873666666667,
+    "diff_pp": 31.531203333333323,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 71.80108,
+    "peer_avg": 34.44909333333333,
+    "diff_pp": 37.35198666666667,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 78.18836,
+    "peer_avg": 39.84607666666667,
+    "diff_pp": 38.342283333333334,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 80.1743,
+    "peer_avg": 43.70047666666667,
+    "diff_pp": 36.473823333333335,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 80.46835,
+    "peer_avg": 45.81744,
+    "diff_pp": 34.65091,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 78.36398,
+    "peer_avg": 49.998356666666666,
+    "diff_pp": 28.365623333333332,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 77.22023,
+    "peer_avg": 51.87028,
+    "diff_pp": 25.34995,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 76.4892,
+    "peer_avg": 48.68940666666666,
+    "diff_pp": 27.799793333333334,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 75.72155,
+    "peer_avg": 47.37498,
+    "diff_pp": 28.346569999999993,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 74.64223,
+    "peer_avg": 47.49887666666666,
+    "diff_pp": 27.143353333333337,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 71.99736,
+    "peer_avg": 45.20254,
+    "diff_pp": 26.79482,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 68.8108,
+    "peer_avg": 43.092150000000004,
+    "diff_pp": 25.718649999999997,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 64.98814,
+    "peer_avg": 40.94831666666666,
+    "diff_pp": 24.039823333333338,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 78.69704,
+    "peer_avg": 50.58607666666666,
+    "diff_pp": 28.110963333333338,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 76.23113,
+    "peer_avg": 51.29228333333333,
+    "diff_pp": 24.938846666666663,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 74.11906,
+    "peer_avg": 49.66351666666666,
+    "diff_pp": 24.455543333333345,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 73.1852,
+    "peer_avg": 49.07666666666666,
+    "diff_pp": 24.108533333333334,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 73.45027,
+    "peer_avg": 52.316423333333326,
+    "diff_pp": 21.133846666666678,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.UDGG",
+    "own_value": 74.36127,
+    "peer_avg": 54.77726333333333,
+    "diff_pp": 19.584006666666674,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 47.33834,
+    "peer_avg": 39.552416666666666,
+    "diff_pp": 7.785923333333336,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 42.17562,
+    "peer_avg": 37.671213333333334,
+    "diff_pp": 4.504406666666668,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 42.09052,
+    "peer_avg": 35.71467666666666,
+    "diff_pp": 6.375843333333336,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 38.23755,
+    "peer_avg": 36.05051,
+    "diff_pp": 2.187039999999996,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 38.75308,
+    "peer_avg": 40.8367,
+    "diff_pp": -2.0836200000000034,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 36.22831,
+    "peer_avg": 41.04351666666667,
+    "diff_pp": -4.815206666666668,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 37.07871,
+    "peer_avg": 42.05081333333333,
+    "diff_pp": -4.9721033333333295,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 41.56623,
+    "peer_avg": 42.302773333333334,
+    "diff_pp": -0.7365433333333371,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 46.40712,
+    "peer_avg": 43.29173,
+    "diff_pp": 3.115389999999998,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 44.90851,
+    "peer_avg": 43.064233333333334,
+    "diff_pp": 1.8442766666666657,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 46.4742,
+    "peer_avg": 41.08037666666667,
+    "diff_pp": 5.39382333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 47.09761,
+    "peer_avg": 41.19513666666666,
+    "diff_pp": 5.90247333333334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 44.4275,
+    "peer_avg": 41.09955,
+    "diff_pp": 3.3279500000000013,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 46.55937,
+    "peer_avg": 42.86299666666667,
+    "diff_pp": 3.6963733333333337,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 49.7005,
+    "peer_avg": 49.34203,
+    "diff_pp": 0.35846999999999696,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 53.74772,
+    "peer_avg": 52.50933666666666,
+    "diff_pp": 1.2383833333333385,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 54.78022,
+    "peer_avg": 54.38014999999999,
+    "diff_pp": 0.4000700000000066,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 54.47221,
+    "peer_avg": 57.96227999999999,
+    "diff_pp": -3.490069999999996,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 56.85903,
+    "peer_avg": 58.65734666666666,
+    "diff_pp": -1.7983166666666648,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 51.12997,
+    "peer_avg": 57.14248333333333,
+    "diff_pp": -6.012513333333331,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 51.05617,
+    "peer_avg": 55.596773333333324,
+    "diff_pp": -4.540603333333323,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 54.12881,
+    "peer_avg": 54.336683333333326,
+    "diff_pp": -0.2078733333333247,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 50.4443,
+    "peer_avg": 52.38689333333334,
+    "diff_pp": -1.9425933333333418,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 48.23362,
+    "peer_avg": 49.95121,
+    "diff_pp": -1.7175900000000013,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 45.21111,
+    "peer_avg": 47.54066,
+    "diff_pp": -2.3295500000000047,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 56.58466,
+    "peer_avg": 57.95687,
+    "diff_pp": -1.3722100000000026,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 53.01358,
+    "peer_avg": 59.03146666666666,
+    "diff_pp": -6.017886666666662,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 48.78701,
+    "peer_avg": 58.10753333333333,
+    "diff_pp": -9.320523333333327,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 49.52051,
+    "peer_avg": 56.96489666666667,
+    "diff_pp": -7.4443866666666665,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 54.84679,
+    "peer_avg": 58.517583333333334,
+    "diff_pp": -3.670793333333336,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.UDGG",
+    "own_value": 59.6399,
+    "peer_avg": 59.68438666666666,
+    "diff_pp": -0.04448666666666412,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 21.31246,
+    "peer_avg": 48.22771,
+    "diff_pp": -26.91525,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 30.33927,
+    "peer_avg": 41.61666333333333,
+    "diff_pp": -11.277393333333329,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 32.82469,
+    "peer_avg": 38.803286666666665,
+    "diff_pp": -5.978596666666668,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 33.85241,
+    "peer_avg": 37.51222333333333,
+    "diff_pp": -3.6598133333333323,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 47.12565,
+    "peer_avg": 38.04584333333333,
+    "diff_pp": 9.07980666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 50.59841,
+    "peer_avg": 36.25348333333333,
+    "diff_pp": 14.344926666666673,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 51.35083,
+    "peer_avg": 37.29344,
+    "diff_pp": 14.057390000000005,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 45.64844,
+    "peer_avg": 40.94203666666667,
+    "diff_pp": 4.706403333333334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 43.63917,
+    "peer_avg": 44.21438,
+    "diff_pp": -0.5752099999999984,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 41.99687,
+    "peer_avg": 44.034780000000005,
+    "diff_pp": -2.0379100000000037,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 34.98456,
+    "peer_avg": 44.91025666666667,
+    "diff_pp": -9.925696666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 31.53167,
+    "peer_avg": 46.383783333333334,
+    "diff_pp": -14.852113333333335,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 30.37273,
+    "peer_avg": 45.78447333333333,
+    "diff_pp": -15.41174333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 28.63296,
+    "peer_avg": 48.83846666666667,
+    "diff_pp": -20.20550666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 36.40723,
+    "peer_avg": 53.773120000000006,
+    "diff_pp": -17.365890000000007,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 40.65362,
+    "peer_avg": 56.874036666666676,
+    "diff_pp": -16.22041666666668,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 43.27014,
+    "peer_avg": 58.21684333333334,
+    "diff_pp": -14.946703333333339,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 51.68756,
+    "peer_avg": 58.89049666666666,
+    "diff_pp": -7.202936666666659,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 54.61072,
+    "peer_avg": 59.40678333333333,
+    "diff_pp": -4.796063333333329,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 53.39207,
+    "peer_avg": 56.38845,
+    "diff_pp": -2.996380000000002,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 51.59928,
+    "peer_avg": 55.41573666666667,
+    "diff_pp": -3.8164566666666673,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 52.13561,
+    "peer_avg": 55.00108333333333,
+    "diff_pp": -2.865473333333327,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 51.38149,
+    "peer_avg": 52.07449666666667,
+    "diff_pp": -0.693006666666669,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 49.36507,
+    "peer_avg": 49.57406,
+    "diff_pp": -0.20899,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 48.0821,
+    "peer_avg": 46.583663333333334,
+    "diff_pp": 1.498436666666663,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 58.29063,
+    "peer_avg": 57.38821333333334,
+    "diff_pp": 0.9024166666666602,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 60.17126,
+    "peer_avg": 56.645573333333324,
+    "diff_pp": 3.5256866666666724,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 57.68317,
+    "peer_avg": 55.14214666666667,
+    "diff_pp": 2.541023333333328,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 55.48694,
+    "peer_avg": 54.97608666666667,
+    "diff_pp": 0.5108533333333298,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 58.87086,
+    "peer_avg": 57.17622666666667,
+    "diff_pp": 1.6946333333333286,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gg_gross_debt_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.UDGG",
+    "own_value": 60.51601,
+    "peer_avg": 59.39235,
+    "diff_pp": 1.123660000000001,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  }
+]

@@ -25,11 +25,16 @@ import {
   LEVEL_STATS,
   LEVEL_STATS_INDEX_FILE,
   MANUAL_DIR,
+  OWN_CHANGES,
+  OWN_CHANGES_INDEX_FILE,
   computeFromDisk,
   diffStatsIndex,
   growthStatsIndex,
   levelStatsIndex,
+  ownChangeFromDisk,
+  ownChangesIndex,
   type DiffVsPeers,
+  type OwnChangeRecord,
   type GrowthVsPeers,
   type LevelVsPeers,
 } from "./lib/vs-peers.ts";
@@ -427,6 +432,102 @@ await requireFresh(DIFF_STATS_INDEX_FILE, diffStatsIndex(), "npm run compute:vs-
     76.59,
     0.01,
   );
+}
+
+// ---- AMECO public finance, investment, inflation, exchange rate ---------------------
+
+// Own year-on-year change files (inflation, exchange rate) must match a fresh computation.
+const ownChanges = new Map<string, OwnChangeRecord[]>(); // indicator -> freshly computed results
+for (const spec of OWN_CHANGES) {
+  const results = await ownChangeFromDisk(spec);
+  await requireFresh(spec.file, results, "npm run compute:vs-peers");
+  ownChanges.set(spec.indicator, results);
+}
+await requireFresh(OWN_CHANGES_INDEX_FILE, ownChangesIndex(), "npm run compute:vs-peers");
+
+// Known values, AMECO vintage 2026-11-24 (chapter 16, which holds the general
+// government series: 2026-11-27), Hungary 2015, V4. Provenance: computed by hand in a
+// separate Python script that reads the raw AMECO*.TXT files (not the processed JSON),
+// with the percentage-of-GDP series (unit variant 319):
+//   UBLG net lending: HUN -2.00281, CZE -0.66574, POL -2.59453, SVK -2.78204 -> gap +0.0113
+//   UDGG gross debt:  HUN 75.72155, CZE 39.46949, POL 51.05617, SVK 51.59928 -> gap +28.3466
+//   investment rate = UIGT / UVGD x 100 (national currency, Mrd): HUN 7827.534 / 34985.945
+//     = 22.37337, CZE 25.67646, POL 20.24106, SVK 24.32025 -> gap -1.0392
+//   inflation = HICP index 2015 / 2014 - 1: HUN +0.06819, CZE +0.29354, POL -0.70199,
+//     SVK -0.34453 -> diff +0.3192 pp
+//   HUF per EUR 308.680768 (2014) -> 309.953158 (2015): +0.4122 %
+// Bajnai cabinet (2009-04-16 to 2010-05-28: 260 days in 2009, 148 in 2010), day-weighted
+// average gap: net lending +2.0922 (t) and +0.7754 (t+1); debt +37.6645 / +35.8126;
+// investment -1.4490 / -3.0406; inflation diff +2.5603 / +2.2448 (tolerance 0.0001).
+// They check the arithmetic, the derived ratio and the lag logic, not the data.
+{
+  const diffOf = (indicator: string) => {
+    const stat = DIFF_STATS.find((s) => s.indicator === indicator && s.source === "ameco");
+    const file = stat?.file ?? "";
+    return {
+      year: (country: string, year: number) =>
+        diffs.get(file)?.find((r) => r.country === country && r.year === year && r.peer_group === "V4"),
+      cabinet: diffSummaries.get(file)?.records.find((r) => r.cabinet_key === "HUN-2009-bajnai"),
+    };
+  };
+  const nl = diffOf("gg_net_lending_gdp");
+  const debt = diffOf("gg_gross_debt_gdp");
+  const inv = diffOf("gfcf_gdp");
+  requireClose("diff_vs_peers gg_net_lending_gdp HUN 2015 diff_pp", nl.year("HUN", 2015)?.diff_pp, 0.0113, 0.0001);
+  requireClose("diff_vs_peers gg_gross_debt_gdp HUN 2015 diff_pp", debt.year("HUN", 2015)?.diff_pp, 28.3466, 0.0001);
+  requireClose("diff_vs_peers gfcf_gdp HUN 2015 diff_pp", inv.year("HUN", 2015)?.diff_pp, -1.0392, 0.0001);
+  requireClose("diff_vs_peers gfcf_gdp HUN 2015 own value (UIGT / UVGD)", inv.year("HUN", 2015)?.own_value, 22.37337, 0.00001);
+  requireClose("gg_net_lending_gdp cabinet HUN-2009-bajnai lag 0", nl.cabinet?.provisional_avg_vs_v4, 2.0922, 0.0001);
+  requireClose("gg_net_lending_gdp cabinet HUN-2009-bajnai lag 1", nl.cabinet?.lag1.provisional_avg_vs_v4, 0.7754, 0.0001);
+  requireClose("gg_gross_debt_gdp cabinet HUN-2009-bajnai lag 0", debt.cabinet?.provisional_avg_vs_v4, 37.6645, 0.0001);
+  requireClose("gg_gross_debt_gdp cabinet HUN-2009-bajnai lag 1", debt.cabinet?.lag1.provisional_avg_vs_v4, 35.8126, 0.0001);
+  requireClose("gfcf_gdp cabinet HUN-2009-bajnai lag 0", inv.cabinet?.provisional_avg_vs_v4, -1.449, 0.0001);
+  requireClose("gfcf_gdp cabinet HUN-2009-bajnai lag 1", inv.cabinet?.lag1.provisional_avg_vs_v4, -3.0406, 0.0001);
+
+  const hicp = GROWTH_STATS.find((s) => s.indicator === "hicp_index");
+  const hicpFile = hicp?.file ?? "";
+  const infl = fresh.get(hicpFile)?.find((r) => r.country === "HUN" && r.year === 2015 && r.peer_group === "V4");
+  requireClose("growth_vs_peers hicp_index HUN 2015 own inflation", infl?.own_growth, 0.06819, 0.00001);
+  requireClose("growth_vs_peers hicp_index HUN 2015 diff_pp", infl?.diff_pp, 0.3192, 0.0001);
+  const inflBajnai = summaries.get(hicpFile)?.records.find((r) => r.cabinet_key === "HUN-2009-bajnai");
+  requireClose("hicp_index cabinet HUN-2009-bajnai lag 0", inflBajnai?.provisional_avg_vs_v4, 2.5603, 0.0001);
+  requireClose("hicp_index cabinet HUN-2009-bajnai lag 1", inflBajnai?.lag1.provisional_avg_vs_v4, 2.2448, 0.0001);
+  requireClose(
+    "own change eur_exchange_rate HUN 2015 change_pct",
+    ownChanges.get("eur_exchange_rate")?.find((r) => r.country === "HUN" && r.year === 2015)?.change_pct,
+    0.4122,
+    0.0001,
+  );
+  // The AMECO files give 2026 onward as forecasts; no statistic may use them.
+  const forecastUsed = [...diffs.values(), ...[...fresh.values()]].flat().filter((r) => r.year >= 2026 && r.country === "HUN");
+  if (forecastUsed.length > 0) failures.push(`computed statistics use ${forecastUsed.length} records from 2026 onward (AMECO forecasts)`);
+  else console.log("check: no computed statistic uses a year from 2026 onward OK");
+}
+
+// Consistency identity: net lending = revenue - expenditure (all % of GDP, ESA 2010) within
+// 0.01 pp for every V4 country and actual year (the largest found was 0.0004, Slovakia 1997).
+// Provenance: an identity of the source's own accounts, not a hand-supplied value.
+{
+  let worst: { country: string; year: number; dev: number } | null = null;
+  let compared = 0;
+  for (const country of V4_COUNTRIES) {
+    const am = JSON.parse(await readFile(join(PROCESSED_DIR, country, "ameco.json"), "utf-8")) as ObservationRecord[];
+    const series = (indicator: string) => new Map(am.filter((r) => r.indicator === indicator && !r.forecast).map((r) => [r.year, r.value]));
+    const nl = series("gg_net_lending_gdp");
+    const rev = series("gg_revenue_gdp");
+    const exp = series("gg_expenditure_gdp");
+    for (const [year, n] of nl) {
+      const r = rev.get(year);
+      const e = exp.get(year);
+      if (r === undefined || e === undefined) continue;
+      compared++;
+      const dev = Math.abs(n - (r - e));
+      if (worst === null || dev > worst.dev) worst = { country, year, dev };
+      if (dev > 0.01) failures.push(`${country} ${year}: net lending ${n} vs revenue - expenditure ${r - e}`);
+    }
+  }
+  if (compared === 0) failures.push("net lending identity: no country-year has all three series");
+  else console.log(`check: net lending = revenue - expenditure in ${compared} country-years (largest deviation: ${worst?.country} ${worst?.year} ${worst?.dev.toFixed(4)} pp) OK`);
 }
 
 // Consistency identity: current health expenditure = government + private + external.

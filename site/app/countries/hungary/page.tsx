@@ -2,19 +2,23 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { CabinetsSection } from "../../../components/CabinetsSection.tsx";
 import { DemographySection } from "../../../components/DemographySection.tsx";
+import { EconomyExtras } from "../../../components/EconomyExtras.tsx";
 import { EconomySection } from "../../../components/EconomySection.tsx";
 import { HealthSection } from "../../../components/HealthSection.tsx";
 import { LabourSection } from "../../../components/LabourSection.tsx";
+import { PublicFinanceSection } from "../../../components/PublicFinanceSection.tsx";
 import {
   cabinetRegister,
   cabinetYears,
   cabinets,
   demographyData,
+  economyExtraData,
   gdpVsPeers,
   healthData,
   labourData,
   partyDisplayNames,
   peerGroupsOf,
+  publicFinanceData,
   vintages,
 } from "../../../lib/data.ts";
 import { COUNTRY_NAMES, MARK, SOURCE_NAMES, fixed2, longDate, notesText } from "../../../lib/format.ts";
@@ -25,7 +29,7 @@ const PEER_GROUP = "V4";
 export const metadata: Metadata = {
   title: "Hungary",
   description:
-    "Hungary compared with the other Visegrád countries: economy, labour, demography and health spending, by year and by cabinet.",
+    "Hungary compared with the other Visegrád countries: economy, labour, demography, health spending and public finance, by year and by cabinet.",
 };
 
 /**
@@ -49,6 +53,7 @@ const SECTIONS = [
   { id: "labour", title: "Labour" },
   { id: "demography", title: "Demography" },
   { id: "health", title: "Health" },
+  { id: "publicfinance", title: "Public finance" },
   { id: "cabinets", title: "Cabinets" },
 ] as const;
 
@@ -125,6 +130,13 @@ export default function HungaryPage() {
       </nav>
       <Section id="economy" title="Economy">
         <EconomySection data={gdp} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />
+        <EconomyExtras
+          data={economyExtraData(COUNTRY, PEER_GROUP)}
+          cabinets={cabs}
+          cabinetYears={years}
+          peerGroup={group}
+          country={COUNTRY}
+        />
       </Section>
       <Section id="labour" title="Labour">
         <LabourSection data={labourData(COUNTRY, PEER_GROUP)} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />
@@ -141,6 +153,15 @@ export default function HungaryPage() {
       </Section>
       <Section id="health" title="Health">
         <HealthSection data={healthData(COUNTRY, PEER_GROUP)} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />
+      </Section>
+      <Section id="publicfinance" title="Public finance">
+        <PublicFinanceSection
+          data={publicFinanceData(COUNTRY, PEER_GROUP)}
+          cabinets={cabs}
+          cabinetYears={years}
+          peerGroup={group}
+          country={COUNTRY}
+        />
       </Section>
       <Section id="cabinets" title="Cabinets">
         <CabinetsSection register={register.records} cabinets={cabs} partyNames={partyDisplayNames()} asOf={register.as_of} />

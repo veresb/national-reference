@@ -1,0 +1,2234 @@
+[
+  {
+    "country": "CZE",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 40.5485,
+    "peer_avg": 44.796076666666664,
+    "diff_pp": -4.247576666666667,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 38.45056,
+    "peer_avg": 45.338343333333334,
+    "diff_pp": -6.887783333333331,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 38.19836,
+    "peer_avg": 42.86879,
+    "diff_pp": -4.670429999999996,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 37.49232,
+    "peer_avg": 41.636226666666666,
+    "diff_pp": -4.143906666666666,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 37.80441,
+    "peer_avg": 41.91748666666667,
+    "diff_pp": -4.113076666666672,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 37.04621,
+    "peer_avg": 41.22528333333333,
+    "diff_pp": -4.179073333333328,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 37.3446,
+    "peer_avg": 40.53406333333333,
+    "diff_pp": -3.189463333333329,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 38.09062,
+    "peer_avg": 40.02356,
+    "diff_pp": -1.932940000000002,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 42.07554,
+    "peer_avg": 39.72931666666667,
+    "diff_pp": 2.3462233333333273,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 39.80158,
+    "peer_avg": 38.831606666666666,
+    "diff_pp": 0.9699733333333356,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 39.27136,
+    "peer_avg": 39.34902333333333,
+    "diff_pp": -0.07766333333332653,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 39.28207,
+    "peer_avg": 39.17189,
+    "diff_pp": 0.11017999999999972,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 39.79141,
+    "peer_avg": 39.80675,
+    "diff_pp": -0.015340000000001908,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 38.92335,
+    "peer_avg": 39.78816333333334,
+    "diff_pp": -0.8648133333333377,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 39.0001,
+    "peer_avg": 39.53973,
+    "diff_pp": -0.5396299999999954,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 39.05221,
+    "peer_avg": 38.88384333333333,
+    "diff_pp": 0.168366666666671,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 40.12749,
+    "peer_avg": 39.830890000000004,
+    "diff_pp": 0.296599999999998,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 40.4506,
+    "peer_avg": 40.655139999999996,
+    "diff_pp": -0.2045399999999944,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 41.08363,
+    "peer_avg": 41.561233333333334,
+    "diff_pp": -0.4776033333333345,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 40.21486,
+    "peer_avg": 41.66347,
+    "diff_pp": -1.448609999999995,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 41.03127,
+    "peer_avg": 42.865100000000005,
+    "diff_pp": -1.833830000000006,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 40.05932,
+    "peer_avg": 40.61481333333334,
+    "diff_pp": -0.5554933333333381,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 39.92768,
+    "peer_avg": 40.87789333333334,
+    "diff_pp": -0.9502133333333376,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 40.99688,
+    "peer_avg": 41.12891,
+    "diff_pp": -0.1320300000000003,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 40.65524,
+    "peer_avg": 41.33883,
+    "diff_pp": -0.6835900000000024,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 40.60293,
+    "peer_avg": 41.1835,
+    "diff_pp": -0.5805700000000016,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 40.07329,
+    "peer_avg": 40.86605333333333,
+    "diff_pp": -0.7927633333333333,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 40.18794,
+    "peer_avg": 41.40249,
+    "diff_pp": -1.2145500000000027,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 40.29497,
+    "peer_avg": 42.37866666666667,
+    "diff_pp": -2.0836966666666683,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 41.16509,
+    "peer_avg": 42.05820666666667,
+    "diff_pp": -0.8931166666666712,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "CZE",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "CZE.1.0.319.0.URTG",
+    "own_value": 41.13579,
+    "peer_avg": 43.14084333333333,
+    "diff_pp": -2.005053333333329,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 46.47876,
+    "peer_avg": 42.81932333333333,
+    "diff_pp": 3.6594366666666716,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 46.53306,
+    "peer_avg": 42.644176666666674,
+    "diff_pp": 3.8888833333333253,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 43.95602,
+    "peer_avg": 40.94957,
+    "diff_pp": 3.006450000000001,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 43.3008,
+    "peer_avg": 39.700066666666665,
+    "diff_pp": 3.600733333333338,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 43.66723,
+    "peer_avg": 39.963213333333336,
+    "diff_pp": 3.704016666666668,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 44.2517,
+    "peer_avg": 38.82345333333333,
+    "diff_pp": 5.428246666666666,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 43.2127,
+    "peer_avg": 38.57803,
+    "diff_pp": 4.63467,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 42.17992,
+    "peer_avg": 38.66046,
+    "diff_pp": 3.5194600000000023,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 41.98513,
+    "peer_avg": 39.75945333333333,
+    "diff_pp": 2.225676666666665,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 42.17383,
+    "peer_avg": 38.04085666666666,
+    "diff_pp": 4.132973333333339,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 41.58131,
+    "peer_avg": 38.57904,
+    "diff_pp": 3.002270000000003,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 42.13847,
+    "peer_avg": 38.21975666666666,
+    "diff_pp": 3.9187133333333364,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 44.79846,
+    "peer_avg": 38.13773333333334,
+    "diff_pp": 6.660726666666662,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 44.99016,
+    "peer_avg": 37.76589333333333,
+    "diff_pp": 7.224266666666672,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 45.90096,
+    "peer_avg": 37.239443333333334,
+    "diff_pp": 8.661516666666664,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 44.47915,
+    "peer_avg": 37.07486333333333,
+    "diff_pp": 7.404286666666664,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 43.92021,
+    "peer_avg": 38.56665,
+    "diff_pp": 5.3535599999999945,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 46.91677,
+    "peer_avg": 38.49975,
+    "diff_pp": 8.41702,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 47.48112,
+    "peer_avg": 39.428736666666666,
+    "diff_pp": 8.052383333333331,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 47.24195,
+    "peer_avg": 39.32110666666666,
+    "diff_pp": 7.920843333333345,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 48.34928,
+    "peer_avg": 40.42576333333333,
+    "diff_pp": 7.923516666666671,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 44.86941,
+    "peer_avg": 39.01145,
+    "diff_pp": 5.8579599999999985,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 44.18968,
+    "peer_avg": 39.45722666666667,
+    "diff_pp": 4.732453333333332,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 43.87265,
+    "peer_avg": 40.17032,
+    "diff_pp": 3.7023300000000035,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 43.82429,
+    "peer_avg": 40.28248,
+    "diff_pp": 3.541809999999998,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 43.54373,
+    "peer_avg": 40.20323333333334,
+    "diff_pp": 3.3404966666666596,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 40.98328,
+    "peer_avg": 40.56272333333333,
+    "diff_pp": 0.4205566666666698,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 42.878,
+    "peer_avg": 40.50580333333333,
+    "diff_pp": 2.3721966666666674,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 42.66553,
+    "peer_avg": 41.588480000000004,
+    "diff_pp": 1.0770499999999927,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 42.06269,
+    "peer_avg": 41.759006666666664,
+    "diff_pp": 0.3036833333333391,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "HUN",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "HUN.1.0.319.0.URTG",
+    "own_value": 42.89135,
+    "peer_avg": 42.555656666666664,
+    "diff_pp": 0.33569333333333873,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 43.49603,
+    "peer_avg": 43.81356666666667,
+    "diff_pp": -0.317536666666669,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 46.35282,
+    "peer_avg": 42.70425666666667,
+    "diff_pp": 3.6485633333333283,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 42.32872,
+    "peer_avg": 41.49200333333334,
+    "diff_pp": 0.8367166666666606,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 40.78608,
+    "peer_avg": 40.53830666666667,
+    "diff_pp": 0.24777333333332763,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 40.93145,
+    "peer_avg": 40.87514,
+    "diff_pp": 0.05630999999999631,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 38.87536,
+    "peer_avg": 40.615566666666666,
+    "diff_pp": -1.7402066666666656,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 39.89393,
+    "peer_avg": 39.684286666666665,
+    "diff_pp": 0.2096433333333323,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 40.24989,
+    "peer_avg": 39.30380333333334,
+    "diff_pp": 0.946086666666659,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 39.43442,
+    "peer_avg": 40.60968999999999,
+    "diff_pp": -1.1752699999999905,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 38.27345,
+    "peer_avg": 39.340983333333334,
+    "diff_pp": -1.067533333333337,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 40.18774,
+    "peer_avg": 39.04356333333333,
+    "diff_pp": 1.1441766666666666,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 40.76562,
+    "peer_avg": 38.67737333333333,
+    "diff_pp": 2.08824666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 40.95407,
+    "peer_avg": 39.419196666666664,
+    "diff_pp": 1.534873333333337,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 40.43043,
+    "peer_avg": 39.285803333333334,
+    "diff_pp": 1.1446266666666673,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 37.66687,
+    "peer_avg": 39.984140000000004,
+    "diff_pp": -2.3172700000000006,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 38.569,
+    "peer_avg": 39.044913333333334,
+    "diff_pp": -0.47591333333333097,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 39.14363,
+    "peer_avg": 40.15884333333333,
+    "diff_pp": -1.0152133333333282,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 39.37477,
+    "peer_avg": 41.013749999999995,
+    "diff_pp": -1.6389799999999966,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 38.96346,
+    "peer_avg": 42.26795666666667,
+    "diff_pp": -3.3044966666666724,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 39.02052,
+    "peer_avg": 42.06158333333334,
+    "diff_pp": -3.041063333333341,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 38.90162,
+    "peer_avg": 43.574983333333336,
+    "diff_pp": -4.673363333333334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 38.66922,
+    "peer_avg": 41.07818,
+    "diff_pp": -2.4089600000000004,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 39.64497,
+    "peer_avg": 40.97213,
+    "diff_pp": -1.3271599999999992,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 40.79565,
+    "peer_avg": 41.19598666666666,
+    "diff_pp": -0.4003366666666608,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 40.68889,
+    "peer_avg": 41.32761333333333,
+    "diff_pp": -0.6387233333333313,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 40.8819,
+    "peer_avg": 41.09051,
+    "diff_pp": -0.20861000000000018,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 41.89233,
+    "peer_avg": 40.259706666666666,
+    "diff_pp": 1.6326233333333349,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 39.87871,
+    "peer_avg": 41.50556666666667,
+    "diff_pp": -1.6268566666666686,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 41.66342,
+    "peer_avg": 41.92251666666667,
+    "diff_pp": -0.25909666666666453,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 42.78168,
+    "peer_avg": 41.51934333333333,
+    "diff_pp": 1.2623366666666698,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "POL",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "POL.1.0.319.0.URTG",
+    "own_value": 43.61293,
+    "peer_avg": 42.31513,
+    "diff_pp": 1.2977999999999952,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 44.41344,
+    "peer_avg": 43.50776333333334,
+    "diff_pp": 0.9056766666666647,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 43.12915,
+    "peer_avg": 43.77881333333334,
+    "diff_pp": -0.6496633333333364,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 42.32163,
+    "peer_avg": 41.49436666666667,
+    "diff_pp": 0.8272633333333275,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 40.8218,
+    "peer_avg": 40.5264,
+    "diff_pp": 0.2954000000000008,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 41.15378,
+    "peer_avg": 40.801030000000004,
+    "diff_pp": 0.35274999999999324,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 40.54879,
+    "peer_avg": 40.05775666666667,
+    "diff_pp": 0.491033333333327,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 38.49556,
+    "peer_avg": 40.15041,
+    "diff_pp": -1.6548500000000033,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 37.64087,
+    "peer_avg": 40.173476666666666,
+    "diff_pp": -2.5326066666666662,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 37.7684,
+    "peer_avg": 41.165029999999994,
+    "diff_pp": -3.3966299999999947,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 36.04754,
+    "peer_avg": 40.082953333333336,
+    "diff_pp": -4.035413333333338,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 36.27802,
+    "peer_avg": 40.346803333333334,
+    "diff_pp": -4.068783333333336,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 34.61158,
+    "peer_avg": 40.728719999999996,
+    "diff_pp": -6.117139999999999,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 33.66772,
+    "peer_avg": 41.84798,
+    "diff_pp": -8.180259999999997,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 33.9439,
+    "peer_avg": 41.44798,
+    "diff_pp": -7.504080000000002,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 35.05136,
+    "peer_avg": 40.85597666666667,
+    "diff_pp": -5.804616666666668,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 33.60338,
+    "peer_avg": 40.700120000000005,
+    "diff_pp": -7.096740000000004,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 36.42883,
+    "peer_avg": 41.06377666666666,
+    "diff_pp": -4.634946666666664,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 35.67388,
+    "peer_avg": 42.24738,
+    "diff_pp": -6.573500000000003,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 38.23912,
+    "peer_avg": 42.50940333333333,
+    "diff_pp": -4.270283333333332,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 38.72794,
+    "peer_avg": 42.15911,
+    "diff_pp": -3.4311700000000016,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 41.3444,
+    "peer_avg": 42.76072333333334,
+    "diff_pp": -1.416323333333338,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 38.30581,
+    "peer_avg": 41.19931666666667,
+    "diff_pp": -2.893506666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 38.79903,
+    "peer_avg": 41.254110000000004,
+    "diff_pp": -2.4550800000000024,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 38.71843,
+    "peer_avg": 41.88839333333333,
+    "diff_pp": -3.1699633333333352,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 39.50331,
+    "peer_avg": 41.72280666666666,
+    "diff_pp": -2.2194966666666645,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 39.12487,
+    "peer_avg": 41.676186666666666,
+    "diff_pp": -2.551316666666665,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 39.72255,
+    "peer_avg": 40.98296666666666,
+    "diff_pp": -1.2604166666666643,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 41.45076,
+    "peer_avg": 40.98155,
+    "diff_pp": 0.4692100000000039,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 42.80705,
+    "peer_avg": 41.541306666666664,
+    "diff_pp": 1.265743333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 41.33025,
+    "peer_avg": 42.00315333333333,
+    "diff_pp": -0.6729033333333305,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  },
+  {
+    "country": "SVK",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "gg_revenue_gdp",
+    "source": "ameco",
+    "source_series": "SVK.1.0.319.0.URTG",
+    "own_value": 42.91825,
+    "peer_avg": 42.546690000000005,
+    "diff_pp": 0.3715599999999952,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-27"
+  }
+]

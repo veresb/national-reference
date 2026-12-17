@@ -1,0 +1,2018 @@
+[
+  {
+    "country": "CZE",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 9.692194943202637,
+    "peer_avg": 10.900220592346978,
+    "diff_pp": -1.208025649144341,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 1.8057569177662547,
+    "peer_avg": 9.20041609774446,
+    "diff_pp": -7.3946591799782055,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 3.9357666571216754,
+    "peer_avg": 10.740674538410952,
+    "diff_pp": -6.804907881289276,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 4.5075927387529635,
+    "peer_avg": 7.190555243044957,
+    "diff_pp": -2.682962504291994,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 1.4198203292895561,
+    "peer_avg": 3.5593409294507388,
+    "diff_pp": -2.1395206001611826,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": -0.06620442711823271,
+    "peer_avg": 4.598799694810044,
+    "diff_pp": -4.665004121928277,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 2.5798680319827794,
+    "peer_avg": 5.951294736179169,
+    "diff_pp": -3.3714267041963897,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 1.5787178757546982,
+    "peer_avg": 2.8122864881333194,
+    "diff_pp": -1.2335686123786211,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 2.0452268790676964,
+    "peer_avg": 3.193686976116202,
+    "diff_pp": -1.1484600970485057,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 2.9168030076429874,
+    "peer_avg": 4.140033584252109,
+    "diff_pp": -1.2232305766091214,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 6.281120341368207,
+    "peer_avg": 4.715040773912745,
+    "diff_pp": 1.5660795674554624,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 0.5922605659466118,
+    "peer_avg": 2.980609255259447,
+    "diff_pp": -2.3883486893128354,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 1.2044669065851554,
+    "peer_avg": 2.6933027620627215,
+    "diff_pp": -1.488835855477566,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 2.1522970421648857,
+    "peer_avg": 3.965517614112916,
+    "diff_pp": -1.81322057194803,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 3.5266469525217614,
+    "peer_avg": 4.361670132214653,
+    "diff_pp": -0.8350231796928913,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 1.3964558901636615,
+    "peer_avg": 1.3294195333174368,
+    "diff_pp": 0.06703635684622467,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 0.41341747543339746,
+    "peer_avg": 0.0036526410198134407,
+    "diff_pp": 0.409764834413584,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 0.293543584146283,
+    "peer_avg": -0.3261112866330647,
+    "diff_pp": 0.6196548707793477,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 0.6500938551344149,
+    "peer_avg": -0.07480762620110844,
+    "diff_pp": 0.7249014813355233,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 2.471656309105641,
+    "peer_avg": 1.800778595978277,
+    "diff_pp": 0.670877713127364,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 1.9336632396807163,
+    "peer_avg": 2.2025810057732484,
+    "diff_pp": -0.26891776609253215,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 2.570756937707519,
+    "peer_avg": 2.781689742260022,
+    "diff_pp": -0.21093280455250296,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 3.289339528003943,
+    "peer_avg": 3.0102598893244696,
+    "diff_pp": 0.27907963867947316,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 3.3148173804677272,
+    "peer_avg": 4.421533379942008,
+    "diff_pp": -1.1067159994742806,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 14.789713375585434,
+    "peer_avg": 13.530150401329374,
+    "diff_pp": 1.2595629742560597,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 11.983224163811123,
+    "peer_avg": 12.952731807546607,
+    "diff_pp": -0.9695076437354846,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 2.6911961517300576,
+    "peer_avg": 3.5106217089553375,
+    "diff_pp": -0.81942555722528,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "CZE",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "CZE.1.0.0.0.ZCPIH",
+    "own_growth": 2.304387195157198,
+    "peer_avg": 4.010563106954415,
+    "diff_pp": -1.7061759117972173,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 14.212476132031892,
+    "peer_avg": 9.393460196070562,
+    "diff_pp": 4.81901593596133,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 9.970644802105477,
+    "peer_avg": 6.47878680296472,
+    "diff_pp": 3.4918579991407572,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 9.956443298969075,
+    "peer_avg": 8.733782324461819,
+    "diff_pp": 1.2226609745072565,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 9.082790514519568,
+    "peer_avg": 5.665489317789422,
+    "diff_pp": 3.417301196730145,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 5.244028932361711,
+    "peer_avg": 2.284604728426687,
+    "diff_pp": 2.959424203935024,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 4.67647659326238,
+    "peer_avg": 3.0179060213498397,
+    "diff_pp": 1.65857057191254,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 6.771003275995291,
+    "peer_avg": 4.554249654841665,
+    "diff_pp": 2.216753621153626,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 3.479640161771136,
+    "peer_avg": 2.1786457261278405,
+    "diff_pp": 1.3009944356432954,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 4.03513899918968,
+    "peer_avg": 2.5303829360755405,
+    "diff_pp": 1.5047560631141397,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 7.92695180582994,
+    "peer_avg": 2.4699839848564573,
+    "diff_pp": 5.4569678209734835,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 6.030771082935571,
+    "peer_avg": 4.798490526723623,
+    "diff_pp": 1.2322805562119479,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 4.024854962233082,
+    "peer_avg": 1.8364111231639575,
+    "diff_pp": 2.1884438390691248,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 4.731190284334086,
+    "peer_avg": 1.517728302813078,
+    "diff_pp": 3.213461981521008,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 3.919560567762015,
+    "peer_avg": 3.3764297722472065,
+    "diff_pp": 0.5431307955148084,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 5.664614058758177,
+    "peer_avg": 3.6490144301358476,
+    "diff_pp": 2.0155996286223297,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 1.7073014819561694,
+    "peer_avg": 1.2258043360532673,
+    "diff_pp": 0.48149714590290205,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 0.014502720348197329,
+    "peer_avg": 0.13662422604821348,
+    "diff_pp": -0.12212150570001615,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 0.0681859762492687,
+    "peer_avg": -0.25099208400072665,
+    "diff_pp": 0.31917806024999534,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 0.44503783595721824,
+    "peer_avg": -0.006455619808709567,
+    "diff_pp": 0.4514934557659278,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 2.3871149756593324,
+    "peer_avg": 1.82895904046038,
+    "diff_pp": 0.5581559351989525,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 2.91218567513718,
+    "peer_avg": 1.8764068606210937,
+    "diff_pp": 1.0357788145160862,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 3.4201374307352594,
+    "peer_avg": 2.4985629112507755,
+    "diff_pp": 0.921574519484484,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 3.375879883671229,
+    "peer_avg": 2.981413104102041,
+    "diff_pp": 0.39446677956918785,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 5.205314468275679,
+    "peer_avg": 3.791367684006023,
+    "diff_pp": 1.413946784269656,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 15.269479759883108,
+    "peer_avg": 13.370228273230149,
+    "diff_pp": 1.8992514866529593,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 17.033086492624385,
+    "peer_avg": 11.269444364608853,
+    "diff_pp": 5.763642128015531,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 3.714562061218185,
+    "peer_avg": 3.169499739125962,
+    "diff_pp": 0.5450623220922233,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "HUN",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "HUN.1.0.0.0.ZCPIH",
+    "own_growth": 4.4414466927698015,
+    "peer_avg": 3.2982099410835484,
+    "diff_pp": 1.1432367516862532,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 11.800312379084787,
+    "peer_avg": 10.197514780386262,
+    "diff_pp": 1.6027975986985243,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 7.185374072619699,
+    "peer_avg": 7.407210379459979,
+    "diff_pp": -0.22183630684028,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 10.074672462718116,
+    "peer_avg": 8.694372603212138,
+    "diff_pp": 1.3802998595059783,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 5.335024749244011,
+    "peer_avg": 6.914744572881275,
+    "diff_pp": -1.579719823637264,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 1.9336053969489786,
+    "peer_avg": 3.388079240230931,
+    "diff_pp": -1.4544738432819524,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 0.6913276216168107,
+    "peer_avg": 4.346289011898363,
+    "diff_pp": -3.654961390281552,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 3.602049616965153,
+    "peer_avg": 5.610567541185045,
+    "diff_pp": -2.008517924219892,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 2.1709612653640686,
+    "peer_avg": 2.614872024930196,
+    "diff_pp": -0.4439107595661276,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 1.2796958944096604,
+    "peer_avg": 3.4488639710022135,
+    "diff_pp": -2.169168076592553,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 2.602770142459554,
+    "peer_avg": 4.244711205979919,
+    "diff_pp": -1.641941063520365,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 4.1802597737076175,
+    "peer_avg": 5.4153276297996085,
+    "diff_pp": -1.235067856091991,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 3.994799286052908,
+    "peer_avg": 1.8464296818906822,
+    "diff_pp": 2.1483696041622258,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 2.650779054916974,
+    "peer_avg": 2.2111987126187818,
+    "diff_pp": 0.4395803422981923,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 3.8983657884726908,
+    "peer_avg": 3.3834946986769814,
+    "diff_pp": 0.5148710897957094,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 3.676255159729891,
+    "peer_avg": 4.311800729811943,
+    "diff_pp": -0.6355455700820523,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 0.8174894666398425,
+    "peer_avg": 1.5224083411587097,
+    "diff_pp": -0.7049188745188673,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 0.09673871534405798,
+    "peer_avg": 0.10921222771625994,
+    "diff_pp": -0.012473512372201956,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": -0.7019864537979092,
+    "peer_avg": 0.005732059348332689,
+    "diff_pp": -0.7077185131462419,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": -0.18569709718998517,
+    "peer_avg": 0.2037893579070249,
+    "diff_pp": -0.3894864550970101,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 1.6231109742484318,
+    "peer_avg": 2.08362704093068,
+    "diff_pp": -0.4605160666822483,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 1.161576669196407,
+    "peer_avg": 2.459943195934685,
+    "diff_pp": -1.298366526738278,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 2.1554680190443376,
+    "peer_avg": 2.920119381814416,
+    "diff_pp": -0.7646513627700786,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 3.6396290730491554,
+    "peer_avg": 2.8934967076427327,
+    "diff_pp": 0.7461323654064227,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 5.238831517895037,
+    "peer_avg": 3.780195334132904,
+    "diff_pp": 1.4586361837621333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 13.195631920227235,
+    "peer_avg": 14.061510886448772,
+    "diff_pp": -0.8658789662215369,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 10.840957130982076,
+    "peer_avg": 13.333487485156288,
+    "diff_pp": -2.492530354174212,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 3.6631566361689405,
+    "peer_avg": 3.1866348808090437,
+    "diff_pp": 0.4765217553598968,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "POL",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "POL.1.0.0.0.ZCPIH",
+    "own_growth": 3.349417047607184,
+    "peer_avg": 3.6622198228044205,
+    "diff_pp": -0.31280277519723665,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 6.68787326592426,
+    "peer_avg": 11.901661151439773,
+    "diff_pp": -5.213787885515513,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 10.445229418508205,
+    "peer_avg": 6.320591930830477,
+    "diff_pp": 4.124637487677728,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 12.190907853545664,
+    "peer_avg": 7.988960806269621,
+    "diff_pp": 4.201947047276042,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 7.153850465371292,
+    "peer_avg": 6.30846933417218,
+    "diff_pp": 0.8453811311991117,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 3.5003884590415257,
+    "peer_avg": 2.865818219533415,
+    "diff_pp": 0.6345702395081108,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 8.428594869550942,
+    "peer_avg": 1.7671999292536527,
+    "diff_pp": 6.661394940297289,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 7.480831315577063,
+    "peer_avg": 4.317640308314409,
+    "diff_pp": 3.163191007262655,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 2.786258037264755,
+    "peer_avg": 2.4097731009633008,
+    "diff_pp": 0.3764849363014542,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 4.266226034749265,
+    "peer_avg": 2.4533539242223457,
+    "diff_pp": 1.8128721105269197,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 1.8903788044668302,
+    "peer_avg": 4.482174985310827,
+    "diff_pp": -2.591796180843997,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 3.9340914650950465,
+    "peer_avg": 5.497383732670465,
+    "diff_pp": -1.5632922675754184,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 0.9221735174923529,
+    "peer_avg": 2.870638271410867,
+    "diff_pp": -1.9484647539185143,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 0.6979389469371045,
+    "peer_avg": 2.862145415278738,
+    "diff_pp": -2.1642064683416335,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 4.078626486104042,
+    "peer_avg": 3.3234077994665303,
+    "diff_pp": 0.7552186866375119,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 3.744141178155891,
+    "peer_avg": 4.2891720570032765,
+    "diff_pp": -0.5450308788473857,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 1.4634676513562983,
+    "peer_avg": 1.3070822795865578,
+    "diff_pp": 0.15638537176974054,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": -0.10028351263281499,
+    "peer_avg": 0.17488630370855093,
+    "diff_pp": -0.27516981634136595,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": -0.34453338235055364,
+    "peer_avg": -0.11341896446745252,
+    "diff_pp": -0.2311144178831011,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": -0.4837636173705584,
+    "peer_avg": 0.3031448646338826,
+    "diff_pp": -0.786908482004441,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 1.392109838027067,
+    "peer_avg": 2.160627419671135,
+    "diff_pp": -0.7685175816440681,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 2.533980672986158,
+    "peer_avg": 2.0024751946714345,
+    "diff_pp": 0.5315054783147235,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 2.7694637770004693,
+    "peer_avg": 2.715454129162372,
+    "diff_pp": 0.05400964783809714,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 2.0152707112530255,
+    "peer_avg": 3.434949494908109,
+    "diff_pp": -1.4196787836550837,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 2.820454153655305,
+    "peer_avg": 4.586321122212815,
+    "diff_pp": -1.7658669685575097,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 12.125339523877777,
+    "peer_avg": 14.418275018565259,
+    "diff_pp": -2.292935494687482,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 10.98415179903336,
+    "peer_avg": 13.285755929139194,
+    "diff_pp": -2.3016041301058348,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 3.154146429478888,
+    "peer_avg": 3.3563049497057276,
+    "diff_pp": -0.20215852022683967,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  },
+  {
+    "country": "SVK",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "hicp_index",
+    "source": "ameco",
+    "source_series": "SVK.1.0.0.0.ZCPIH",
+    "own_growth": 4.240825580486263,
+    "peer_avg": 3.365083645178061,
+    "diff_pp": 0.8757419353082017,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-11-24"
+  }
+]
