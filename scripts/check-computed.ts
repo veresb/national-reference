@@ -559,6 +559,59 @@ await requireFresh(OWN_CHANGES_INDEX_FILE, ownChangesIndex(), "npm run compute:v
   else console.log(`check: health spending current = government + private + external in ${compared} country-years (largest external: ${worst?.country} ${worst?.year} ${worst?.ext.toFixed(4)} pp) OK`);
 }
 
+// ---- Eurostat series (Labour, Living standards) -------------------------------------
+
+// Known values, computed by hand in a separate Python script (not through this code) from
+// the raw Eurostat responses in data/raw/eurostat, vintages: une_rt_a 2026-12-10, ilc_di12
+// 2026-11-12, ilc_peps01n 2026-12-08, prc_ppp_ind_1 2026-12-17. They check the arithmetic,
+// the weighting and the lags, not the data.
+//  - Unemployment rate (une_rt_a), 2015: HU 6.6, CZ 5.1, PL 7.7, SK 11.5 -> gap -1.5 pp;
+//    gaps 2009 +0.63333, 2010 +0.26667, 2011 +0.63333; Bajnai days 260 (2009) and 148 (2010)
+//    -> average gap +0.5003 (t) and +0.3997 (t+1).
+//  - Gini (ilc_di12), 2015: HU 28.2, CZ 25.0, PL 30.6, SK 23.7 -> gap +1.7667 points.
+//  - AROPE (ilc_peps01n), 2019: HU 21.1, CZ 12.1, PL 17.9, SK 14.8 -> gap +6.1667 pp.
+//  - AIC per capita in PPS (prc_ppp_ind_1, A01), 2015: HU 63, CZ 82, PL 77, SK 74 -> index 81.12.
+{
+  const diffOf = (indicator: string, series: string) => {
+    const stat = DIFF_STATS.find((x) => x.indicator === indicator && x.series === series);
+    if (!stat) throw new Error(`No diff statistic ${indicator} ${series}`);
+    return { results: diffs.get(stat.file), summary: diffSummaries.get(stat.file) };
+  };
+  const hun = (results: DiffVsPeers[] | undefined, year: number) =>
+    results?.find((r) => r.country === "HUN" && r.year === year && r.peer_group === "V4");
+
+  const une = diffOf("unemployment_rate", "une_rt_a");
+  requireClose("diff_vs_peers unemployment_rate HUN 2015 V4 diff_pp", hun(une.results, 2015)?.diff_pp, -1.5, 0.0001);
+  const bajnai = une.summary?.records.find((r) => r.cabinet_key === "HUN-2009-bajnai");
+  requireClose("unemployment_rate cabinet summary HUN-2009-bajnai lag 0", bajnai?.provisional_avg_vs_v4, 0.5003, 0.0001);
+  requireClose("unemployment_rate cabinet summary HUN-2009-bajnai lag 1", bajnai?.lag1.provisional_avg_vs_v4, 0.3997, 0.0001);
+  // The series start in 2009 and end in 2025: nothing before Gyurcsány II (105 days covered
+  // of 1,042, under the qualifying threshold) and nothing for Magyar; Orbán V is qualified.
+  checkUnqualified("unemployment_rate", une.summary, {
+    lag0: ["HUN-1988-nemeth", "HUN-1990-antall", "HUN-1993-boross", "HUN-1994-horn", "HUN-1998-orban-1", "HUN-2002-medgyessy", "HUN-2004-gyurcsany-1", "HUN-2006-gyurcsany-2", "HUN-2026-magyar"],
+    lag1: ["HUN-1988-nemeth", "HUN-1990-antall", "HUN-1993-boross", "HUN-1994-horn", "HUN-1998-orban-1", "HUN-2002-medgyessy", "HUN-2004-gyurcsany-1", "HUN-2026-magyar"],
+  });
+
+  requireClose("diff_vs_peers gini HUN 2015 V4 diff_pp", hun(diffOf("gini", "ilc_di12").results, 2015)?.diff_pp, 1.7667, 0.0001);
+
+  const arope2019 = hun(diffOf("arope", "ilc_peps01n").results, 2019);
+  requireClose("diff_vs_peers arope HUN 2019 V4 diff_pp", arope2019?.diff_pp, 6.1667, 0.0001);
+  // Eurostat flags HU 2019 "b" (break in time series); it must reach the computed record as an inherited note.
+  if (!arope2019?.notes_inherited?.some((n) => n.country === "HUN" && n.codes.includes("break_in_series"))) {
+    failures.push("diff_vs_peers arope HUN 2019: Eurostat break flag not inherited");
+  } else {
+    console.log("check: diff_vs_peers arope HUN 2019 carries the inherited break_in_series note OK");
+  }
+
+  const aic = LEVEL_STATS.find((x) => x.indicator === "aic_pc_pps_eu");
+  requireClose(
+    "level_vs_peers aic_pc_pps_eu HUN 2015 V4 index",
+    (aic ? levels.get(aic.file) : undefined)?.find((r) => r.country === "HUN" && r.year === 2015 && r.peer_group === "V4")?.index,
+    81.12,
+    0.01,
+  );
+}
+
 // ---- cabinet register (Cabinets section) ---------------------------------------------
 
 const register = await registerFromDisk();

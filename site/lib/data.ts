@@ -151,7 +151,7 @@ export interface SourceVintage {
 
 /** The vintage(s) of each source's processed file for a country. */
 export function vintages(country: string): SourceVintage[] {
-  const sources: SourceKey[] = ["worldbank", "ameco", "ksh"];
+  const sources: SourceKey[] = ["worldbank", "ameco", "ksh", "eurostat"];
   return sources.flatMap((source) => {
     let records: ObservationRecord[];
     try {
@@ -256,6 +256,29 @@ export function gdpVsPeers(country: string, peerGroup: string): EconomyData {
   };
 }
 
+/**
+ * A Eurostat rate: the default (current) series and, where Eurostat keeps one, the earlier
+ * series on the previous methodology (a separate series, never spliced), each with its
+ * raw values for the country and its statistic vs peers.
+ */
+export interface EurostatRate {
+  current: DiffStatData;
+  currentRaw: Map<number, ObservationRecord>;
+  previous?: DiffStatData;
+  previousRaw?: Map<number, ObservationRecord>;
+}
+
+export function eurostatRate(country: string, peerGroup: string, indicator: string): EurostatRate {
+  const raw = (d: DiffStatData) => rawSeries(country, d.source, indicator, d.series);
+  const current = diffStat(country, peerGroup, indicator);
+  const others = readJson<IndexEntry[]>(join(COMPUTED_DIR, "diff_vs_peers.index.json")).filter(
+    (e) => e.indicator === indicator && e.peer_group === peerGroup && !e.default,
+  );
+  if (others.length > 1) throw new Error(`${indicator}: expected at most one earlier series, found ${others.length}`);
+  const previous = others[0] ? diffStat(country, peerGroup, indicator, others[0].series) : undefined;
+  return { current, currentRaw: raw(current), ...(previous ? { previous, previousRaw: raw(previous) } : {}) };
+}
+
 export interface LabourData {
   /** KSH table 20.1.1.63, year -> record. */
   grossEarnings: Map<number, ObservationRecord>;
@@ -265,6 +288,9 @@ export interface LabourData {
   realCompensation: Map<number, ObservationRecord>;
   /** Growth vs peers: the default series (RWCDC) first, then the others (RWCDV). */
   compensation: GrowthStatData[];
+  /** Eurostat Labour Force Survey rates: unemployment (15-74) and employment (20-64). */
+  unemployment: EurostatRate;
+  employment: EurostatRate;
 }
 
 export function labourData(country: string, peerGroup: string): LabourData {
@@ -282,6 +308,8 @@ export function labourData(country: string, peerGroup: string): LabourData {
     cpiIndex: ksh("cpi_yoy"),
     realCompensation: rawSeries(country, "ameco", "real_compensation_per_employee", ownSeries),
     compensation: [def, ...others],
+    unemployment: eurostatRate(country, peerGroup, "unemployment_rate"),
+    employment: eurostatRate(country, peerGroup, "employment_rate"),
   };
 }
 
@@ -314,9 +342,9 @@ export interface DiffStatData {
   byCabinet: CabinetSummaryFile;
 }
 
-/** The default level-difference statistic (own minus peers, in pp) for an indicator. */
-export function diffStat(country: string, peerGroup: string, indicator: string): DiffStatData {
-  const stat = defaultStat("diff_vs_peers.index.json", indicator, peerGroup);
+/** A level-difference statistic (own minus peers, in pp) for an indicator: the default series unless one is named. */
+export function diffStat(country: string, peerGroup: string, indicator: string, series?: string): DiffStatData {
+  const stat = findStat("diff_vs_peers.index.json", indicator, peerGroup, series);
   return {
     indicator,
     source: stat.source as SourceKey,
@@ -433,6 +461,26 @@ export function economyExtraData(country: string, peerGroup: string): EconomyExt
     inflationVsPeers: growthStat(country, peerGroup, "hicp_index"),
     exchangeRate: onlySeries(country, "ameco", "eur_exchange_rate"),
     exchangeChange: ownChange(country, "eur_exchange_rate"),
+  };
+}
+
+export interface LivingStandardsData {
+  /** Eurostat price level and real expenditure per capita in PPS, EU27 (2020) = 100: the series the statistic uses. */
+  aic: Map<number, ObservationRecord>;
+  gdpPps: Map<number, ObservationRecord>;
+  aicVsPeers: LevelStatData;
+  gini: EurostatRate;
+  arope: EurostatRate;
+}
+
+export function livingStandardsData(country: string, peerGroup: string): LivingStandardsData {
+  const aicVsPeers = levelStat(country, peerGroup, "aic_pc_pps_eu");
+  return {
+    aic: rawSeries(country, aicVsPeers.source, "aic_pc_pps_eu", aicVsPeers.series),
+    gdpPps: onlySeries(country, "eurostat", "gdp_pc_pps_eu"),
+    aicVsPeers,
+    gini: eurostatRate(country, peerGroup, "gini"),
+    arope: eurostatRate(country, peerGroup, "arope"),
   };
 }
 

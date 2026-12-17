@@ -41,10 +41,16 @@ export type IndicatorKey =
   | "gg_expenditure_gdp"
   | "gfcf_gdp"
   | "hicp_index"
-  | "eur_exchange_rate";
+  | "eur_exchange_rate"
+  | "unemployment_rate"
+  | "employment_rate"
+  | "aic_pc_pps_eu"
+  | "gdp_pc_pps_eu"
+  | "gini"
+  | "arope";
 
 /** Identifier of the providing body. */
-export type SourceKey = "worldbank" | "ameco" | "ksh";
+export type SourceKey = "worldbank" | "ameco" | "ksh" | "eurostat";
 
 /** Normalised footnote codes; "other" when a footnote fits none of the named ones. */
 export type NoteCode = "break_in_series" | "estimated" | "preliminary" | "other";

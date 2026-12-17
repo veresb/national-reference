@@ -38,5 +38,15 @@
     "series": "SH.XPD.GHED.PP.CD",
     "default": true,
     "cabinet_summary_file": "cabinet_summary_level_vs_peers.health_exp_gov_pc_ppp.SH.XPD.GHED.PP.CD.json"
+  },
+  {
+    "file": "level_vs_peers.aic_pc_pps_eu.prc_ppp_ind_1.A01.json",
+    "type": "level_index",
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "series": "prc_ppp_ind_1.A01",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_level_vs_peers.aic_pc_pps_eu.prc_ppp_ind_1.A01.json"
   }
 ]

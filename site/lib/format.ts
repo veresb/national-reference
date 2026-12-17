@@ -65,7 +65,7 @@ export function longDate(iso: string): string {
   return `${d} ${MONTHS[m! - 1]} ${y}`;
 }
 
-export const SOURCE_NAMES: Record<string, string> = { worldbank: "World Bank", ameco: "AMECO", ksh: "KSH" };
+export const SOURCE_NAMES: Record<string, string> = { worldbank: "World Bank", ameco: "AMECO", ksh: "KSH", eurostat: "Eurostat" };
 export const COUNTRY_SHORT: Record<string, string> = { HUN: "HU", CZE: "CZ", POL: "PL", SVK: "SK" };
 export const COUNTRY_NAMES: Record<string, string> = { HUN: "Hungary", CZE: "Czechia", POL: "Poland", SVK: "Slovakia" };
 
@@ -86,6 +86,12 @@ export const INDICATOR_LABELS: Record<string, string> = {
   gfcf_gdp: "investment rate (% of GDP)",
   hicp_index: "HICP inflation",
   eur_exchange_rate: "exchange rate against the euro",
+  unemployment_rate: "unemployment rate",
+  employment_rate: "employment rate",
+  aic_pc_pps_eu: "actual individual consumption per capita",
+  gdp_pc_pps_eu: "GDP per capita (PPS)",
+  gini: "Gini coefficient",
+  arope: "at-risk-of-poverty-or-social-exclusion rate",
 };
 
 /** National currency codes, for the exchange rate columns. */

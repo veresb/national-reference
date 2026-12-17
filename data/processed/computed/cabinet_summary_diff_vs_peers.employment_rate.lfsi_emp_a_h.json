@@ -1,0 +1,668 @@
+{
+  "as_of": "2026-09-23",
+  "records": [
+    {
+      "cabinet_key": "HUN-1988-nemeth",
+      "cabinet_name": "Németh-kormány",
+      "prime_minister": "Németh Miklós",
+      "formation_date": "1988-11-24",
+      "end_date": "1990-05-22",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 142,
+      "days_covered": 0,
+      "provisional_avg_vs_v4": null,
+      "years_used": [],
+      "flags": [],
+      "qualified": false,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 0,
+        "provisional_avg_vs_v4": null,
+        "years_used": [],
+        "diff_years_used": [],
+        "flags": [],
+        "qualified": false
+      }
+    },
+    {
+      "cabinet_key": "HUN-1990-antall",
+      "cabinet_name": "Antall-kormány",
+      "prime_minister": "Antall József",
+      "formation_date": "1990-05-23",
+      "end_date": "1993-12-20",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 1308,
+      "days_covered": 0,
+      "provisional_avg_vs_v4": null,
+      "years_used": [],
+      "flags": [],
+      "qualified": false,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 0,
+        "provisional_avg_vs_v4": null,
+        "years_used": [],
+        "diff_years_used": [],
+        "flags": [],
+        "qualified": false
+      }
+    },
+    {
+      "cabinet_key": "HUN-1993-boross",
+      "cabinet_name": "Boross-kormány",
+      "prime_minister": "Boross Péter",
+      "formation_date": "1993-12-21",
+      "end_date": "1994-07-14",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 206,
+      "days_covered": 0,
+      "provisional_avg_vs_v4": null,
+      "years_used": [],
+      "flags": [],
+      "qualified": false,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 0,
+        "provisional_avg_vs_v4": null,
+        "years_used": [],
+        "diff_years_used": [],
+        "flags": [],
+        "qualified": false
+      }
+    },
+    {
+      "cabinet_key": "HUN-1994-horn",
+      "cabinet_name": "Horn-kormány",
+      "prime_minister": "Horn Gyula",
+      "formation_date": "1994-07-15",
+      "end_date": "1998-07-07",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 1454,
+      "days_covered": 188,
+      "provisional_avg_vs_v4": -9.866666666666674,
+      "years_used": [
+        1998
+      ],
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "HUN",
+          "codes": [
+            "estimated"
+          ]
+        },
+        {
+          "country": "POL",
+          "codes": [
+            "estimated"
+          ]
+        }
+      ],
+      "qualified": false,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 553,
+        "provisional_avg_vs_v4": -8.518143459915617,
+        "years_used": [
+          1997,
+          1998
+        ],
+        "diff_years_used": [
+          1998,
+          1999
+        ],
+        "flags": [],
+        "notes_inherited": [
+          {
+            "country": "HUN",
+            "codes": [
+              "estimated"
+            ]
+          },
+          {
+            "country": "POL",
+            "codes": [
+              "estimated"
+            ]
+          },
+          {
+            "country": "SVK",
+            "codes": [
+              "break_in_series"
+            ]
+          }
+        ],
+        "qualified": true
+      }
+    },
+    {
+      "cabinet_key": "HUN-1998-orban-1",
+      "cabinet_name": "Első Orbán-kormány",
+      "prime_minister": "Orbán Viktor",
+      "formation_date": "1998-07-08",
+      "end_date": "2002-05-26",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 1419,
+      "days_covered": 1419,
+      "provisional_avg_vs_v4": -4.9341085271317855,
+      "years_used": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "HUN",
+          "codes": [
+            "break_in_series",
+            "estimated"
+          ]
+        },
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series",
+            "estimated"
+          ]
+        },
+        {
+          "country": "SVK",
+          "codes": [
+            "break_in_series"
+          ]
+        }
+      ],
+      "qualified": true,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 1419,
+        "provisional_avg_vs_v4": -3.538642236316658,
+        "years_used": [
+          1998,
+          1999,
+          2000,
+          2001,
+          2002
+        ],
+        "diff_years_used": [
+          1999,
+          2000,
+          2001,
+          2002,
+          2003
+        ],
+        "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "break_in_series",
+              "estimated"
+            ]
+          },
+          {
+            "country": "SVK",
+            "codes": [
+              "break_in_series"
+            ]
+          },
+          {
+            "country": "HUN",
+            "codes": [
+              "break_in_series"
+            ]
+          }
+        ],
+        "qualified": true
+      }
+    },
+    {
+      "cabinet_key": "HUN-2002-medgyessy",
+      "cabinet_name": "Medgyessy-kormány",
+      "prime_minister": "Medgyessy Péter",
+      "formation_date": "2002-05-27",
+      "end_date": "2004-10-03",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 861,
+      "days_covered": 861,
+      "provisional_avg_vs_v4": -1.9900116144018594,
+      "years_used": [
+        2002,
+        2003,
+        2004
+      ],
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series"
+          ]
+        },
+        {
+          "country": "SVK",
+          "codes": [
+            "break_in_series"
+          ]
+        }
+      ],
+      "qualified": true,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 861,
+        "provisional_avg_vs_v4": -1.876074332171891,
+        "years_used": [
+          2002,
+          2003,
+          2004
+        ],
+        "diff_years_used": [
+          2003,
+          2004,
+          2005
+        ],
+        "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "break_in_series"
+            ]
+          },
+          {
+            "country": "SVK",
+            "codes": [
+              "break_in_series"
+            ]
+          }
+        ],
+        "qualified": true
+      }
+    },
+    {
+      "cabinet_key": "HUN-2004-gyurcsany-1",
+      "cabinet_name": "Első Gyurcsány-kormány",
+      "prime_minister": "Gyurcsány Ferenc",
+      "formation_date": "2004-10-04",
+      "end_date": "2006-06-08",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 613,
+      "days_covered": 613,
+      "provisional_avg_vs_v4": -2.423164763458398,
+      "years_used": [
+        2004,
+        2005,
+        2006
+      ],
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series"
+          ]
+        }
+      ],
+      "qualified": true,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 613,
+        "provisional_avg_vs_v4": -3.5163675910821084,
+        "years_used": [
+          2004,
+          2005,
+          2006
+        ],
+        "diff_years_used": [
+          2005,
+          2006,
+          2007
+        ],
+        "flags": [],
+        "qualified": true
+      }
+    },
+    {
+      "cabinet_key": "HUN-2006-gyurcsany-2",
+      "cabinet_name": "Második Gyurcsány-kormány",
+      "prime_minister": "Gyurcsány Ferenc",
+      "formation_date": "2006-06-09",
+      "end_date": "2009-04-15",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 1042,
+      "days_covered": 1042,
+      "provisional_avg_vs_v4": -5.653774792066539,
+      "years_used": [
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "flags": [],
+      "qualified": true,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 1042,
+        "provisional_avg_vs_v4": -6.744689699296226,
+        "years_used": [
+          2006,
+          2007,
+          2008,
+          2009
+        ],
+        "diff_years_used": [
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "break_in_series"
+            ]
+          }
+        ],
+        "qualified": true
+      }
+    },
+    {
+      "cabinet_key": "HUN-2009-bajnai",
+      "cabinet_name": "Bajnai-kormány",
+      "prime_minister": "Bajnai Gordon",
+      "formation_date": "2009-04-16",
+      "end_date": "2010-05-28",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 408,
+      "days_covered": 408,
+      "provisional_avg_vs_v4": -7.021895424836601,
+      "years_used": [
+        2009,
+        2010
+      ],
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series"
+          ]
+        }
+      ],
+      "qualified": true,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 408,
+        "provisional_avg_vs_v4": -6.484967320261432,
+        "years_used": [
+          2009,
+          2010
+        ],
+        "diff_years_used": [
+          2010,
+          2011
+        ],
+        "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "break_in_series"
+            ]
+          },
+          {
+            "country": "CZE",
+            "codes": [
+              "break_in_series"
+            ]
+          },
+          {
+            "country": "SVK",
+            "codes": [
+              "break_in_series"
+            ]
+          }
+        ],
+        "qualified": true
+      }
+    },
+    {
+      "cabinet_key": "HUN-2010-orban-2",
+      "cabinet_name": "Második Orbán-kormány",
+      "prime_minister": "Orbán Viktor",
+      "formation_date": "2010-05-29",
+      "end_date": "2014-06-05",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 1469,
+      "days_covered": 1469,
+      "provisional_avg_vs_v4": -5.2407533469480345,
+      "years_used": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series"
+          ]
+        },
+        {
+          "country": "CZE",
+          "codes": [
+            "break_in_series"
+          ]
+        },
+        {
+          "country": "SVK",
+          "codes": [
+            "break_in_series"
+          ]
+        }
+      ],
+      "qualified": true,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 1469,
+        "provisional_avg_vs_v4": -4.032652598139324,
+        "years_used": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "diff_years_used": [
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "flags": [],
+        "notes_inherited": [
+          {
+            "country": "CZE",
+            "codes": [
+              "break_in_series"
+            ]
+          },
+          {
+            "country": "SVK",
+            "codes": [
+              "break_in_series"
+            ]
+          }
+        ],
+        "qualified": true
+      }
+    },
+    {
+      "cabinet_key": "HUN-2014-orban-3",
+      "cabinet_name": "Harmadik Orbán-kormány",
+      "prime_minister": "Orbán Viktor",
+      "formation_date": "2014-06-06",
+      "end_date": "2018-05-17",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 1442,
+      "days_covered": 1442,
+      "provisional_avg_vs_v4": -0.7762367082755469,
+      "years_used": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "flags": [],
+      "qualified": true,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 1442,
+        "provisional_avg_vs_v4": -0.43458159963014825,
+        "years_used": [
+          2014,
+          2015,
+          2016,
+          2017,
+          2018
+        ],
+        "diff_years_used": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019
+        ],
+        "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "break_in_series"
+            ]
+          }
+        ],
+        "qualified": true
+      }
+    },
+    {
+      "cabinet_key": "HUN-2018-orban-4",
+      "cabinet_name": "Negyedik Orbán-kormány",
+      "prime_minister": "Orbán Viktor",
+      "formation_date": "2018-05-18",
+      "end_date": "2022-05-23",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 1467,
+      "days_covered": 959,
+      "provisional_avg_vs_v4": -0.16812652068126782,
+      "years_used": [
+        2018,
+        2019,
+        2020
+      ],
+      "flags": [],
+      "notes_inherited": [
+        {
+          "country": "POL",
+          "codes": [
+            "break_in_series"
+          ]
+        }
+      ],
+      "qualified": true,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 593,
+        "provisional_avg_vs_v4": -0.10511523327712147,
+        "years_used": [
+          2018,
+          2019
+        ],
+        "diff_years_used": [
+          2019,
+          2020
+        ],
+        "flags": [],
+        "notes_inherited": [
+          {
+            "country": "POL",
+            "codes": [
+              "break_in_series"
+            ]
+          }
+        ],
+        "qualified": true
+      }
+    },
+    {
+      "cabinet_key": "HUN-2022-orban-5",
+      "cabinet_name": "Ötödik Orbán-kormány",
+      "prime_minister": "Orbán Viktor",
+      "formation_date": "2022-05-24",
+      "end_date": "2026-05-12",
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 1450,
+      "days_covered": 0,
+      "provisional_avg_vs_v4": null,
+      "years_used": [],
+      "flags": [],
+      "qualified": false,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 0,
+        "provisional_avg_vs_v4": null,
+        "years_used": [],
+        "diff_years_used": [],
+        "flags": [],
+        "qualified": false
+      }
+    },
+    {
+      "cabinet_key": "HUN-2026-magyar",
+      "cabinet_name": "Magyar-kormány",
+      "prime_minister": "Magyar Péter",
+      "formation_date": "2026-05-13",
+      "end_date": null,
+      "peer_group": "V4",
+      "source_series": "lfsi_emp_a_h",
+      "days_total": 134,
+      "days_covered": 0,
+      "provisional_avg_vs_v4": null,
+      "years_used": [],
+      "flags": [],
+      "qualified": false,
+      "lag1": {
+        "lag": 1,
+        "days_covered": 0,
+        "provisional_avg_vs_v4": null,
+        "years_used": [],
+        "diff_years_used": [],
+        "flags": [],
+        "qualified": false
+      }
+    }
+  ]
+}

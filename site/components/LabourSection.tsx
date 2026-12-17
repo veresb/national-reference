@@ -1,6 +1,6 @@
 import { QUALIFYING_DAYS } from "../../scripts/lib/qualification.ts";
 import type { Cabinet, CabinetYears, GrowthStatData, LabourData, ObservationRecord } from "../lib/data.ts";
-import { COUNTRY_SHORT, MARK, fixed2, notesText, sign, signed, whole, yoyChange } from "../lib/format.ts";
+import { COUNTRY_SHORT, MARK, fixed1, fixed2, notesText, sign, signed, whole, yoyChange } from "../lib/format.ts";
 import {
   CabinetCell,
   CabinetHead,
@@ -20,6 +20,7 @@ import {
   YearHead,
   rawNotes,
 } from "./parts.tsx";
+import { LabourRates } from "./LabourRates.tsx";
 import { Th } from "./Th.tsx";
 
 const LABEL = "real compensation per employee";
@@ -61,6 +62,8 @@ export function LabourSection({
     ["gross earnings (KSH)", data.grossEarnings],
     ["real earnings index (KSH)", data.realEarningsIndex],
     ["consumer price index (KSH)", data.cpiIndex],
+    ["unemployment rate (Eurostat)", data.unemployment.currentRaw],
+    ["employment rate (Eurostat)", data.employment.currentRaw],
     [`real compensation (AMECO ${mainName})`, data.realCompensation],
   ];
   const sourceNotes = standardYears.flatMap((year) => rawNotes(year, own, rawLabels));
@@ -96,7 +99,9 @@ export function LabourSection({
       <TableTitle first>Standard</TableTitle>
       <Caption>
         {own}&apos;s own values. KSH STADAT table 20.1.1.63, vintage {vintageOf([...data.grossEarnings.values()])}; AMECO series{" "}
-        {mainName}, vintage {vintageOf([...data.realCompensation.values()])} (actual values only).
+        {mainName}, vintage {vintageOf([...data.realCompensation.values()])} (actual values only); Eurostat Labour Force Survey rates (
+        {data.unemployment.current.series}, {data.employment.current.series}), vintage{" "}
+        {vintageOf([...data.unemployment.currentRaw.values(), ...data.employment.currentRaw.values()])}.
       </Caption>
       <div className="overflow-x-auto">
         <table className="stats" id="labour-standard">
@@ -124,6 +129,20 @@ export function LabourSection({
                 className="num"
               >
                 Consumer prices change (KSH)
+              </Th>
+              <Th
+                id="ls-unemp"
+                tip={`${own}'s unemployment rate, aged 15–74, as a percentage of the labour force (Eurostat, Labour Force Survey; current series from 2009).`}
+                className="num"
+              >
+                Unemployment rate (Eurostat)
+              </Th>
+              <Th
+                id="ls-emp"
+                tip={`${own}'s employment rate, aged 20–64, as a percentage of the population (Eurostat, Labour Force Survey; current series from 2009).`}
+                className="num"
+              >
+                Employment rate (Eurostat)
               </Th>
               <Th
                 id="ls-comp"
@@ -160,6 +179,8 @@ export function LabourSection({
                   <RawCell col="ls-gross" record={data.grossEarnings.get(year)} format={whole} />
                   <RawCell col="ls-real" record={data.realEarningsIndex.get(year)} format={(v) => <span className={sign(v - 100)}>{yoyChange(v)}</span>} />
                   <RawCell col="ls-cpi" record={data.cpiIndex.get(year)} format={yoyChange} />
+                  <RawCell col="ls-unemp" record={data.unemployment.currentRaw.get(year)} format={fixed1} />
+                  <RawCell col="ls-emp" record={data.employment.currentRaw.get(year)} format={fixed1} />
                   <RawCell col="ls-comp" record={data.realCompensation.get(year)} format={fixed2} />
                   <td className="num" data-cell="ls-comp-growth">
                     {g ? <Signed n={g.own_growth} /> : <Na />}
@@ -175,7 +196,7 @@ export function LabourSection({
         KSH gross earnings: the KSH table draws a line above 2018 and above 2019 in the earnings level columns (&quot;data separated by a
         line have limited comparability&quot;), marked {MARK.notes}. From 2019 the data cover all employers; earlier years cover enterprises
         with at least 5 employees, all budgetary institutions and non-profits significant for employment. &quot;—&quot;: no value (AMECO
-        real compensation starts in 1995, its growth vs {pg} in 1996).
+        real compensation starts in 1995, its growth vs {pg} in 1996; the Eurostat rates in this table start in 2009, see the earlier series below).
       </Note>
       <NotesList label="Source footnotes" items={sourceNotes} />
 
@@ -304,6 +325,15 @@ export function LabourSection({
         with full terms. &quot;—&quot;: no days covered (real compensation starts in 1996).
       </Note>
       <NotesList label="Inherited source notes" items={cabinetNotes} />
+
+      <LabourRates
+        unemployment={data.unemployment}
+        employment={data.employment}
+        cabinets={cabinets}
+        cabinetYears={cabinetYears}
+        peerGroup={peerGroup}
+        country={country}
+      />
 
       <Note>
         Compensation per employee includes employers&apos; social contributions, so changes in the employer contribution rate move it, notably

@@ -12,6 +12,7 @@ data/raw/          unmodified source payloads, exactly as downloaded
                    mun0191.html        the table's web page, kept for its "last updated" date
   magyarkozlony/    MK_<year>_<issue>.pdf  Magyar Közlöny issues cited by data/manual/cabinets.csv
   wikipedia/       <article>.rev<id>.json  hu.wikipedia API responses (wikitext) pinned to a revision
+  eurostat/        <dataset>.json      one Eurostat JSON-stat response per dataset (V4 only, filtered server-side)
   parlgov/         view_cabinet.csv    ParlGov cabinets and parties, all countries, unmodified
                    view_cabinet.manifest.json  where it came from: URL, retrieval date, size, SHA-256
 data/manual/       hand-maintained, reviewed by hand; not produced by any script
@@ -24,7 +25,7 @@ data/manual/       hand-maintained, reviewed by hand; not produced by any script
   cabinet_parties_manual.csv           party records ParlGov lacks, and hand corrections to ParlGov
   party_display_names.csv              ParlGov party codes -> names shown on the site
 data/processed/    normalised records
-  <ISO3>/<source>.json                 worldbank.json and ameco.json for HUN, CZE, POL, SVK; ksh.json for HUN
+  <ISO3>/<source>.json                 worldbank.json, ameco.json and eurostat.json for HUN, CZE, POL, SVK; ksh.json for HUN
   HUN/cabinet_years.json               days in office per cabinet per year (from data/manual/cabinets.csv)
   HUN/parlgov_cabinets.json            Hungary's ParlGov cabinets and governing parties
   computed/growth_vs_peers.json        GDP per capita growth versus the peer-group average
@@ -43,12 +44,12 @@ data/processed/    normalised records
   computed/cabinet_register.json       per cabinet: dates, days, formation citation, governing parties
 ```
 
-Regenerate with `npm run ingest` (or `npm run ingest:worldbank` / `ingest:ameco` / `ingest:ksh`).
+Regenerate with `npm run ingest` (or `npm run ingest:worldbank` / `ingest:ameco` / `ingest:eurostat` / `ingest:ksh`).
 World Bank footnotes are refreshed separately with `npm run fetch:wdi-footnotes`, followed by
 `npm run ingest:worldbank`.
 Each script replaces its own raw files and its own processed files and touches nothing else.
 
-The World Bank and AMECO ingests take ISO3 country codes as arguments and default to the V4
+The World Bank, AMECO and Eurostat ingests take ISO3 country codes as arguments and default to the V4
 (HUN, CZE, POL, SVK): `npm run ingest:worldbank -- CZE POL` ingests only those two. They write
 one processed file per country. World Bank raw files are also per country. AMECO has one raw
 archive covering all countries, which is shared. The KSH ingest is Hungary-only, since KSH is
@@ -75,10 +76,10 @@ Each file is a JSON array of records sorted by indicator, source, source_series 
 | Field | Type | Meaning |
 |---|---|---|
 | `country` | string | ISO 3166-1 alpha-3 code, e.g. `HUN`. |
-| `indicator` | string | Our stable indicator key: `gdp_pc_ppp`, `gdp_ppp`, `population`, `tfr`, `life_expectancy`, `real_compensation_per_employee`, `gross_earnings_monthly`, `real_earnings_index_yoy`, `cpi_yoy`, `health_exp_*` (see below), `gg_net_lending_gdp`, `gg_gross_debt_gdp`, `gg_revenue_gdp`, `gg_expenditure_gdp`, `gfcf_gdp`, `hicp_index`, `eur_exchange_rate`. |
+| `indicator` | string | Our stable indicator key: `gdp_pc_ppp`, `gdp_ppp`, `population`, `tfr`, `life_expectancy`, `real_compensation_per_employee`, `gross_earnings_monthly`, `real_earnings_index_yoy`, `cpi_yoy`, `health_exp_*` (see below), `gg_net_lending_gdp`, `gg_gross_debt_gdp`, `gg_revenue_gdp`, `gg_expenditure_gdp`, `gfcf_gdp`, `hicp_index`, `eur_exchange_rate`; and the Eurostat indicators `unemployment_rate`, `employment_rate`, `aic_pc_pps_eu`, `gdp_pc_pps_eu`, `gini`, `arope`. |
 | `year` | integer | Calendar year of the observation. |
 | `value` | number | Value as published. Missing source values (null / `NA`) produce no record; there are no zero placeholders. |
-| `source` | string | Providing body: `worldbank`, `ameco`, `ksh`. |
+| `source` | string | Providing body: `worldbank`, `ameco`, `ksh`, `eurostat`. |
 | `source_series` | string | The source's own series code, e.g. `NY.GDP.PCAP.PP.KD`, `HUN.3.1.0.0.RWCDC`. KSH publishes no per-column codes, so KSH records use the table identifier (`20.1.1.63`). |
 | `unit` | string | Human-readable unit. When the source's unit field is empty (World Bank), it comes from the trailing parenthetical of the series name, which is the only place the base year appears. A World Bank series whose name has no parenthetical (`SP.POP.TOTL`, "Population, total") has its unit stated in `WB_SERIES` instead (`people`); the ingest fails if a series has both. |
 | `vintage` | string | The source's own last-updated date (YYYY-MM-DD). World Bank: the response header's `lastupdated`. AMECO: the modification date of the chapter's `AMECO<N>.TXT` inside its archive (chapters are published on different days, so vintages differ between chapters). KSH: the "Utolsó frissítés" (last updated) date stated on the table's web page. |
@@ -271,6 +272,57 @@ wage costs ("Csak a bérköltség terhére kifizetett összegeket tartalmazza").
 
 Source of the earnings data, per KSH: the institutional labour statistics data collection
 system (intézményi munkaügy-statisztikai adatgyűjtési rendszer).
+
+### Eurostat (dissemination API, JSON-stat 2.0)
+
+`npm run ingest:eurostat` makes one request per dataset, strictly one at a time with a pause
+between them, filtered server-side to the V4 (`geo` HU, CZ, PL, SK; mapped to ISO3) and to the
+dimensions below, with the shared retry/backoff (`fetchOk`). The raw responses are saved
+unmodified as `data/raw/eurostat/<dataset>.json`. The **vintage** is the dataset's own `updated`
+date (one per response, so the four countries always share it). `source_series` is the dataset
+code (`prc_ppp_ind_1.A01` / `.GDP` where one response holds two series). Nothing is forecast.
+Requests are in `scripts/lib/eurostat.ts` (`EUROSTAT_REQUESTS`); Eurostat's series and dimension
+codes were checked against live responses.
+
+| Series | Indicator | Filter | Unit | Years (V4) |
+|---|---|---|---|---|
+| `une_rt_a` | `unemployment_rate` | age Y15-74, sex T, unit PC_ACT | % of labour force, aged 15-74 | 2009–2025 |
+| `une_rt_a_h` | `unemployment_rate` | the same | the same | 1997–2020 (HU, SK), 1998–2020 (CZ, PL) |
+| `lfsi_emp_a` | `employment_rate` | age Y20-64, sex T, indic_em EMP_LFS, unit PC_POP | % of population, aged 20-64 | 2009–2025 |
+| `lfsi_emp_a_h` | `employment_rate` | the same | the same | 1997/98–2020 |
+| `prc_ppp_ind_1.A01` | `aic_pc_pps_eu` | indic_ppp VI_PPS_EU27_2020_HAB, ppp_cat18 A01 | Index, EU27 (2020) = 100: actual individual consumption per capita, PPS | 1995–2025 |
+| `prc_ppp_ind_1.GDP` | `gdp_pc_pps_eu` | the same, ppp_cat18 GDP | Index, EU27 (2020) = 100: GDP per capita, PPS | 1995–2025 |
+| `ilc_di12` | `gini` | age TOTAL, statinfo GINI_HND | Gini coefficient of equivalised disposable income, points (0–100) | 2005–2025 |
+| `ilc_peps01n` | `arope` | age TOTAL, sex T, unit PC | % of persons, all ages (2030 definition) | 2015–2025 |
+| `ilc_peps01` | `arope` | the same | % of persons, all ages (Europe 2020 definition) | 2005–2020 |
+
+**Two series per rate, never spliced.** Eurostat holds the Labour Force Survey rates in two
+datasets: the current one (`une_rt_a`, `lfsi_emp_a`; for the V4 from 2009, after the revision
+under the 2021 survey regulation) and the history (`*_h`, 1992–2020, the previous methodology).
+They overlap in 2009–2020 with different values (Hungary 2009 unemployment 9.7 % current, 10.0 %
+earlier), so they are two series of one indicator, as AMECO's RWCDC and RWCDV are; the current
+one is the default. The same holds for AROPE: `ilc_peps01n` is the definition of the EU's 2030
+target (material and social deprivation, low work intensity up to age 64), back-calculated to
+2015; `ilc_peps01` is the Europe 2020 definition and stops in 2020. They overlap in 2015–2020
+with different values (Hungary 2015: 28.2 vs 30.6 %). The longer, consistent history is the
+Europe 2020 series (2005–2020); the current definition is the default because it is the one
+Eurostat continues.
+
+**Survey year and income year.** Gini and AROPE come from EU-SILC. The year Eurostat gives is the
+survey year; the incomes behind it refer to the previous calendar year. The data keep Eurostat's
+year; the site states this, and the lag-1 ("t+1") cabinet column is the one that lines up the
+income year with the year in office.
+
+**Whole numbers.** The consumption and GDP indices (EU27 2020 = 100) are published as integers.
+Values are stored as published; the level index versus peers built on them inherits that rounding.
+
+**Status flags become notes.** Eurostat's `status` flags are kept: each flagged value gets one
+note whose `text` is Eurostat's own label for the flag from the response (`break in time series`,
+`estimated`, `provisional`, `break in time series, estimated`), with codes `break_in_series` (b),
+`estimated` (e), `preliminary` (p), and `other` for any flag letter without a named code (none
+occurs). So the breaks Eurostat flags (e.g. Hungary 2019 AROPE and Gini, Poland 2011 LFS) travel
+into the computed statistics as inherited notes exactly like World Bank footnotes. They come
+with the API, so nothing is added to `source_notes.csv`.
 
 ## Hand-maintained data (`data/manual/`)
 
@@ -550,6 +602,7 @@ average.
 |---|---|---|---|---|
 | `level_vs_peers.gdp_pc_ppp.NY.GDP.PCAP.PP.KD.json` | `gdp_pc_ppp` | `worldbank` | `NY.GDP.PCAP.PP.KD` | 1990–2025 |
 | `level_vs_peers.tfr.SP.DYN.TFRT.IN.json` | `tfr` | `worldbank` | `SP.DYN.TFRT.IN` | 1960–2024 |
+| `level_vs_peers.aic_pc_pps_eu.prc_ppp_ind_1.A01.json` | `aic_pc_pps_eu` | `eurostat` | `prc_ppp_ind_1.A01` | 1995–2025 |
 | `level_vs_peers.life_expectancy.SP.DYN.LE00.IN.json` | `life_expectancy` | `worldbank` | `SP.DYN.LE00.IN` | 1960–2024 |
 | `level_vs_peers.health_exp_gov_pc_ppp.SH.XPD.GHED.PP.CD.json` | `health_exp_gov_pc_ppp` | `worldbank` | `SH.XPD.GHED.PP.CD` | 2000–2023 |
 
@@ -768,6 +821,10 @@ vintage, flags and notes inherited.
 | `diff_vs_peers.health_exp_private_share.SH.XPD.PVTD.CH.ZS.json` | `health_exp_private_share` | `SH.XPD.PVTD.CH.ZS` | 2000–2023 |
 | `diff_vs_peers.health_exp_oop_share.SH.XPD.OOPC.CH.ZS.json` | `health_exp_oop_share` | `SH.XPD.OOPC.CH.ZS` | 2000–2023 |
 | `diff_vs_peers.health_exp_gov_share_of_gge.SH.XPD.GHED.GE.ZS.json` | `health_exp_gov_share_of_gge` | `SH.XPD.GHED.GE.ZS` | 2000–2023 |
+| `diff_vs_peers.unemployment_rate.une_rt_a.json` (default), `….une_rt_a_h.json` | `unemployment_rate` | Eurostat `une_rt_a`, `une_rt_a_h` | 2009–2025, 1998–2020 |
+| `diff_vs_peers.employment_rate.lfsi_emp_a.json` (default), `….lfsi_emp_a_h.json` | `employment_rate` | Eurostat `lfsi_emp_a`, `lfsi_emp_a_h` | 2009–2025, 1998–2020 |
+| `diff_vs_peers.gini.ilc_di12.json` | `gini` | Eurostat `ilc_di12` | 2005–2025 |
+| `diff_vs_peers.arope.ilc_peps01n.json` (default), `….ilc_peps01.json` | `arope` | Eurostat `ilc_peps01n`, `ilc_peps01` | 2015–2025, 2005–2020 |
 
 | `diff_vs_peers.gg_net_lending_gdp.UBLG.json` | `gg_net_lending_gdp` (`ameco`) | `<ISO3>.1.0.319.0.UBLG` | 1995–2025 |
 | `diff_vs_peers.gg_gross_debt_gdp.UDGG.json` | `gg_gross_debt_gdp` (`ameco`) | `<ISO3>.1.0.319.0.UDGG` | 1995–2025 |
@@ -784,7 +841,9 @@ depends on the use. The site therefore colours only the net lending gap (green a
 below); the others are plain text.
 
 `diff_vs_peers.index.json` lists them with `type` (`level_diff_pp`), `default` and
-`cabinet_summary_file`. The government health spending per capita series is a level index
+`cabinet_summary_file`. The Gini coefficient is on a 0–100 scale, so its `diff_pp` is a gap in
+Gini *points* (the same arithmetic; the site labels it points). The Eurostat statistics with a
+non-default series keep both under one indicator, as for AMECO. The government health spending per capita series is a level index
 (`level_vs_peers.health_exp_gov_pc_ppp.SH.XPD.GHED.PP.CD.json`, 2000–2023), since it is an
 amount, not a share. Record fields are those of the level index, with `diff_pp`
 (`own_value - peer_avg`, in pp) in place of `index`.
@@ -831,6 +890,26 @@ diff +0.3192 pp. Bajnai cabinet (2009-04-16 to 2010-05-28, 260 and 148 days): ne
 inflation diff +2.5603 and +2.2448. **Identity check:** net lending = revenue − expenditure
 within 0.01 pp for every V4 country-year (largest 0.0004, Slovakia 1997). Every new file and
 index must match a fresh computation.
+
+**Eurostat statistics: which statistic type, and why.** Rates and the Gini coefficient use
+`level_diff_pp` (own minus the unweighted mean of the other V4, in pp, or points for the Gini),
+with the lag-0 and lag-1 cabinet averages, exactly as the health shares. The actual individual
+consumption index (EU27 2020 = 100) uses `level_index` (peers = 100) with entry and exit per
+cabinet, like GDP per capita and per capita health spending: it is a level of living standards
+where the interesting quantity is the change over a term (convergence), which the entry/exit
+summary gives and an average gap would hide. No new statistic type was needed. GDP per capita in
+PPS (`gdp_pc_pps_eu`) is ingested for comparison with consumption and shown as a raw column; no
+statistic is built on it (the World Bank GDP per capita series already has one).
+
+**Build checks (Eurostat).** Known values computed by hand in a separate Python script from the
+raw Eurostat responses (not through this code), vintages `une_rt_a` 2026-12-10, `ilc_di12`
+2026-11-12, `ilc_peps01n` 2026-12-08, `prc_ppp_ind_1` 2026-12-17; they check the arithmetic and
+the lags, not the data: Hungary 2015 unemployment gap −1.5 pp (HU 6.6, CZ 5.1, PL 7.7, SK 11.5);
+Bajnai cabinet unemployment gap +0.5003 (lag 0) and +0.3997 (lag 1) (gaps 2009 +0.63333, 2010
++0.26667, 2011 +0.63333; 260 and 148 days); Hungary 2015 Gini gap +1.7667 points (28.2, 25.0,
+30.6, 23.7); Hungary 2019 AROPE gap +6.1667 pp, which must carry the inherited `break_in_series`
+note (HU 2019 is flagged `b`); Hungary 2015 consumption index 81.12 (63 against 82, 77, 74).
+The unemployment unqualified cabinets are listed in `check-computed.ts`.
 
 ### `cabinet_register.json`: the Cabinets section
 
