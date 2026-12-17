@@ -9,6 +9,10 @@
  *   lag 0 ("t"):   days in office in year y are weighted by diff_pp of year y;
  *   lag 1 ("t+1"): days in office in year y are weighted by diff_pp of year y+1.
  *
+ * level_diff_pp -> the same day-weighted average and lags, of the yearly gap in
+ * percentage points between Hungary's share (e.g. health spending as % of GDP) and
+ * the peers' mean share. Not a provisional placeholder: it is the plain average gap.
+ *
  * level_index -> entry and exit index: each calendar year belongs to the cabinet
  * in office for the majority of its days ("majority year"). Levels are read at
  *   lag 0: entry = year before the first majority year, exit = last majority year;
@@ -23,6 +27,8 @@ import {
   MANUAL_DIR,
   mergeInheritedNotes,
   type Flag,
+  type DiffStat,
+  type DiffVsPeers,
   type GrowthStat,
   type GrowthVsPeers,
   type InheritedNotes,
@@ -109,7 +115,10 @@ export interface CabinetSummaryFile {
  * y + lag. A year whose diff_pp year has no value contributes nothing; its days
  * are left out of the denominator.
  */
-function weigh(years: CabinetYear[], diffs: Map<number, GrowthVsPeers>, lag: number): LaggedAverage {
+/** What weigh() reads from a yearly record: both growth and level-difference records have it. */
+type DiffRecord = Pick<GrowthVsPeers | DiffVsPeers, "diff_pp" | "flags" | "notes_inherited">;
+
+function weigh(years: CabinetYear[], diffs: Map<number, DiffRecord>, lag: number): LaggedAverage {
   let daysCovered = 0;
   let weighted = 0;
   const used: number[] = [];
@@ -183,20 +192,24 @@ export function cabinetTerms(cabinetsCsv: string, cabinetYears: CabinetYearsFile
   });
 }
 
+/**
+ * Day-weighted average of diff_pp per cabinet, for a growth statistic or a
+ * level-difference statistic (`growth` holds that statistic's yearly records).
+ */
 export function summariseCabinets(args: {
-  stat: GrowthStat;
+  stat: GrowthStat | DiffStat;
   cabinetsCsv: string;
   cabinetYears: CabinetYearsFile;
-  growth: GrowthVsPeers[];
+  growth: (GrowthVsPeers | DiffVsPeers)[];
 }): CabinetSummaryFile {
   const { stat, cabinetsCsv, cabinetYears, growth } = args;
   const sourceSeries = stat.seriesFor(COUNTRY);
 
-  const diffs = new Map<number, GrowthVsPeers>();
+  const diffs = new Map<number, DiffRecord>();
   for (const g of growth) {
     if (g.country !== COUNTRY || g.peer_group !== stat.peerGroup) continue;
     if (g.indicator !== stat.indicator || g.source !== stat.source || g.source_series !== sourceSeries) {
-      throw new Error(`Growth record does not belong to ${stat.indicator} ${sourceSeries}: ${JSON.stringify(g)}`);
+      throw new Error(`Record does not belong to ${stat.indicator} ${sourceSeries}: ${JSON.stringify(g)}`);
     }
     diffs.set(g.year, g);
   }
@@ -347,12 +360,12 @@ export function summariseStat(args: {
   stat: PeerStat;
   cabinetsCsv: string;
   cabinetYears: CabinetYearsFile;
-  records: GrowthVsPeers[] | LevelVsPeers[];
+  records: GrowthVsPeers[] | LevelVsPeers[] | DiffVsPeers[];
 }): AnyCabinetSummaryFile {
   const { stat, cabinetsCsv, cabinetYears, records } = args;
-  return stat.type === "growth_diff_pp"
-    ? summariseCabinets({ stat, cabinetsCsv, cabinetYears, growth: records as GrowthVsPeers[] })
-    : summariseCabinetLevels({ stat, cabinetsCsv, cabinetYears, levels: records as LevelVsPeers[] });
+  return stat.type === "level_index"
+    ? summariseCabinetLevels({ stat, cabinetsCsv, cabinetYears, levels: records as LevelVsPeers[] })
+    : summariseCabinets({ stat, cabinetsCsv, cabinetYears, growth: records as (GrowthVsPeers | DiffVsPeers)[] });
 }
 
 export async function summariseFromDisk(stat: PeerStat): Promise<AnyCabinetSummaryFile> {
@@ -360,6 +373,6 @@ export async function summariseFromDisk(stat: PeerStat): Promise<AnyCabinetSumma
     stat,
     cabinetsCsv: await readFile(join(MANUAL_DIR, "cabinets.csv"), "utf-8"),
     cabinetYears: JSON.parse(await readFile(CABINET_YEARS_FILE, "utf-8")) as CabinetYearsFile,
-    records: JSON.parse(await readFile(stat.file, "utf-8")) as GrowthVsPeers[] | LevelVsPeers[],
+    records: JSON.parse(await readFile(stat.file, "utf-8")) as GrowthVsPeers[] | LevelVsPeers[] | DiffVsPeers[],
   });
 }

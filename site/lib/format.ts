@@ -73,6 +73,12 @@ export const INDICATOR_LABELS: Record<string, string> = {
   population: "population",
   gdp_ppp: "GDP",
   gdp_pc_ppp: "GDP per capita",
+  health_exp_current_gdp: "health spending (% of GDP)",
+  health_exp_gov_gdp: "government health spending (% of GDP)",
+  health_exp_private_share: "private share of health spending",
+  health_exp_oop_share: "out-of-pocket share of health spending",
+  health_exp_gov_share_of_gge: "health share of government spending",
+  health_exp_gov_pc_ppp: "government health spending per capita",
 };
 
 export const MARK = { unqualified: "‡", reconstructed: "†", notes: "§" } as const;

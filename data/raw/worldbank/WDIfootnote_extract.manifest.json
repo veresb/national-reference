@@ -1,17 +1,17 @@
 {
   "source_url": "https://databank.worldbank.org/data/download/WDI_CSV.zip",
   "entry": "WDIfootnote.csv",
-  "retrieved": "2026-09-24",
+  "retrieved": "2026-12-17",
   "archive": {
-    "size": 282845220,
-    "last_modified": "Wed, 15 Jul 2026 02:19:16 GMT",
-    "etag": "0x8DEE217785F9F41"
+    "size": 282495540,
+    "last_modified": "Mon, 16 Nov 2026 01:08:49 GMT",
+    "etag": "0x8DF437E2C4EA4A9"
   },
   "original_file": {
-    "size": 76824428,
-    "sha256": "bb84c95ce40eb365fda65a5fcd799664f433e56dc89223ba35cb217c27a60d94",
-    "crc32": "6fa3f021",
-    "modified": "2026-07-15"
+    "size": 75901357,
+    "sha256": "189a8ee756ac3af1bf24eaefa2074085608a8d141f86b15459b36188b028f210",
+    "crc32": "d2b537aa",
+    "modified": "2026-11-16"
   },
   "filter": {
     "countries": [
@@ -25,7 +25,13 @@
       "NY.GDP.MKTP.PP.KD",
       "SP.POP.TOTL",
       "SP.DYN.TFRT.IN",
-      "SP.DYN.LE00.IN"
+      "SP.DYN.LE00.IN",
+      "SH.XPD.CHEX.GD.ZS",
+      "SH.XPD.GHED.GD.ZS",
+      "SH.XPD.PVTD.CH.ZS",
+      "SH.XPD.OOPC.CH.ZS",
+      "SH.XPD.GHED.GE.ZS",
+      "SH.XPD.GHED.PP.CD"
     ],
     "rule": "header kept; every record whose CountryCode is in countries and SeriesCode is in series, copied byte for byte in original order"
   },

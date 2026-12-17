@@ -27,13 +27,13 @@ values; it never computes a statistic. After changing data, re-run the data laye
 load: their paths are absolute from the site root (`/_next/...`). Serve it instead.
 
 **No content depends on JavaScript.** The country page stacks its sections (Economy, Labour,
-Demography, Cabinets) with a sticky navigation bar of plain anchor links (`#economy`,
+Demography, Health, Cabinets) with a sticky navigation bar of plain anchor links (`#economy`,
 `#labour`, …). Demography's rows before 1990 sit in a second table inside a closed `<details>`
 element. Column-header definitions are CSS tooltips.
 
 **Rendering checks** (`scripts/check-render.ts`, run by `npm run build`) read the exported HTML
 (`out/countries/hungary/index.html`) and assert values already validated in the data layer
-(28 checks: values in the Economy, Labour and Demography sections; in the Cabinets section,
+(33 checks: values in the Economy, Labour, Demography and Health sections; in the Cabinets section,
 formation dates and citations, seat shares, party display names and the Gyurcsány II segment row
 with its minority label; and that the 1960 row is inside the closed earlier-years `<details>`). Cells are located by `data-year`, `data-cabinet` and `data-cell`
 attributes. They check rendering, not computation.
@@ -41,6 +41,6 @@ attributes. They check rendering, not computation.
 **Browser checks** (`scripts/check-browser.ts`, `npm run verify:browser`, not part of the build
 because they need Google Chrome; set `CHROME_PATH` if it is not in the default macOS location)
 serve `out/` over a local static server and load the page in headless Chrome with JavaScript
-disabled and then enabled. Each run checks that the four section headings and a value from each
+disabled and then enabled. Each run checks that the five section headings and a value from each
 section are visible, that each nav link (a real mouse click) brings its heading into view below
 the sticky bar, that the earlier-years `<details>` opens, and that no request fails.

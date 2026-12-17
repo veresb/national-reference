@@ -1,0 +1,1730 @@
+[
+  {
+    "country": "CZE",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 819.299832951308,
+    "peer_avg": 488.14382994923534,
+    "index": 167.83984200650684,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 902.344176746065,
+    "peer_avg": 542.7133762229679,
+    "index": 166.26532830754235,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 992.645071358349,
+    "peer_avg": 620.228119140206,
+    "index": 160.0451576968822,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1115.32757661753,
+    "peer_avg": 684.0649361004984,
+    "index": 163.04410849873955,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1164.76464967835,
+    "peer_avg": 723.4369080843186,
+    "index": 161.0043165702839,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1195.50040028033,
+    "peer_avg": 777.9860164080029,
+    "index": 153.6660524825382,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1262.71724139659,
+    "peer_avg": 838.1539427057551,
+    "index": 150.6545727530967,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1324.2612096039,
+    "peer_avg": 888.9231409646742,
+    "index": 148.97364559176506,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1440.01414424594,
+    "peer_avg": 1019.8507798299656,
+    "index": 141.19851381454316,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1670.78211691923,
+    "peer_avg": 1080.4496590541567,
+    "index": 154.63766432041453,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1789.42886362748,
+    "peer_avg": 1141.469040628347,
+    "index": 156.76543120630316,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1848.07372619552,
+    "peer_avg": 1178.16699293752,
+    "index": 156.86008327119433,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1880.64818466582,
+    "peer_avg": 1198.7940064183267,
+    "index": 156.87834395207645,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1950.63606220487,
+    "peer_avg": 1274.3731770294833,
+    "index": 153.06631506100362,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2075.32784367555,
+    "peer_avg": 1311.2699791551665,
+    "index": 158.26853940579463,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2099.51177597414,
+    "peer_avg": 1346.9876830445435,
+    "index": 155.86718441468565,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2257.89824865305,
+    "peer_avg": 1429.72142233426,
+    "index": 157.92574786818625,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2411.90277485075,
+    "peer_avg": 1445.6915347625365,
+    "index": 166.833845039213,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2603.28670024074,
+    "peer_avg": 1519.1652175643933,
+    "index": 171.36297422702108,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2893.93306661954,
+    "peer_avg": 1669.4819720518565,
+    "index": 173.3431756117011,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 3539.91755032748,
+    "peer_avg": 1835.3519328525665,
+    "index": 192.8740470404289,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 3788.92346572887,
+    "peer_avg": 2087.5348948356464,
+    "index": 181.5022817152561,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 3768.00415967121,
+    "peer_avg": 2282.4281406731534,
+    "index": 165.0875264164907,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "CZE",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 3794.99223142904,
+    "peer_avg": 2409.5325060412138,
+    "index": 157.49910913897955,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 552.613270888137,
+    "peer_avg": 577.039350636959,
+    "index": 95.76699930050532,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 602.61046620502,
+    "peer_avg": 642.624613069983,
+    "index": 93.77332488498922,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 715.094694437499,
+    "peer_avg": 712.744911447156,
+    "index": 100.32968078096441,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 878.585228172825,
+    "peer_avg": 762.9790522487334,
+    "index": 115.151946253749,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 877.957122408287,
+    "peer_avg": 819.0394171743396,
+    "index": 107.19351279053353,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 957.374051197899,
+    "peer_avg": 857.3614661021467,
+    "index": 111.66515980131963,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1005.46178867772,
+    "peer_avg": 923.9057602787117,
+    "index": 108.82731030645438,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 931.709007314262,
+    "peer_avg": 1019.7738750612203,
+    "index": 91.36427497305012,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 994.364494718121,
+    "peer_avg": 1168.4006630059055,
+    "index": 85.10475269330578,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1016.56441906179,
+    "peer_avg": 1298.5222250066365,
+    "index": 78.28625490461624,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1077.28714138008,
+    "peer_avg": 1378.8496147108137,
+    "index": 78.12941526665469,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1139.25688827211,
+    "peer_avg": 1414.4392722453233,
+    "index": 80.54477209640959,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1116.71759783241,
+    "peer_avg": 1453.4375353627966,
+    "index": 76.8328580115872,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1175.56303636167,
+    "peer_avg": 1532.73085231055,
+    "index": 76.69729062930655,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1209.91889007674,
+    "peer_avg": 1599.7396303547703,
+    "index": 75.63223834171184,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1248.86087185446,
+    "peer_avg": 1630.5379844177698,
+    "index": 76.59195209122352,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1326.71865698606,
+    "peer_avg": 1740.11461955659,
+    "index": 76.24317628709596,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1368.54245433761,
+    "peer_avg": 1793.4783082669167,
+    "index": 76.30660755858636,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1462.6087917986,
+    "peer_avg": 1899.3911870451068,
+    "index": 77.00408434946928,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1519.76562300602,
+    "peer_avg": 2127.5377865896967,
+    "index": 71.43307313202199,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1809.64318053745,
+    "peer_avg": 2412.11005611591,
+    "index": 75.02324265632474,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2055.67576737661,
+    "peer_avg": 2665.2841276197337,
+    "index": 77.12782836449253,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2125.18798558833,
+    "peer_avg": 2830.0335320341133,
+    "index": 75.09409204988575,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "HUN",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2109.43490371822,
+    "peer_avg": 2971.384948611487,
+    "index": 70.99163993221237,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 384.948434402779,
+    "peer_avg": 632.9276294654115,
+    "index": 60.82029231808339,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 443.344488803564,
+    "peer_avg": 695.7132722038017,
+    "index": 63.72517336045459,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 500.86298040478,
+    "peer_avg": 784.1554827913957,
+    "index": 63.87291696562959,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 501.550306130811,
+    "peer_avg": 888.6573595960714,
+    "index": 56.43911016038676,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 528.570163200975,
+    "peer_avg": 935.5017369101103,
+    "index": 56.501248725288455,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 552.843269859043,
+    "peer_avg": 992.2050598817655,
+    "index": 55.71865053025648,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 606.232220964677,
+    "peer_avg": 1056.982282849726,
+    "index": 57.35500308767868,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 687.797497573891,
+    "peer_avg": 1101.077711641344,
+    "index": 62.465845080871865,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 831.179676187046,
+    "peer_avg": 1222.7956025162637,
+    "index": 67.97372140336847,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 909.69926457227,
+    "peer_avg": 1334.14394316981,
+    "index": 68.1859906668619,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 964.434052665721,
+    "peer_avg": 1416.4673109489333,
+    "index": 68.08727919175332,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1011.75352622745,
+    "peer_avg": 1456.9403929268767,
+    "index": 69.44371445388498,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1031.98872506872,
+    "peer_avg": 1481.6804929506934,
+    "index": 69.64988268243752,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1107.18123434547,
+    "peer_avg": 1555.52478631595,
+    "index": 71.17734439755723,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1137.68871871872,
+    "peer_avg": 1623.8163541407766,
+    "index": 70.0626469130935,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1190.70015483573,
+    "peer_avg": 1649.9248900906798,
+    "index": 72.16693086982215,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1274.6213677332,
+    "peer_avg": 1757.4803826408768,
+    "index": 72.5254961775386,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1357.43976696414,
+    "peer_avg": 1797.1792040580733,
+    "index": 75.53168676217757,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1437.20446959192,
+    "peer_avg": 1907.8592944473332,
+    "index": 75.3307371133073,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1636.21982148722,
+    "peer_avg": 2088.7197204292966,
+    "index": 78.33601633975698,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1693.89339599768,
+    "peer_avg": 2450.693317629167,
+    "index": 69.11894621055134,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1879.83750215357,
+    "peer_avg": 2723.89688269408,
+    "index": 69.0127997905086,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2194.98373759228,
+    "peer_avg": 2806.76828136613,
+    "index": 78.2032400809347,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "POL",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2569.03289359494,
+    "peer_avg": 2818.18561865258,
+    "index": 91.1591087752139,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 526.86978455679,
+    "peer_avg": 585.6205127474079,
+    "index": 89.96778170986668,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 582.18517366032,
+    "peer_avg": 649.4330439182164,
+    "index": 89.64514188373127,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 644.726682578339,
+    "peer_avg": 736.2009154002094,
+    "index": 87.57482761724853,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 672.059273997859,
+    "peer_avg": 831.821036973722,
+    "index": 80.79373376308226,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 763.783438643694,
+    "peer_avg": 857.0973117625373,
+    "index": 89.11280296435041,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 823.740728167067,
+    "peer_avg": 901.9059071124242,
+    "index": 91.3333332968609,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 902.767818474868,
+    "peer_avg": 958.1370836796623,
+    "index": 94.22115413880525,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1047.26291800587,
+    "peer_avg": 981.2559048306842,
+    "index": 106.72678888863096,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1234.00816858473,
+    "peer_avg": 1088.5194383837022,
+    "index": 113.36574479708491,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1315.08529352841,
+    "peer_avg": 1199.0152668510966,
+    "index": 109.6804461032545,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1382.68592783924,
+    "peer_avg": 1277.050019224427,
+    "index": 108.271869310097,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1383.490564313,
+    "peer_avg": 1333.02804689836,
+    "index": 103.78555556517017,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1447.67569635385,
+    "peer_avg": 1343.1181691889833,
+    "index": 107.78468563402741,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1540.37526038131,
+    "peer_avg": 1411.1267776373368,
+    "index": 109.15923960853293,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1586.20232867004,
+    "peer_avg": 1474.3118174903366,
+    "index": 107.58933828327919,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1601.40202244344,
+    "peer_avg": 1513.0242675547768,
+    "index": 105.84113267604702,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1687.82424228352,
+    "peer_avg": 1619.7460911241033,
+    "index": 104.20301376447037,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1611.09238298586,
+    "peer_avg": 1712.6283320508335,
+    "index": 94.07133776986005,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1657.68239130266,
+    "peer_avg": 1834.3666538770867,
+    "index": 90.36810540570013,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 1852.46047166233,
+    "peer_avg": 2016.6395037042603,
+    "index": 91.85878131711898,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2002.51922202257,
+    "peer_avg": 2347.818042287537,
+    "index": 85.29277763243807,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2327.09141497676,
+    "peer_avg": 2574.8122450863502,
+    "index": 90.37907208254393,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2527.11269883885,
+    "peer_avg": 2696.058627617273,
+    "index": 93.73359588520023,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  },
+  {
+    "country": "SVK",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "source_series": "SH.XPD.GHED.PP.CD",
+    "own_value": 2550.12972081048,
+    "peer_avg": 2824.4866762474,
+    "index": 90.28648434619528,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-16"
+  }
+]

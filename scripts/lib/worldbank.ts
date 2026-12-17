@@ -21,6 +21,13 @@ export const WB_SERIES: {
   { code: "SP.POP.TOTL", indicator: "population", unitIfUnnamed: "people" },
   { code: "SP.DYN.TFRT.IN", indicator: "tfr" },
   { code: "SP.DYN.LE00.IN", indicator: "life_expectancy" },
+  // Health expenditure (WHO Global Health Expenditure Database, via WDI).
+  { code: "SH.XPD.CHEX.GD.ZS", indicator: "health_exp_current_gdp" },
+  { code: "SH.XPD.GHED.GD.ZS", indicator: "health_exp_gov_gdp" },
+  { code: "SH.XPD.PVTD.CH.ZS", indicator: "health_exp_private_share" },
+  { code: "SH.XPD.OOPC.CH.ZS", indicator: "health_exp_oop_share" },
+  { code: "SH.XPD.GHED.GE.ZS", indicator: "health_exp_gov_share_of_gge" },
+  { code: "SH.XPD.GHED.PP.CD", indicator: "health_exp_gov_pc_ppp" },
 ];
 
 // The footnote API endpoint returns "Data not found", so footnotes come from the

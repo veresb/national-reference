@@ -80,6 +80,13 @@ check(
   inner(cabinetRow("HUN-2010-orban-2", "demography-cabinets"), "span", "data-cell", "tfr-level-change"),
   "+8.72",
 );
+// Health: values validated in the data layer (check-computed: HUN 2015 government share
+// 4.6434226 and gap -0.6476, per capita index 76.59; Bajnai gaps -0.5328 and -0.4492).
+check("Health Standard 2015 government % GDP", cell(yearRow("health-standard", 2015), "hs-gov"), "4.64");
+check("Health Advanced 2015 government gap", cell(yearRow("health-advanced", 2015), "ha-gov-diff"), "\u22120.65");
+check("Health Advanced 2015 per capita vs V4", cell(yearRow("health-advanced", 2015), "ha-pc-idx"), "76.59");
+check("Health cabinet Bajnai government gap t", cell(cabinetRow("HUN-2009-bajnai", "health-cabinets"), "gov-t"), "\u22120.53");
+check("Health cabinet Bajnai government gap t+1", cell(cabinetRow("HUN-2009-bajnai", "health-cabinets"), "gov-t1"), "\u22120.45");
 // Cabinets: formation dates and citations from the validated cabinets.csv.
 function checkText(label: string, fragment: string | undefined, expected: string, mode: "equals" | "contains"): void {
   const actual = fragment === undefined ? undefined : text(fragment);

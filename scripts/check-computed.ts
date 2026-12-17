@@ -17,6 +17,8 @@ import {
   type CabinetYearsFile,
 } from "./lib/cabinet-summary.ts";
 import {
+  DIFF_STATS,
+  DIFF_STATS_INDEX_FILE,
   GROWTH_STATS,
   GROWTH_STATS_INDEX_FILE,
   GROWTH_VS_PEERS_FILE,
@@ -24,8 +26,10 @@ import {
   LEVEL_STATS_INDEX_FILE,
   MANUAL_DIR,
   computeFromDisk,
+  diffStatsIndex,
   growthStatsIndex,
   levelStatsIndex,
+  type DiffVsPeers,
   type GrowthVsPeers,
   type LevelVsPeers,
 } from "./lib/vs-peers.ts";
@@ -367,6 +371,91 @@ for (const stat of LEVEL_STATS) {
       console.log(`check: ${label}: sum ${sum} = ${span} (${spanLabel}, no gap) OK`);
     }
   }
+}
+
+// ---- level difference vs peers (percentage indicators) -----------------------------
+
+// Every level-difference statistic, its index and its cabinet summary must match a
+// fresh computation.
+const diffs = new Map<string, DiffVsPeers[]>(); // diff stat file -> freshly computed results
+const diffSummaries = new Map<string, CabinetSummaryFile>(); // diff stat file -> summary
+for (const stat of DIFF_STATS) {
+  const { results } = await computeFromDisk(stat);
+  await requireFresh(stat.file, results, "npm run compute:vs-peers");
+  diffs.set(stat.file, results);
+  const s = summariseCabinets({ stat, cabinetsCsv, cabinetYears, growth: results });
+  await requireFresh(stat.cabinetSummaryFile, s, "npm run compute:cabinet-summary");
+  diffSummaries.set(stat.file, s);
+}
+await requireFresh(DIFF_STATS_INDEX_FILE, diffStatsIndex(), "npm run compute:vs-peers");
+
+// Known values, government health spending (% of GDP), SH.XPD.GHED.GD.ZS: Hungary 2015
+// diff_pp = -0.6476; Bajnai cabinet average gap -0.5328 (lag 0) and -0.4492 (lag 1)
+// (tolerance 0.0001 each). Provenance: computed by hand (a separate Python script) from
+// the raw World Bank responses, vintage 2026-12-16, not through this code: 2015 HUN
+// 4.6434226, CZE 6.15198898, POL 4.41299105, SVK 5.30798721; gaps 2009 -0.55797,
+// 2010 -0.48869, 2011 -0.37991; Bajnai days 260 in 2009 and 148 in 2010. They check
+// the arithmetic and the lag logic, not the data.
+{
+  const stat = DIFF_STATS.find((s) => s.indicator === "health_exp_gov_gdp" && s.series === "SH.XPD.GHED.GD.ZS");
+  const file = stat?.file ?? "";
+  requireClose(
+    "diff_vs_peers health_exp_gov_gdp HUN 2015 V4 diff_pp",
+    diffs.get(file)?.find((r) => r.country === "HUN" && r.year === 2015 && r.peer_group === "V4")?.diff_pp,
+    -0.6476,
+    0.0001,
+  );
+  const bajnai = diffSummaries.get(file)?.records.find((r) => r.cabinet_key === "HUN-2009-bajnai");
+  requireClose("health_exp_gov_gdp cabinet summary HUN-2009-bajnai lag 0", bajnai?.provisional_avg_vs_v4, -0.5328, 0.0001);
+  requireClose("health_exp_gov_gdp cabinet summary HUN-2009-bajnai lag 1", bajnai?.lag1.provisional_avg_vs_v4, -0.4492, 0.0001);
+  // The data start in 2000 and end in 2023: no days covered before Orbán I or for
+  // Magyar; Orbán V's lag-1 average covers only its 2022 days (gap year 2023).
+  checkUnqualified("health_exp_gov_gdp", diffSummaries.get(file), {
+    lag0: ["HUN-1988-nemeth", "HUN-1990-antall", "HUN-1993-boross", "HUN-1994-horn", "HUN-2026-magyar"],
+    lag1: ["HUN-1988-nemeth", "HUN-1990-antall", "HUN-1993-boross", "HUN-1994-horn", "HUN-2022-orban-5", "HUN-2026-magyar"],
+  });
+}
+
+// Known value: Hungary 2015 government health spending per capita (PPP) level index =
+// 76.59 (tolerance 0.01). Provenance: by hand from the raw responses (HUN 1248.86087185446,
+// CZE 2099.51177597414, POL 1190.70015483573, SVK 1601.40202244344).
+{
+  const stat = LEVEL_STATS.find((s) => s.indicator === "health_exp_gov_pc_ppp");
+  requireClose(
+    "level_vs_peers health_exp_gov_pc_ppp HUN 2015 V4 index",
+    (stat ? levels.get(stat.file) : undefined)?.find((r) => r.country === "HUN" && r.year === 2015 && r.peer_group === "V4")?.index,
+    76.59,
+    0.01,
+  );
+}
+
+// Consistency identity: current health expenditure = government + private + external.
+// Government (% of GDP) and the private share (% of current) are published separately, so
+// current x (1 - private share) - government is external financing, in % of GDP; it must
+// lie between -0.001 and 0.02 for every V4 country-year (external funding is negligible
+// in the V4; the largest found was 0.009, Poland 2013). Provenance: an identity of the
+// source's own accounts (SHA 2011), not a hand-supplied value.
+{
+  let worst: { country: string; year: number; ext: number } | null = null;
+  let compared = 0;
+  for (const country of V4_COUNTRIES) {
+    const wb = JSON.parse(await readFile(join(PROCESSED_DIR, country, "worldbank.json"), "utf-8")) as ObservationRecord[];
+    const series = (indicator: string) => new Map(wb.filter((r) => r.indicator === indicator).map((r) => [r.year, r.value]));
+    const current = series("health_exp_current_gdp");
+    const gov = series("health_exp_gov_gdp");
+    const priv = series("health_exp_private_share");
+    for (const [year, g] of gov) {
+      const c = current.get(year);
+      const p = priv.get(year);
+      if (c === undefined || p === undefined) continue;
+      compared++;
+      const ext = c * (1 - p / 100) - g;
+      if (worst === null || ext > worst.ext) worst = { country, year, ext };
+      if (ext < -0.001 || ext > 0.02) failures.push(`${country} ${year}: health spending external remainder ${ext} pp of GDP`);
+    }
+  }
+  if (compared === 0) failures.push("health spending identity: no country-year has all three series");
+  else console.log(`check: health spending current = government + private + external in ${compared} country-years (largest external: ${worst?.country} ${worst?.year} ${worst?.ext.toFixed(4)} pp) OK`);
 }
 
 // ---- cabinet register (Cabinets section) ---------------------------------------------

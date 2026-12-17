@@ -307,6 +307,18 @@ export function GrowthRuleNote({ peerGroup }: { peerGroup: string }) {
   );
 }
 
+/** The cabinet-table note on the level-difference rules (t and t+1). */
+export function DiffRuleNote({ peerGroup }: { peerGroup: string }) {
+  return (
+    <Note>
+      Gap columns. Each value is the day-weighted mean of the yearly gap to the {peerGroup} average, in percentage points: under the same-year
+      rule (t) each day in office in a year is weighted by that year&apos;s gap; under the following-year rule (t+1), by the next year&apos;s gap
+      (a year&apos;s spending follows the budget adopted the year before). Only days whose gap year has a value count; hover over a value to see
+      how many of the cabinet&apos;s days since 1990-01-01 it covers. The averages are descriptive, not causal.
+    </Note>
+  );
+}
+
 /** The cabinet-table note on the majority-year rule and chaining. */
 export function LevelRuleNote({ own, asOf }: { own: string; asOf: string }) {
   return (

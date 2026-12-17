@@ -1,15 +1,18 @@
 /**
- * Computes every statistic in PEER_STATS (growth versus peers and level index versus
- * peers; one file per statistic, indicator and series) plus the two indexes naming
+ * Computes every statistic in PEER_STATS (growth versus peers, level index versus
+ * peers and level difference versus peers; one file per statistic, indicator and
+ * series) plus the three indexes naming
  * the default series. See data/README.md.
  *
  *   npm run compute:vs-peers
  */
 import {
+  DIFF_STATS_INDEX_FILE,
   GROWTH_STATS_INDEX_FILE,
   LEVEL_STATS_INDEX_FILE,
   PEER_STATS,
   computeFromDisk,
+  diffStatsIndex,
   growthStatsIndex,
   levelStatsIndex,
 } from "./lib/vs-peers.ts";
@@ -32,6 +35,7 @@ async function main(): Promise<void> {
   }
   await writeFileAtomic(GROWTH_STATS_INDEX_FILE, JSON.stringify(growthStatsIndex(), null, 2) + "\n");
   await writeFileAtomic(LEVEL_STATS_INDEX_FILE, JSON.stringify(levelStatsIndex(), null, 2) + "\n");
+  await writeFileAtomic(DIFF_STATS_INDEX_FILE, JSON.stringify(diffStatsIndex(), null, 2) + "\n");
 }
 
 await main();

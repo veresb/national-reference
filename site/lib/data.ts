@@ -14,12 +14,13 @@ import type {
   CabinetYearsFile,
 } from "../../scripts/lib/cabinet-summary.ts";
 import type { ObservationRecord, SourceKey } from "../../scripts/lib/records.ts";
-import type { GrowthVsPeers, InheritedNotes, LevelVsPeers } from "../../scripts/lib/vs-peers.ts";
+import type { DiffVsPeers, GrowthVsPeers, InheritedNotes, LevelVsPeers } from "../../scripts/lib/vs-peers.ts";
 import type { CabinetRegisterFile, RegisterEntry, RegisterSegment } from "../../scripts/lib/cabinet-parties.ts";
 
 export type {
   CabinetLevelSummary,
   CabinetSummary,
+  DiffVsPeers,
   GrowthVsPeers,
   InheritedNotes,
   LevelVsPeers,
@@ -301,6 +302,70 @@ export function demographyData(country: string, peerGroup: string): DemographyDa
     lifeExpectancy: rawSeries(country, le.source, "life_expectancy", le.series),
     fertilityVsPeers: tfr,
     lifeExpectancyVsPeers: le,
+  };
+}
+
+export interface DiffStatData {
+  indicator: string;
+  source: SourceKey;
+  series: string;
+  records: DiffVsPeers[];
+  byCabinet: CabinetSummaryFile;
+}
+
+/** The default level-difference statistic (own minus peers, in pp) for an indicator. */
+export function diffStat(country: string, peerGroup: string, indicator: string): DiffStatData {
+  const stat = defaultStat("diff_vs_peers.index.json", indicator, peerGroup);
+  return {
+    indicator,
+    source: stat.source as SourceKey,
+    series: stat.series,
+    records: mine(country, peerGroup)(readJson<DiffVsPeers[]>(join(COMPUTED_DIR, stat.file))),
+    byCabinet: readJson<CabinetSummaryFile>(join(COMPUTED_DIR, stat.cabinet_summary_file)),
+  };
+}
+
+export interface HealthData {
+  /** Raw World Bank series (the ones the statistics use), year -> record. */
+  currentGdp: Map<number, ObservationRecord>;
+  govGdp: Map<number, ObservationRecord>;
+  privateShare: Map<number, ObservationRecord>;
+  oopShare: Map<number, ObservationRecord>;
+  govShareOfGge: Map<number, ObservationRecord>;
+  govPerCapita: Map<number, ObservationRecord>;
+  /** Level differences vs peers, in pp. */
+  govGdpVsPeers: DiffStatData;
+  currentGdpVsPeers: DiffStatData;
+  privateShareVsPeers: DiffStatData;
+  oopShareVsPeers: DiffStatData;
+  govShareOfGgeVsPeers: DiffStatData;
+  /** Government health spending per capita (PPP) as a level index vs peers. */
+  govPerCapitaVsPeers: LevelStatData;
+}
+
+export function healthData(country: string, peerGroup: string): HealthData {
+  const diff = (indicator: string) => diffStat(country, peerGroup, indicator);
+  const raw = (d: { source: SourceKey; series: string }, indicator: string) => rawSeries(country, d.source, indicator, d.series);
+  const govGdpVsPeers = diff("health_exp_gov_gdp");
+  const currentGdpVsPeers = diff("health_exp_current_gdp");
+  const privateShareVsPeers = diff("health_exp_private_share");
+  const oopShareVsPeers = diff("health_exp_oop_share");
+  const govShareOfGgeVsPeers = diff("health_exp_gov_share_of_gge");
+  const govPerCapitaVsPeers = levelStat(country, peerGroup, "health_exp_gov_pc_ppp");
+  return {
+    // The same series the statistics use, as named in their index.
+    currentGdp: raw(currentGdpVsPeers, "health_exp_current_gdp"),
+    govGdp: raw(govGdpVsPeers, "health_exp_gov_gdp"),
+    privateShare: raw(privateShareVsPeers, "health_exp_private_share"),
+    oopShare: raw(oopShareVsPeers, "health_exp_oop_share"),
+    govShareOfGge: raw(govShareOfGgeVsPeers, "health_exp_gov_share_of_gge"),
+    govPerCapita: raw(govPerCapitaVsPeers, "health_exp_gov_pc_ppp"),
+    govGdpVsPeers,
+    currentGdpVsPeers,
+    privateShareVsPeers,
+    oopShareVsPeers,
+    govShareOfGgeVsPeers,
+    govPerCapitaVsPeers,
   };
 }
 

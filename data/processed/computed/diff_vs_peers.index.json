@@ -1,0 +1,52 @@
+[
+  {
+    "file": "diff_vs_peers.health_exp_gov_gdp.SH.XPD.GHED.GD.ZS.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_gdp",
+    "source": "worldbank",
+    "series": "SH.XPD.GHED.GD.ZS",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.health_exp_gov_gdp.SH.XPD.GHED.GD.ZS.json"
+  },
+  {
+    "file": "diff_vs_peers.health_exp_current_gdp.SH.XPD.CHEX.GD.ZS.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "health_exp_current_gdp",
+    "source": "worldbank",
+    "series": "SH.XPD.CHEX.GD.ZS",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.health_exp_current_gdp.SH.XPD.CHEX.GD.ZS.json"
+  },
+  {
+    "file": "diff_vs_peers.health_exp_private_share.SH.XPD.PVTD.CH.ZS.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "health_exp_private_share",
+    "source": "worldbank",
+    "series": "SH.XPD.PVTD.CH.ZS",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.health_exp_private_share.SH.XPD.PVTD.CH.ZS.json"
+  },
+  {
+    "file": "diff_vs_peers.health_exp_oop_share.SH.XPD.OOPC.CH.ZS.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "health_exp_oop_share",
+    "source": "worldbank",
+    "series": "SH.XPD.OOPC.CH.ZS",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.health_exp_oop_share.SH.XPD.OOPC.CH.ZS.json"
+  },
+  {
+    "file": "diff_vs_peers.health_exp_gov_share_of_gge.SH.XPD.GHED.GE.ZS.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_share_of_gge",
+    "source": "worldbank",
+    "series": "SH.XPD.GHED.GE.ZS",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.health_exp_gov_share_of_gge.SH.XPD.GHED.GE.ZS.json"
+  }
+]

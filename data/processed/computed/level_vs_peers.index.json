@@ -28,5 +28,15 @@
     "series": "SP.DYN.LE00.IN",
     "default": true,
     "cabinet_summary_file": "cabinet_summary_level_vs_peers.life_expectancy.SP.DYN.LE00.IN.json"
+  },
+  {
+    "file": "level_vs_peers.health_exp_gov_pc_ppp.SH.XPD.GHED.PP.CD.json",
+    "type": "level_index",
+    "peer_group": "V4",
+    "indicator": "health_exp_gov_pc_ppp",
+    "source": "worldbank",
+    "series": "SH.XPD.GHED.PP.CD",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_level_vs_peers.health_exp_gov_pc_ppp.SH.XPD.GHED.PP.CD.json"
   }
 ]

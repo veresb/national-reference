@@ -34,6 +34,9 @@ data/processed/    normalised records
   computed/cabinet_summary_vs_peers.json  provisional average vs V4 per Hungarian cabinet (GDP)
   computed/cabinet_summary_vs_peers.<indicator>.<series>.json  the same for the other growth statistics
   computed/cabinet_summary_level_vs_peers.<indicator>.<series>.json  entry and exit level index per cabinet
+  computed/diff_vs_peers.<indicator>.<series>.json  level gap versus the peer-group average, in pp (percentage indicators)
+  computed/diff_vs_peers.index.json    the same index for the level-gap files
+  computed/cabinet_summary_diff_vs_peers.<indicator>.<series>.json  day-weighted average gap per cabinet
   computed/cabinet_register.json       per cabinet: dates, days, formation citation, governing parties
 ```
 
@@ -95,6 +98,23 @@ collapses, averages or picks between series.
 | `SP.POP.TOTL` | `population` | Total population: all residents regardless of legal status or citizenship (midyear) | `people` (stated in `WB_SERIES`; the name gives none) |
 | `SP.DYN.TFRT.IN` | `tfr` | Total fertility rate: children a woman would bear at current age-specific fertility rates | `births per woman` |
 | `SP.DYN.LE00.IN` | `life_expectancy` | Life expectancy at birth, both sexes | `years` |
+| `SH.XPD.CHEX.GD.ZS` | `health_exp_current_gdp` | Current health expenditure, all financing sources | `% of GDP` |
+| `SH.XPD.GHED.GD.ZS` | `health_exp_gov_gdp` | Domestic general government health expenditure (incl. compulsory social health insurance) | `% of GDP` |
+| `SH.XPD.PVTD.CH.ZS` | `health_exp_private_share` | Domestic private health expenditure (voluntary insurance, out-of-pocket, NPISH, enterprises) | `% of current health expenditure` |
+| `SH.XPD.OOPC.CH.ZS` | `health_exp_oop_share` | Out-of-pocket expenditure (part of private) | `% of current health expenditure` |
+| `SH.XPD.GHED.GE.ZS` | `health_exp_gov_share_of_gge` | Domestic general government health expenditure | `% of general government expenditure` |
+| `SH.XPD.GHED.PP.CD` | `health_exp_gov_pc_ppp` | Domestic general government health expenditure per capita | `current international $` |
+
+**Health expenditure.** The six `SH.XPD.*` series are the WHO Global Health Expenditure
+Database (System of Health Accounts 2011), republished in WDI. They start in 2000; the most
+recent year can differ between series. Current health expenditure excludes capital spending.
+It is financed by government (including compulsory insurance; in Hungary NEAK), domestic private
+sources and external sources: `health_exp_gov_gdp` and `health_exp_private_share` are two
+parts of `health_exp_current_gdp`, and external financing is the small remainder (a build check
+holds them together; see `diff_vs_peers`). Eurostat's COFOG "health" (government spending by
+function) is a different, wider measure (it includes capital spending and excludes private
+spending) and is not mixed in. The per capita series is in current, not constant, international
+dollars, so it is compared with peers within each year (level index), never across years.
 
 **Footnotes (`notes`).** The World Bank publishes per-year footnotes, such as a break in series
 or an estimated value. A break in series means values before and after it are not directly
@@ -134,9 +154,13 @@ comparable, so the data keeps that information instead of dropping it at ingest.
 
 **Consistency check.** For every country and year where all three exist, `gdp_ppp /
 population` must match `gdp_pc_ppp` within 0.5%. This is an identity between the World Bank's
-own series, not a hand-supplied value. With the 2026-07-13 vintage it holds in all 144
-country-years (1990–2025); the largest deviation is about 6 × 10⁻¹³ %, so the per-capita series
-is GDP divided by population.
+own series, not a hand-supplied value. With the 2026-07-13 vintage it held in all 144
+country-years (1990–2025) to about 6 × 10⁻¹³ %, so the per-capita series is GDP divided by
+population. Since the December 2026 refresh the World Bank serves GDP and GDP per capita from its
+2026-11-11 update and population from its 2026-12-16 update, which revised five population values
+(Hungary 2022 by +0.41%, and 2025 for all four countries) without recomputing GDP per capita. The
+identity still holds within 0.5%; the largest deviation is Hungary 2022, −0.41%. All other
+country-years still match exactly.
 
 ### AMECO (European Commission, DG ECFIN)
 
@@ -330,7 +354,7 @@ attributed to the derived series itself. It changes no values.
 
 | indicator | source | numerator | denominator | justification |
 |---|---|---|---|---|
-| `gdp_pc_ppp` | `worldbank` | `gdp_ppp` | `population` | The consistency check finds GDP / population equal to GDP per capita within 6.11 × 10⁻¹³ % in all 144 V4 country-years (1990–2025, vintage 2026-07-13). |
+| `gdp_pc_ppp` | `worldbank` | `gdp_ppp` | `population` | The consistency check found GDP / population equal to GDP per capita within 6.11 × 10⁻¹³ % in all 144 V4 country-years (1990–2025, vintage 2026-07-13). Since population moved to the 2026-12-16 update ahead of GDP, five country-years deviate (largest: Hungary 2022, −0.41%). |
 
 Each input indicator must have exactly one series from the source, or the computation fails.
 In practice this brings the population footnotes (breaks in series; Polish estimates for
@@ -478,6 +502,7 @@ average.
 | `level_vs_peers.gdp_pc_ppp.NY.GDP.PCAP.PP.KD.json` | `gdp_pc_ppp` | `worldbank` | `NY.GDP.PCAP.PP.KD` | 1990–2025 |
 | `level_vs_peers.tfr.SP.DYN.TFRT.IN.json` | `tfr` | `worldbank` | `SP.DYN.TFRT.IN` | 1960–2024 |
 | `level_vs_peers.life_expectancy.SP.DYN.LE00.IN.json` | `life_expectancy` | `worldbank` | `SP.DYN.LE00.IN` | 1960–2024 |
+| `level_vs_peers.health_exp_gov_pc_ppp.SH.XPD.GHED.PP.CD.json` | `health_exp_gov_pc_ppp` | `worldbank` | `SH.XPD.GHED.PP.CD` | 2000–2023 |
 
 `level_vs_peers.index.json` lists them with `type`, `default` and, as the growth index does,
 `cabinet_summary_file`. The rules are those of the
@@ -676,6 +701,51 @@ GDP per capita, Horn: `change` = −7.2194. Lag 0, fertility, Második Orbán: `
 (tolerance 0.0001 each). The Strategist computed both by hand as exit minus entry from the
 full-precision level-index values reported by an earlier run (GDP 1998 97.57249072472214 and
 1994 104.79191431680688; fertility 2013 99.7555012224939 and 2009 91.0344827586207).
+
+### `diff_vs_peers*.json`: level gap versus the peer average (percentage indicators)
+
+For indicators that are themselves percentages (health spending as % of GDP, the private share
+of health spending), neither a growth rate nor an index of the share is meaningful to read.
+The statistic is the gap in percentage points:
+`value_c[y] - mean(value_p[y] for the other members p)`. It is computed by the same core as the
+level index (`compareWithPeers` with the level measure): one explicitly named series per
+comparison, actual values only, a year only if the country and all peers have a value, one
+vintage, flags and notes inherited.
+
+| File | Indicator | Series | Years |
+|---|---|---|---|
+| `diff_vs_peers.health_exp_gov_gdp.SH.XPD.GHED.GD.ZS.json` | `health_exp_gov_gdp` | `SH.XPD.GHED.GD.ZS` | 2000–2023 |
+| `diff_vs_peers.health_exp_current_gdp.SH.XPD.CHEX.GD.ZS.json` | `health_exp_current_gdp` | `SH.XPD.CHEX.GD.ZS` | 2000–2023 |
+| `diff_vs_peers.health_exp_private_share.SH.XPD.PVTD.CH.ZS.json` | `health_exp_private_share` | `SH.XPD.PVTD.CH.ZS` | 2000–2023 |
+| `diff_vs_peers.health_exp_oop_share.SH.XPD.OOPC.CH.ZS.json` | `health_exp_oop_share` | `SH.XPD.OOPC.CH.ZS` | 2000–2023 |
+| `diff_vs_peers.health_exp_gov_share_of_gge.SH.XPD.GHED.GE.ZS.json` | `health_exp_gov_share_of_gge` | `SH.XPD.GHED.GE.ZS` | 2000–2023 |
+
+`diff_vs_peers.index.json` lists them with `type` (`level_diff_pp`), `default` and
+`cabinet_summary_file`. The government health spending per capita series is a level index
+(`level_vs_peers.health_exp_gov_pc_ppp.SH.XPD.GHED.PP.CD.json`, 2000–2023), since it is an
+amount, not a share. Record fields are those of the level index, with `diff_pp`
+(`own_value - peer_avg`, in pp) in place of `index`.
+
+### `cabinet_summary_diff_vs_peers*.json`: average gap per cabinet
+
+The same summary as for growth (`cabinet_summary_vs_peers*.json`, same schema and code): the
+day-weighted mean of Hungary's yearly `diff_pp`, under lag 0 (days in year y weighted by the gap
+in y) and lag 1 (by the gap in y+1, since a year's spending follows the budget adopted the year
+before), uncovered days left out, 365-day qualification. For these statistics the field
+`provisional_avg_vs_v4` is the plain average gap in pp, not a placeholder for another
+statistic. The data begin in 2000, so Németh, Antall, Boross and Horn have no covered days and
+the First Orbán cabinet's lag-0 average covers 2000–2002 only.
+
+**Build checks.** Every file, its index and its cabinet summary must match a fresh
+computation. Known values (tolerance 0.0001): Hungary 2015 government health spending
+gap −0.6476 pp, and the Bajnai cabinet's average gap −0.5328 (lag 0) and −0.4492 (lag 1);
+Hungary 2015 government spending per capita level index 76.59 (tolerance 0.01). They were
+computed by hand in a separate script from the raw World Bank responses (vintage 2026-12-16),
+not through this code; they check the arithmetic and the lag logic. The unqualified cabinets
+are Németh, Antall, Boross, Horn and Magyar under both lags, plus Orbán V under lag 1 (its
+only gap year after 2022 is 2023). **Identity check:** for every V4 country-year, current ×
+(1 − private share) − government must lie between −0.001 and 0.02 pp of GDP (the external
+financing remainder; largest found 0.009, Poland 2013).
 
 ### `cabinet_register.json`: the Cabinets section
 

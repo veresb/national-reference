@@ -1,10 +1,13 @@
 /**
  * Statistics versus peers: a country compared with the unweighted mean of the other
- * members of its peer group, year by year. Two statistic types share one registry
+ * members of its peer group, year by year. Three statistic types share one registry
  * (PEER_STATS) and one comparison core (compareWithPeers):
  *
  *   growth_diff_pp: own year-on-year growth minus the peers' mean growth, in pp;
- *   level_index:    own value as an index of the peers' mean value (peers = 100).
+ *   level_index:    own value as an index of the peers' mean value (peers = 100);
+ *   level_diff_pp:  own value minus the peers' mean value, in pp, for indicators that
+ *                   are themselves percentages (e.g. health spending as % of GDP),
+ *                   where a growth rate or an index of a share would mislead.
  *
  * The core owns everything the types have in common: explicit source/series
  * selection, the peer set, the completeness rule, the vintage check, the
@@ -99,6 +102,28 @@ export interface LevelVsPeers {
   peer_avg: number;
   /** own_value / peer_avg * 100 */
   index: number;
+  peers_used: string[];
+  flags: Flag[];
+  /** Notes on the inputs used (own and peers, this year); absent (never empty) when none. */
+  notes_inherited?: InheritedNotes[];
+  /** Vintage of every input record used (all must agree). */
+  vintage: string;
+}
+
+export interface DiffVsPeers {
+  country: string;
+  year: number;
+  peer_group: string;
+  indicator: IndicatorKey;
+  source: SourceKey;
+  /** As in GrowthVsPeers. */
+  source_series: string;
+  /** value[year], a percentage */
+  own_value: number;
+  /** Unweighted mean of the other members' values in the same year. */
+  peer_avg: number;
+  /** own_value - peer_avg, in percentage points. */
+  diff_pp: number;
   peers_used: string[];
   flags: Flag[];
   /** Notes on the inputs used (own and peers, this year); absent (never empty) when none. */
@@ -389,9 +414,31 @@ export function computeLevelVsPeers(inputs: PeerInputs): { results: LevelVsPeers
   return { results, skipped };
 }
 
+export function computeDiffVsPeers(inputs: PeerInputs): { results: DiffVsPeers[]; skipped: Skipped[] } {
+  const { comparisons, skipped } = compareWithPeers(inputs, LEVEL);
+  const results = comparisons.map(
+    (c): DiffVsPeers => ({
+      country: c.country,
+      year: c.year,
+      peer_group: inputs.peerGroup,
+      indicator: inputs.indicator,
+      source: inputs.source,
+      source_series: c.sourceSeries,
+      own_value: c.own,
+      peer_avg: c.peerAvg,
+      diff_pp: c.own - c.peerAvg,
+      peers_used: c.peers,
+      flags: c.flags,
+      ...(c.notesInherited.length > 0 ? { notes_inherited: c.notesInherited } : {}),
+      vintage: c.vintage,
+    }),
+  );
+  return { results, skipped };
+}
+
 // ---- Published statistics versus peers ------------------------------------------
 
-export type StatType = "growth_diff_pp" | "level_index";
+export type StatType = "growth_diff_pp" | "level_index" | "level_diff_pp";
 
 interface StatBase {
   type: StatType;
@@ -406,8 +453,8 @@ interface StatBase {
   file: string;
   /**
    * Output of the per-cabinet summary built from this statistic. Its kind follows
-   * the statistic type (see cabinet-summary.ts): growth_diff_pp -> day-weighted
-   * provisional average; level_index -> entry and exit index by majority year.
+   * the statistic type (see cabinet-summary.ts): growth_diff_pp and level_diff_pp ->
+   * day-weighted average of diff_pp; level_index -> entry and exit index by majority year.
    */
   cabinetSummaryFile: string;
 }
@@ -420,11 +467,16 @@ export interface LevelStat extends StatBase {
   type: "level_index";
 }
 
-export type PeerStat = GrowthStat | LevelStat;
+export interface DiffStat extends StatBase {
+  type: "level_diff_pp";
+}
+
+export type PeerStat = GrowthStat | LevelStat | DiffStat;
 
 export const GROWTH_VS_PEERS_FILE = join(COMPUTED_DIR, "growth_vs_peers.json");
 export const GROWTH_STATS_INDEX_FILE = join(COMPUTED_DIR, "growth_vs_peers.index.json");
 export const LEVEL_STATS_INDEX_FILE = join(COMPUTED_DIR, "level_vs_peers.index.json");
+export const DIFF_STATS_INDEX_FILE = join(COMPUTED_DIR, "diff_vs_peers.index.json");
 export const CABINET_SUMMARY_FILE = join(COMPUTED_DIR, "cabinet_summary_vs_peers.json");
 
 const ameco = (suffix: string) => (country: string) => `${country}.${suffix}`;
@@ -440,6 +492,19 @@ const worldbankLevel = (indicator: IndicatorKey, series: string): LevelStat => (
   isDefault: true,
   file: join(COMPUTED_DIR, `level_vs_peers.${indicator}.${series}.json`),
   cabinetSummaryFile: join(COMPUTED_DIR, `cabinet_summary_level_vs_peers.${indicator}.${series}.json`),
+});
+
+/** A World Bank level-difference statistic (a percentage indicator, own minus peers in pp). */
+const worldbankDiff = (indicator: IndicatorKey, series: string): DiffStat => ({
+  type: "level_diff_pp",
+  peerGroup: "V4",
+  indicator,
+  source: "worldbank",
+  series,
+  seriesFor: () => series,
+  isDefault: true,
+  file: join(COMPUTED_DIR, `diff_vs_peers.${indicator}.${series}.json`),
+  cabinetSummaryFile: join(COMPUTED_DIR, `cabinet_summary_diff_vs_peers.${indicator}.${series}.json`),
 });
 
 export const PEER_STATS: PeerStat[] = [
@@ -479,10 +544,17 @@ export const PEER_STATS: PeerStat[] = [
   worldbankLevel("gdp_pc_ppp", "NY.GDP.PCAP.PP.KD"),
   worldbankLevel("tfr", "SP.DYN.TFRT.IN"),
   worldbankLevel("life_expectancy", "SP.DYN.LE00.IN"),
+  worldbankDiff("health_exp_gov_gdp", "SH.XPD.GHED.GD.ZS"),
+  worldbankDiff("health_exp_current_gdp", "SH.XPD.CHEX.GD.ZS"),
+  worldbankDiff("health_exp_private_share", "SH.XPD.PVTD.CH.ZS"),
+  worldbankDiff("health_exp_oop_share", "SH.XPD.OOPC.CH.ZS"),
+  worldbankDiff("health_exp_gov_share_of_gge", "SH.XPD.GHED.GE.ZS"),
+  worldbankLevel("health_exp_gov_pc_ppp", "SH.XPD.GHED.PP.CD"),
 ];
 
 export const GROWTH_STATS = PEER_STATS.filter((s): s is GrowthStat => s.type === "growth_diff_pp");
 export const LEVEL_STATS = PEER_STATS.filter((s): s is LevelStat => s.type === "level_index");
+export const DIFF_STATS = PEER_STATS.filter((s): s is DiffStat => s.type === "level_diff_pp");
 
 function checkDefaults(stats: PeerStat[]): void {
   for (const ind of new Set(stats.map((s) => s.indicator))) {
@@ -520,6 +592,21 @@ export function levelStatsIndex(): object {
   }));
 }
 
+/** The same for the level-difference files. */
+export function diffStatsIndex(): object {
+  checkDefaults(DIFF_STATS);
+  return DIFF_STATS.map((s) => ({
+    file: s.file.split("/").pop(),
+    type: s.type,
+    peer_group: s.peerGroup,
+    indicator: s.indicator,
+    source: s.source,
+    series: s.series,
+    default: s.isDefault,
+    cabinet_summary_file: s.cabinetSummaryFile.split("/").pop(),
+  }));
+}
+
 /** Loads the manual files and the members' processed records for one statistic. */
 async function loadInputs(stat: PeerStat): Promise<PeerInputs> {
   const { peerGroup, indicator, source, seriesFor } = stat;
@@ -544,8 +631,16 @@ type Computed<T> = { results: T[]; skipped: Skipped[] };
 /** Loads one statistic's inputs from disk and computes it. */
 export async function computeFromDisk(stat: GrowthStat): Promise<Computed<GrowthVsPeers>>;
 export async function computeFromDisk(stat: LevelStat): Promise<Computed<LevelVsPeers>>;
-export async function computeFromDisk(stat: PeerStat): Promise<Computed<GrowthVsPeers | LevelVsPeers>>;
-export async function computeFromDisk(stat: PeerStat): Promise<Computed<GrowthVsPeers | LevelVsPeers>> {
+export async function computeFromDisk(stat: DiffStat): Promise<Computed<DiffVsPeers>>;
+export async function computeFromDisk(stat: PeerStat): Promise<Computed<GrowthVsPeers | LevelVsPeers | DiffVsPeers>>;
+export async function computeFromDisk(stat: PeerStat): Promise<Computed<GrowthVsPeers | LevelVsPeers | DiffVsPeers>> {
   const inputs = await loadInputs(stat);
-  return stat.type === "growth_diff_pp" ? computeGrowthVsPeers(inputs) : computeLevelVsPeers(inputs);
+  switch (stat.type) {
+    case "growth_diff_pp":
+      return computeGrowthVsPeers(inputs);
+    case "level_index":
+      return computeLevelVsPeers(inputs);
+    case "level_diff_pp":
+      return computeDiffVsPeers(inputs);
+  }
 }
