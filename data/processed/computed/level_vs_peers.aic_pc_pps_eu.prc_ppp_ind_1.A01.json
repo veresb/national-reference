@@ -1,0 +1,2266 @@
+[
+  {
+    "country": "CZE",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 71,
+    "peer_avg": 48.666666666666664,
+    "index": 145.8904109589041,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 73,
+    "peer_avg": 51,
+    "index": 143.13725490196077,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 73,
+    "peer_avg": 52.333333333333336,
+    "index": 139.4904458598726,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 71,
+    "peer_avg": 53.333333333333336,
+    "index": 133.125,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 70,
+    "peer_avg": 53,
+    "index": 132.0754716981132,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 69,
+    "peer_avg": 53.333333333333336,
+    "index": 129.375,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 72,
+    "peer_avg": 55.333333333333336,
+    "index": 130.12048192771084,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 71,
+    "peer_avg": 57.666666666666664,
+    "index": 123.121387283237,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 74,
+    "peer_avg": 58,
+    "index": 127.58620689655173,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 74,
+    "peer_avg": 59,
+    "index": 125.42372881355932,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 74,
+    "peer_avg": 59,
+    "index": 125.42372881355932,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 72,
+    "peer_avg": 59.666666666666664,
+    "index": 120.67039106145252,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 74,
+    "peer_avg": 61.666666666666664,
+    "index": 120,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 75,
+    "peer_avg": 64.33333333333333,
+    "index": 116.58031088082903,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 77,
+    "peer_avg": 66,
+    "index": 116.66666666666667,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 78,
+    "peer_avg": 69,
+    "index": 113.04347826086956,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 77,
+    "peer_avg": 70,
+    "index": 110.00000000000001,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 77,
+    "peer_avg": 71,
+    "index": 108.45070422535213,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 79,
+    "peer_avg": 70.66666666666667,
+    "index": 111.79245283018868,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 81,
+    "peer_avg": 71,
+    "index": 114.08450704225352,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 82,
+    "peer_avg": 71.33333333333333,
+    "index": 114.95327102803739,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 83,
+    "peer_avg": 69.33333333333333,
+    "index": 119.71153846153848,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 86,
+    "peer_avg": 69.33333333333333,
+    "index": 124.03846153846155,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 87,
+    "peer_avg": 70,
+    "index": 124.28571428571429,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 88,
+    "peer_avg": 71.33333333333333,
+    "index": 123.36448598130842,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 89,
+    "peer_avg": 76.33333333333333,
+    "index": 116.59388646288211,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 86,
+    "peer_avg": 76.66666666666667,
+    "index": 112.17391304347825,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 82,
+    "peer_avg": 76.33333333333333,
+    "index": 107.4235807860262,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 82,
+    "peer_avg": 76.66666666666667,
+    "index": 106.95652173913044,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 83,
+    "peer_avg": 78,
+    "index": 106.41025641025641,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "CZE",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 82,
+    "peer_avg": 78.33333333333333,
+    "index": 104.68085106382978,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "preliminary"
+        ]
+      }
+    ],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 55,
+    "peer_avg": 54,
+    "index": 101.85185185185186,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 53,
+    "peer_avg": 57.666666666666664,
+    "index": 91.90751445086705,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 52,
+    "peer_avg": 59.333333333333336,
+    "index": 87.64044943820224,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 53,
+    "peer_avg": 59.333333333333336,
+    "index": 89.32584269662921,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 54,
+    "peer_avg": 58.333333333333336,
+    "index": 92.57142857142857,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 55,
+    "peer_avg": 58,
+    "index": 94.82758620689656,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 57,
+    "peer_avg": 60.333333333333336,
+    "index": 94.47513812154695,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 61,
+    "peer_avg": 61,
+    "index": 100,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 64,
+    "peer_avg": 61.333333333333336,
+    "index": 104.34782608695652,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 63,
+    "peer_avg": 62.666666666666664,
+    "index": 100.53191489361704,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 64,
+    "peer_avg": 62.333333333333336,
+    "index": 102.67379679144383,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 63,
+    "peer_avg": 62.666666666666664,
+    "index": 100.53191489361704,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 61,
+    "peer_avg": 66,
+    "index": 92.42424242424242,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 61,
+    "peer_avg": 69,
+    "index": 88.40579710144928,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 61,
+    "peer_avg": 71.33333333333333,
+    "index": 85.51401869158879,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 62,
+    "peer_avg": 74.33333333333333,
+    "index": 83.40807174887892,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 63,
+    "peer_avg": 74.66666666666667,
+    "index": 84.375,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 63,
+    "peer_avg": 75.66666666666667,
+    "index": 83.25991189427312,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 63,
+    "peer_avg": 76,
+    "index": 82.89473684210526,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 63,
+    "peer_avg": 77,
+    "index": 81.81818181818183,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 63,
+    "peer_avg": 77.66666666666667,
+    "index": 81.11587982832617,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 63,
+    "peer_avg": 76,
+    "index": 82.89473684210526,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 63,
+    "peer_avg": 77,
+    "index": 81.81818181818183,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 64,
+    "peer_avg": 77.66666666666667,
+    "index": 82.40343347639485,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 66,
+    "peer_avg": 78.66666666666667,
+    "index": 83.89830508474576,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 69,
+    "peer_avg": 83,
+    "index": 83.13253012048193,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 69,
+    "peer_avg": 82.33333333333333,
+    "index": 83.80566801619433,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 69,
+    "peer_avg": 80.66666666666667,
+    "index": 85.53719008264463,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 70,
+    "peer_avg": 80.66666666666667,
+    "index": 86.77685950413223,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 72,
+    "peer_avg": 81.66666666666667,
+    "index": 88.16326530612244,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "HUN",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 72,
+    "peer_avg": 81.66666666666667,
+    "index": 88.16326530612244,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "preliminary"
+        ]
+      }
+    ],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 45,
+    "peer_avg": 57.333333333333336,
+    "index": 78.48837209302324,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 48,
+    "peer_avg": 59.333333333333336,
+    "index": 80.89887640449437,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 50,
+    "peer_avg": 60,
+    "index": 83.33333333333334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 51,
+    "peer_avg": 60,
+    "index": 85,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 53,
+    "peer_avg": 58.666666666666664,
+    "index": 90.3409090909091,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 54,
+    "peer_avg": 58.333333333333336,
+    "index": 92.57142857142857,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 54,
+    "peer_avg": 61.333333333333336,
+    "index": 88.04347826086956,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 55,
+    "peer_avg": 63,
+    "index": 87.3015873015873,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 55,
+    "peer_avg": 64.33333333333333,
+    "index": 85.49222797927462,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 57,
+    "peer_avg": 64.66666666666667,
+    "index": 88.14432989690721,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 55,
+    "peer_avg": 65.33333333333333,
+    "index": 84.18367346938777,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 56,
+    "peer_avg": 65,
+    "index": 86.15384615384616,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 60,
+    "peer_avg": 66.33333333333333,
+    "index": 90.45226130653266,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 63,
+    "peer_avg": 68.33333333333333,
+    "index": 92.19512195121952,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 66,
+    "peer_avg": 69.66666666666667,
+    "index": 94.73684210526315,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 71,
+    "peer_avg": 71.33333333333333,
+    "index": 99.53271028037383,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 74,
+    "peer_avg": 71,
+    "index": 104.22535211267605,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 76,
+    "peer_avg": 71.33333333333333,
+    "index": 106.54205607476636,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 75,
+    "peer_avg": 72,
+    "index": 104.16666666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 76,
+    "peer_avg": 72.66666666666667,
+    "index": 104.58715596330275,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 77,
+    "peer_avg": 73,
+    "index": 105.47945205479452,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 77,
+    "peer_avg": 71.33333333333333,
+    "index": 107.94392523364486,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 78,
+    "peer_avg": 72,
+    "index": 108.33333333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 79,
+    "peer_avg": 72.66666666666667,
+    "index": 108.71559633027523,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 80,
+    "peer_avg": 74,
+    "index": 108.10810810810811,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 85,
+    "peer_avg": 77.66666666666667,
+    "index": 109.4420600858369,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 86,
+    "peer_avg": 76.66666666666667,
+    "index": 112.17391304347825,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 84,
+    "peer_avg": 75.66666666666667,
+    "index": 111.01321585903084,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 83,
+    "peer_avg": 76.33333333333333,
+    "index": 108.73362445414847,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 85,
+    "peer_avg": 77.33333333333333,
+    "index": 109.91379310344828,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "POL",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 86,
+    "peer_avg": 77,
+    "index": 111.68831168831169,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "preliminary"
+        ]
+      }
+    ],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 1995,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 46,
+    "peer_avg": 57,
+    "index": 80.7017543859649,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 52,
+    "peer_avg": 58,
+    "index": 89.65517241379311,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 1997,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 55,
+    "peer_avg": 58.333333333333336,
+    "index": 94.28571428571428,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 56,
+    "peer_avg": 58.333333333333336,
+    "index": 96,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 52,
+    "peer_avg": 59,
+    "index": 88.13559322033898,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 51,
+    "peer_avg": 59.333333333333336,
+    "index": 85.95505617977528,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 55,
+    "peer_avg": 61,
+    "index": 90.1639344262295,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 57,
+    "peer_avg": 62.333333333333336,
+    "index": 91.44385026737967,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 55,
+    "peer_avg": 64.33333333333333,
+    "index": 85.49222797927462,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 57,
+    "peer_avg": 64.66666666666667,
+    "index": 88.14432989690721,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 58,
+    "peer_avg": 64.33333333333333,
+    "index": 90.15544041450778,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 60,
+    "peer_avg": 63.666666666666664,
+    "index": 94.24083769633508,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 64,
+    "peer_avg": 65,
+    "index": 98.46153846153847,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 69,
+    "peer_avg": 66.33333333333333,
+    "index": 104.02010050251258,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 71,
+    "peer_avg": 68,
+    "index": 104.41176470588236,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 74,
+    "peer_avg": 70.33333333333333,
+    "index": 105.2132701421801,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 73,
+    "peer_avg": 71.33333333333333,
+    "index": 102.33644859813084,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 74,
+    "peer_avg": 72,
+    "index": 102.77777777777777,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 74,
+    "peer_avg": 72.33333333333333,
+    "index": 102.3041474654378,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 74,
+    "peer_avg": 73.33333333333333,
+    "index": 100.90909090909092,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 74,
+    "peer_avg": 74,
+    "index": 100,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 68,
+    "peer_avg": 74.33333333333333,
+    "index": 91.4798206278027,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 67,
+    "peer_avg": 75.66666666666667,
+    "index": 88.54625550660793,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 67,
+    "peer_avg": 76.66666666666667,
+    "index": 87.39130434782608,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 68,
+    "peer_avg": 78,
+    "index": 87.17948717948718,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 75,
+    "peer_avg": 81,
+    "index": 92.5925925925926,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 75,
+    "peer_avg": 80.33333333333333,
+    "index": 93.3609958506224,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 76,
+    "peer_avg": 78.33333333333333,
+    "index": 97.0212765957447,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 77,
+    "peer_avg": 78.33333333333333,
+    "index": 98.29787234042554,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 77,
+    "peer_avg": 80,
+    "index": 96.25,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-17"
+  },
+  {
+    "country": "SVK",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "aic_pc_pps_eu",
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "own_value": 77,
+    "peer_avg": 80,
+    "index": 96.25,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "preliminary"
+        ]
+      }
+    ],
+    "vintage": "2026-12-17"
+  }
+]

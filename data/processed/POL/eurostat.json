@@ -1,0 +1,2260 @@
+[
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 1995,
+    "value": 45,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 1996,
+    "value": 48,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 1997,
+    "value": 50,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 1998,
+    "value": 51,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 1999,
+    "value": 53,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2000,
+    "value": 54,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2001,
+    "value": 54,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2002,
+    "value": 55,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2003,
+    "value": 55,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2004,
+    "value": 57,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2005,
+    "value": 55,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2006,
+    "value": 56,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2007,
+    "value": 60,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2008,
+    "value": 63,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2009,
+    "value": 66,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2010,
+    "value": 71,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2011,
+    "value": 74,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2012,
+    "value": 76,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2013,
+    "value": 75,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2014,
+    "value": 76,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2015,
+    "value": 77,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2016,
+    "value": 77,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2017,
+    "value": 78,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2018,
+    "value": 79,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2019,
+    "value": 80,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2020,
+    "value": 85,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2021,
+    "value": 86,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2022,
+    "value": 84,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2023,
+    "value": 83,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2024,
+    "value": 85,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "aic_pc_pps_eu",
+    "year": 2025,
+    "value": 86,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.A01",
+    "unit": "Index, EU27 (2020) = 100: actual individual consumption per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2005,
+    "value": 45.3,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2006,
+    "value": 39.5,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2007,
+    "value": 34.4,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2008,
+    "value": 30.5,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2009,
+    "value": 27.8,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2010,
+    "value": 27.8,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2011,
+    "value": 27.2,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2012,
+    "value": 26.7,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2013,
+    "value": 25.8,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2014,
+    "value": 24.7,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2015,
+    "value": 23.4,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2016,
+    "value": 21.9,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2017,
+    "value": 19.5,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2018,
+    "value": 18.9,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2019,
+    "value": 18.2,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2020,
+    "value": 17.3,
+    "source": "eurostat",
+    "source_series": "ilc_peps01",
+    "unit": "% of persons, all ages (Europe 2020 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2015,
+    "value": 22.5,
+    "source": "eurostat",
+    "source_series": "ilc_peps01n",
+    "unit": "% of persons, all ages (2030 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2016,
+    "value": 20.6,
+    "source": "eurostat",
+    "source_series": "ilc_peps01n",
+    "unit": "% of persons, all ages (2030 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2017,
+    "value": 18.7,
+    "source": "eurostat",
+    "source_series": "ilc_peps01n",
+    "unit": "% of persons, all ages (2030 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2018,
+    "value": 18.2,
+    "source": "eurostat",
+    "source_series": "ilc_peps01n",
+    "unit": "% of persons, all ages (2030 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2019,
+    "value": 17.9,
+    "source": "eurostat",
+    "source_series": "ilc_peps01n",
+    "unit": "% of persons, all ages (2030 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2020,
+    "value": 17,
+    "source": "eurostat",
+    "source_series": "ilc_peps01n",
+    "unit": "% of persons, all ages (2030 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2021,
+    "value": 16.8,
+    "source": "eurostat",
+    "source_series": "ilc_peps01n",
+    "unit": "% of persons, all ages (2030 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2022,
+    "value": 15.9,
+    "source": "eurostat",
+    "source_series": "ilc_peps01n",
+    "unit": "% of persons, all ages (2030 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2023,
+    "value": 16.3,
+    "source": "eurostat",
+    "source_series": "ilc_peps01n",
+    "unit": "% of persons, all ages (2030 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2024,
+    "value": 16,
+    "source": "eurostat",
+    "source_series": "ilc_peps01n",
+    "unit": "% of persons, all ages (2030 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "arope",
+    "year": 2025,
+    "value": 15,
+    "source": "eurostat",
+    "source_series": "ilc_peps01n",
+    "unit": "% of persons, all ages (2030 definition)",
+    "vintage": "2026-12-08",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2009,
+    "value": 62.6,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2010,
+    "value": 62.2,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2011,
+    "value": 62.5,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2012,
+    "value": 62.9,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2013,
+    "value": 63.2,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2014,
+    "value": 64.9,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2015,
+    "value": 66.3,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2016,
+    "value": 68.2,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2017,
+    "value": 70,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2018,
+    "value": 71.4,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2019,
+    "value": 72.6,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2020,
+    "value": 72.8,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2021,
+    "value": 75.5,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2022,
+    "value": 76.7,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2023,
+    "value": 77.9,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2024,
+    "value": 78.4,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2025,
+    "value": 78.8,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 1998,
+    "value": 65.2,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "estimated",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 1999,
+    "value": 63,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "estimated",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2000,
+    "value": 61,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2001,
+    "value": 59.4,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2002,
+    "value": 57.4,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2003,
+    "value": 57.1,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2004,
+    "value": 57.3,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2005,
+    "value": 58.3,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2006,
+    "value": 60.1,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2007,
+    "value": 62.7,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2008,
+    "value": 65,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2009,
+    "value": 64.9,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2010,
+    "value": 64.3,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2011,
+    "value": 64.5,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2012,
+    "value": 64.7,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2013,
+    "value": 64.9,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2014,
+    "value": 66.5,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2015,
+    "value": 67.8,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2016,
+    "value": 69.3,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2017,
+    "value": 70.9,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2018,
+    "value": 72.2,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2019,
+    "value": 73,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "employment_rate",
+    "year": 2020,
+    "value": 73.6,
+    "source": "eurostat",
+    "source_series": "lfsi_emp_a_h",
+    "unit": "% of population, aged 20-64",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 1995,
+    "value": 44,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 1996,
+    "value": 46,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 1997,
+    "value": 47,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 1998,
+    "value": 48,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 1999,
+    "value": 49,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2000,
+    "value": 48,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2001,
+    "value": 48,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2002,
+    "value": 49,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2003,
+    "value": 50,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2004,
+    "value": 52,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2005,
+    "value": 52,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2006,
+    "value": 52,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2007,
+    "value": 54,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2008,
+    "value": 56,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2009,
+    "value": 60,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2010,
+    "value": 63,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2011,
+    "value": 66,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2012,
+    "value": 67,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2013,
+    "value": 67,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2014,
+    "value": 68,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2015,
+    "value": 70,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2016,
+    "value": 69,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2017,
+    "value": 70,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2018,
+    "value": 72,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2019,
+    "value": 74,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2020,
+    "value": 78,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2021,
+    "value": 79,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2022,
+    "value": 78,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2023,
+    "value": 77,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2024,
+    "value": 79,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gdp_pc_pps_eu",
+    "year": 2025,
+    "value": 80,
+    "source": "eurostat",
+    "source_series": "prc_ppp_ind_1.GDP",
+    "unit": "Index, EU27 (2020) = 100: GDP per capita in PPS",
+    "vintage": "2026-12-17",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2005,
+    "value": 35.6,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2006,
+    "value": 33.3,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2007,
+    "value": 32.2,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2008,
+    "value": 32,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2009,
+    "value": 31.4,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2010,
+    "value": 31.1,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2011,
+    "value": 31.1,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2012,
+    "value": 30.9,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2013,
+    "value": 30.7,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2014,
+    "value": 30.8,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2015,
+    "value": 30.6,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2016,
+    "value": 29.8,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2017,
+    "value": 29.2,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2018,
+    "value": 27.8,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2019,
+    "value": 28.5,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2020,
+    "value": 27.2,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2021,
+    "value": 26.8,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2022,
+    "value": 26.3,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2023,
+    "value": 27,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2024,
+    "value": 26,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "gini",
+    "year": 2025,
+    "value": 24.9,
+    "source": "eurostat",
+    "source_series": "ilc_di12",
+    "unit": "Gini coefficient of equivalised disposable income, points (0-100)",
+    "vintage": "2026-11-12",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2009,
+    "value": 8.5,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2010,
+    "value": 10,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2011,
+    "value": 10,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2012,
+    "value": 10.4,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2013,
+    "value": 10.6,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2014,
+    "value": 9.2,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2015,
+    "value": 7.7,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2016,
+    "value": 6.3,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2017,
+    "value": 5,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2018,
+    "value": 3.9,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2019,
+    "value": 3.3,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2020,
+    "value": 3.2,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2021,
+    "value": 3.4,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2022,
+    "value": 2.9,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2023,
+    "value": 2.8,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2024,
+    "value": 2.9,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2025,
+    "value": 3.1,
+    "source": "eurostat",
+    "source_series": "une_rt_a",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 1998,
+    "value": 10.3,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "estimated",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 1999,
+    "value": 13.2,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "estimated",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2000,
+    "value": 16.2,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2001,
+    "value": 18.3,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2002,
+    "value": 20,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2003,
+    "value": 19.7,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2004,
+    "value": 19,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2005,
+    "value": 17.8,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2006,
+    "value": 13.9,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2007,
+    "value": 9.6,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2008,
+    "value": 7.1,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2009,
+    "value": 8.2,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2010,
+    "value": 9.7,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2011,
+    "value": 9.7,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2012,
+    "value": 10.1,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2013,
+    "value": 10.3,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2014,
+    "value": 9,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2015,
+    "value": 7.5,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2016,
+    "value": 6.2,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2017,
+    "value": 4.9,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2018,
+    "value": 3.9,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2019,
+    "value": 3.3,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false,
+    "notes": [
+      {
+        "text": "break in time series",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ]
+  },
+  {
+    "country": "POL",
+    "indicator": "unemployment_rate",
+    "year": 2020,
+    "value": 3.2,
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "unit": "% of labour force, aged 15-74",
+    "vintage": "2026-12-10",
+    "forecast": false
+  }
+]

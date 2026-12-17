@@ -5,6 +5,7 @@ import { DemographySection } from "../../../components/DemographySection.tsx";
 import { EconomySection } from "../../../components/EconomySection.tsx";
 import { HealthSection } from "../../../components/HealthSection.tsx";
 import { LabourSection } from "../../../components/LabourSection.tsx";
+import { LivingStandardsSection } from "../../../components/LivingStandardsSection.tsx";
 import {
   cabinetRegister,
   cabinetYears,
@@ -13,6 +14,7 @@ import {
   gdpVsPeers,
   healthData,
   labourData,
+  livingStandardsData,
   partyDisplayNames,
   peerGroupsOf,
   vintages,
@@ -25,7 +27,7 @@ const PEER_GROUP = "V4";
 export const metadata: Metadata = {
   title: "Hungary",
   description:
-    "Hungary compared with the other Visegrád countries: economy, labour, demography and health spending, by year and by cabinet.",
+    "Hungary compared with the other Visegrád countries: economy, labour, demography, health spending and living standards, by year and by cabinet.",
 };
 
 /**
@@ -49,6 +51,7 @@ const SECTIONS = [
   { id: "labour", title: "Labour" },
   { id: "demography", title: "Demography" },
   { id: "health", title: "Health" },
+  { id: "living-standards", title: "Living standards" },
   { id: "cabinets", title: "Cabinets" },
 ] as const;
 
@@ -141,6 +144,15 @@ export default function HungaryPage() {
       </Section>
       <Section id="health" title="Health">
         <HealthSection data={healthData(COUNTRY, PEER_GROUP)} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />
+      </Section>
+      <Section id="living-standards" title="Living standards">
+        <LivingStandardsSection
+          data={livingStandardsData(COUNTRY, PEER_GROUP)}
+          cabinets={cabs}
+          cabinetYears={years}
+          peerGroup={group}
+          country={COUNTRY}
+        />
       </Section>
       <Section id="cabinets" title="Cabinets">
         <CabinetsSection register={register.records} cabinets={cabs} partyNames={partyDisplayNames()} asOf={register.as_of} />

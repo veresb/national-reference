@@ -1,0 +1,2094 @@
+[
+  {
+    "country": "CZE",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 6.5,
+    "peer_avg": 10.466666666666667,
+    "diff_pp": -3.966666666666667,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "estimated"
+        ]
+      },
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 8.8,
+    "peer_avg": 12.199999999999998,
+    "diff_pp": -3.399999999999997,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series",
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 8.8,
+    "peer_avg": 13.800000000000002,
+    "diff_pp": -5.000000000000002,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 8.2,
+    "peer_avg": 14.433333333333332,
+    "diff_pp": -6.2333333333333325,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.3,
+    "peer_avg": 14.833333333333334,
+    "diff_pp": -7.533333333333334,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.8,
+    "peer_avg": 14.4,
+    "diff_pp": -6.6000000000000005,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 8.3,
+    "peer_avg": 14.433333333333332,
+    "diff_pp": -6.133333333333331,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.9,
+    "peer_avg": 13.766666666666666,
+    "diff_pp": -5.866666666666665,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.2,
+    "peer_avg": 11.6,
+    "diff_pp": -4.3999999999999995,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 5.3,
+    "peer_avg": 9.366666666666667,
+    "diff_pp": -4.066666666666667,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 4.4,
+    "peer_avg": 8.133333333333333,
+    "diff_pp": -3.7333333333333325,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 6.7,
+    "peer_avg": 10.066666666666666,
+    "diff_pp": -3.3666666666666663,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.3,
+    "peer_avg": 11.766666666666666,
+    "diff_pp": -4.466666666666666,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 6.7,
+    "peer_avg": 11.433333333333332,
+    "diff_pp": -4.733333333333332,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "CZE",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7,
+    "peer_avg": 11.700000000000001,
+    "diff_pp": -4.700000000000001,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7,
+    "peer_avg": 11.566666666666668,
+    "diff_pp": -4.566666666666668,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 6.1,
+    "peer_avg": 9.966666666666667,
+    "diff_pp": -3.866666666666667,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 5.1,
+    "peer_avg": 8.6,
+    "diff_pp": -3.5,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 4,
+    "peer_avg": 7,
+    "diff_pp": -3,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 2.9,
+    "peer_avg": 5.733333333333334,
+    "diff_pp": -2.8333333333333344,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 2.2,
+    "peer_avg": 4.7,
+    "diff_pp": -2.5,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 2,
+    "peer_avg": 4.166666666666667,
+    "diff_pp": -2.166666666666667,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "CZE",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 2.6,
+    "peer_avg": 4.7,
+    "diff_pp": -2.1,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 8.5,
+    "peer_avg": 9.799999999999999,
+    "diff_pp": -1.299999999999999,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "estimated"
+        ]
+      },
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7,
+    "peer_avg": 12.799999999999999,
+    "diff_pp": -5.799999999999999,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series",
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 6.4,
+    "peer_avg": 14.6,
+    "diff_pp": -8.2,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 5.7,
+    "peer_avg": 15.266666666666666,
+    "diff_pp": -9.566666666666666,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 5.8,
+    "peer_avg": 15.333333333333334,
+    "diff_pp": -9.533333333333335,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 5.9,
+    "peer_avg": 15.033333333333333,
+    "diff_pp": -9.133333333333333,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 6.1,
+    "peer_avg": 15.166666666666666,
+    "diff_pp": -9.066666666666666,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.2,
+    "peer_avg": 14,
+    "diff_pp": -6.8,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.5,
+    "peer_avg": 11.5,
+    "diff_pp": -4,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.4,
+    "peer_avg": 8.666666666666666,
+    "diff_pp": -1.2666666666666657,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.8,
+    "peer_avg": 7,
+    "diff_pp": 0.7999999999999998,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 10,
+    "peer_avg": 8.966666666666667,
+    "diff_pp": 1.0333333333333332,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 11.2,
+    "peer_avg": 10.466666666666667,
+    "diff_pp": 0.7333333333333325,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 11,
+    "peer_avg": 10,
+    "diff_pp": 1,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "CZE",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 11,
+    "peer_avg": 10.366666666666667,
+    "diff_pp": 0.6333333333333329,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 10.2,
+    "peer_avg": 10.5,
+    "diff_pp": -0.3000000000000007,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.7,
+    "peer_avg": 9.433333333333332,
+    "diff_pp": -1.7333333333333316,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 6.8,
+    "peer_avg": 8.033333333333333,
+    "diff_pp": -1.2333333333333334,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 5.1,
+    "peer_avg": 6.633333333333333,
+    "diff_pp": -1.5333333333333332,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 4.2,
+    "peer_avg": 5.3,
+    "diff_pp": -1.0999999999999996,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 3.7,
+    "peer_avg": 4.2,
+    "diff_pp": -0.5,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 3.4,
+    "peer_avg": 3.6999999999999997,
+    "diff_pp": -0.2999999999999998,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "HUN",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 4.2,
+    "peer_avg": 4.166666666666667,
+    "diff_pp": 0.033333333333333215,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 10.3,
+    "peer_avg": 9.200000000000001,
+    "diff_pp": 1.0999999999999996,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      },
+      {
+        "country": "HUN",
+        "codes": [
+          "estimated"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 13.2,
+    "peer_avg": 10.733333333333334,
+    "diff_pp": 2.466666666666665,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series",
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 16.2,
+    "peer_avg": 11.333333333333334,
+    "diff_pp": 4.866666666666665,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 18.3,
+    "peer_avg": 11.066666666666668,
+    "diff_pp": 7.2333333333333325,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "HUN",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 20,
+    "peer_avg": 10.6,
+    "diff_pp": 9.4,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 19.7,
+    "peer_avg": 10.433333333333334,
+    "diff_pp": 9.266666666666666,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 19,
+    "peer_avg": 10.866666666666667,
+    "diff_pp": 8.133333333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 17.8,
+    "peer_avg": 10.466666666666667,
+    "diff_pp": 7.333333333333334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 13.9,
+    "peer_avg": 9.366666666666667,
+    "diff_pp": 4.533333333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 9.6,
+    "peer_avg": 7.933333333333333,
+    "diff_pp": 1.666666666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.1,
+    "peer_avg": 7.233333333333333,
+    "diff_pp": -0.13333333333333375,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 8.2,
+    "peer_avg": 9.566666666666666,
+    "diff_pp": -1.3666666666666671,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 9.7,
+    "peer_avg": 10.966666666666667,
+    "diff_pp": -1.2666666666666675,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 9.7,
+    "peer_avg": 10.433333333333332,
+    "diff_pp": -0.7333333333333325,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "CZE",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 10.1,
+    "peer_avg": 10.666666666666666,
+    "diff_pp": -0.5666666666666664,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 10.3,
+    "peer_avg": 10.466666666666667,
+    "diff_pp": -0.16666666666666607,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 9,
+    "peer_avg": 9,
+    "diff_pp": 0,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 7.5,
+    "peer_avg": 7.8,
+    "diff_pp": -0.2999999999999998,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 6.2,
+    "peer_avg": 6.266666666666666,
+    "diff_pp": -0.06666666666666554,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 4.9,
+    "peer_avg": 5.066666666666666,
+    "diff_pp": -0.16666666666666607,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 3.9,
+    "peer_avg": 4.133333333333334,
+    "diff_pp": -0.23333333333333384,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 3.3,
+    "peer_avg": 3.733333333333333,
+    "diff_pp": -0.4333333333333331,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "POL",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 3.2,
+    "peer_avg": 4.5,
+    "diff_pp": -1.2999999999999998,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 12.6,
+    "peer_avg": 8.433333333333334,
+    "diff_pp": 4.166666666666666,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "SVK",
+        "codes": [
+          "estimated"
+        ]
+      },
+      {
+        "country": "HUN",
+        "codes": [
+          "estimated"
+        ]
+      },
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 1999,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 16.4,
+    "peer_avg": 9.666666666666666,
+    "diff_pp": 6.7333333333333325,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series",
+          "estimated"
+        ]
+      },
+      {
+        "country": "POL",
+        "codes": [
+          "estimated"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 18.8,
+    "peer_avg": 10.466666666666667,
+    "diff_pp": 8.333333333333334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2001,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 19.3,
+    "peer_avg": 10.733333333333334,
+    "diff_pp": 8.566666666666666,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "HUN",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 18.7,
+    "peer_avg": 11.033333333333333,
+    "diff_pp": 7.666666666666666,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 17.6,
+    "peer_avg": 11.133333333333333,
+    "diff_pp": 6.466666666666669,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 18.2,
+    "peer_avg": 11.133333333333333,
+    "diff_pp": 7.066666666666666,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 16.3,
+    "peer_avg": 10.966666666666669,
+    "diff_pp": 5.333333333333332,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 13.4,
+    "peer_avg": 9.533333333333333,
+    "diff_pp": 3.866666666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 11.1,
+    "peer_avg": 7.433333333333333,
+    "diff_pp": 3.666666666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 9.5,
+    "peer_avg": 6.433333333333333,
+    "diff_pp": 3.0666666666666673,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 12,
+    "peer_avg": 8.299999999999999,
+    "diff_pp": 3.700000000000001,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 14.4,
+    "peer_avg": 9.4,
+    "diff_pp": 5,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 13.6,
+    "peer_avg": 9.133333333333333,
+    "diff_pp": 4.466666666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "SVK",
+        "codes": [
+          "break_in_series"
+        ]
+      },
+      {
+        "country": "CZE",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 14,
+    "peer_avg": 9.366666666666667,
+    "diff_pp": 4.633333333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 14.2,
+    "peer_avg": 9.166666666666666,
+    "diff_pp": 5.033333333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 13.2,
+    "peer_avg": 7.6000000000000005,
+    "diff_pp": 5.599999999999999,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 11.5,
+    "peer_avg": 6.466666666666666,
+    "diff_pp": 5.033333333333334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 9.7,
+    "peer_avg": 5.1000000000000005,
+    "diff_pp": 4.599999999999999,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 8.1,
+    "peer_avg": 4,
+    "diff_pp": 4.1,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 6.5,
+    "peer_avg": 3.266666666666667,
+    "diff_pp": 3.233333333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 5.8,
+    "peer_avg": 2.9,
+    "diff_pp": 2.9,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "notes_inherited": [
+      {
+        "country": "POL",
+        "codes": [
+          "break_in_series"
+        ]
+      }
+    ],
+    "vintage": "2026-12-10"
+  },
+  {
+    "country": "SVK",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "source_series": "une_rt_a_h",
+    "own_value": 6.7,
+    "peer_avg": 3.3333333333333335,
+    "diff_pp": 3.3666666666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-12-10"
+  }
+]

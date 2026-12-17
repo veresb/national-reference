@@ -27,13 +27,13 @@ values; it never computes a statistic. After changing data, re-run the data laye
 load: their paths are absolute from the site root (`/_next/...`). Serve it instead.
 
 **No content depends on JavaScript.** The country page stacks its sections (Economy, Labour,
-Demography, Health, Cabinets) with a sticky navigation bar of plain anchor links (`#economy`,
+Demography, Health, Living standards, Cabinets) with a sticky navigation bar of plain anchor links (`#economy`,
 `#labour`, …). Demography's rows before 1990 sit in a second table inside a closed `<details>`
 element. Column-header definitions are CSS tooltips.
 
 **Rendering checks** (`scripts/check-render.ts`, run by `npm run build`) read the exported HTML
 (`out/countries/hungary/index.html`) and assert values already validated in the data layer
-(33 checks: values in the Economy, Labour, Demography and Health sections; in the Cabinets section,
+(44 checks: values in the Economy, Labour (incl. the Eurostat rates), Demography, Health and Living standards sections, and the neutral-colouring convention; in the Cabinets section,
 formation dates and citations, seat shares, party display names and the Gyurcsány II segment row
 with its minority label; and that the 1960 row is inside the closed earlier-years `<details>`). Cells are located by `data-year`, `data-cabinet` and `data-cell`
 attributes. They check rendering, not computation.
@@ -41,6 +41,21 @@ attributes. They check rendering, not computation.
 **Browser checks** (`scripts/check-browser.ts`, `npm run verify:browser`, not part of the build
 because they need Google Chrome; set `CHROME_PATH` if it is not in the default macOS location)
 serve `out/` over a local static server and load the page in headless Chrome with JavaScript
-disabled and then enabled. Each run checks that the five section headings and a value from each
+disabled and then enabled. Each run checks that the six section headings and a value from each
 section are visible, that each nav link (a real mouse click) brings its heading into view below
 the sticky bar, that the earlier-years `<details>` opens, and that no request fails.
+
+**Labour and Living standards (Eurostat).** Labour gains unemployment and employment rate columns
+in its Standard table and a second pair of tables (rates vs V4, by year and by cabinet) with the
+current series and the earlier series side by side (`components/LabourRates.tsx`). Living standards
+(`components/LivingStandardsSection.tsx`, between Health and Cabinets) shows consumption per capita
+in PPS, Gini and the poverty-or-exclusion rate: Standard, Advanced vs V4 and by cabinet.
+
+**Colour convention.** Elsewhere green and red mean above and below the V4 average. For measures
+where higher is not simply better (unemployment, Gini, AROPE) the gap columns are *neutral*:
+plain colour, no green or red. A table cell opts in by a `data-cell` name starting with `nt-`
+(rule in `app/globals.css`); the render check asserts that these cells exist and that the
+employment gap, where higher is better, is not neutral. Neutral was chosen over inverted colours
+because a gap in a level comparison is not a verdict, and an inverted scale would contradict the
+convention of the other sections without a legend. Consumption per capita and employment keep
+green above the average.

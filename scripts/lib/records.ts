@@ -34,10 +34,16 @@ export type IndicatorKey =
   | "health_exp_private_share"
   | "health_exp_oop_share"
   | "health_exp_gov_share_of_gge"
-  | "health_exp_gov_pc_ppp";
+  | "health_exp_gov_pc_ppp"
+  | "unemployment_rate"
+  | "employment_rate"
+  | "aic_pc_pps_eu"
+  | "gdp_pc_pps_eu"
+  | "gini"
+  | "arope";
 
 /** Identifier of the providing body. */
-export type SourceKey = "worldbank" | "ameco" | "ksh";
+export type SourceKey = "worldbank" | "ameco" | "ksh" | "eurostat";
 
 /** Normalised footnote codes; "other" when a footnote fits none of the named ones. */
 export type NoteCode = "break_in_series" | "estimated" | "preliminary" | "other";

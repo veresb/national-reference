@@ -507,6 +507,22 @@ const worldbankDiff = (indicator: IndicatorKey, series: string): DiffStat => ({
   cabinetSummaryFile: join(COMPUTED_DIR, `cabinet_summary_diff_vs_peers.${indicator}.${series}.json`),
 });
 
+/**
+ * A Eurostat level-difference statistic (a percentage or points indicator, own minus peers).
+ * `isDefault` is false for a series kept next to the default one (an earlier methodology).
+ */
+const eurostatDiff = (indicator: IndicatorKey, series: string, isDefault = true): DiffStat => ({
+  ...worldbankDiff(indicator, series),
+  source: "eurostat",
+  isDefault,
+});
+
+/** A Eurostat level-index statistic (peers = 100). */
+const eurostatLevel = (indicator: IndicatorKey, series: string): LevelStat => ({
+  ...worldbankLevel(indicator, series),
+  source: "eurostat",
+});
+
 export const PEER_STATS: PeerStat[] = [
   {
     type: "growth_diff_pp",
@@ -550,6 +566,16 @@ export const PEER_STATS: PeerStat[] = [
   worldbankDiff("health_exp_oop_share", "SH.XPD.OOPC.CH.ZS"),
   worldbankDiff("health_exp_gov_share_of_gge", "SH.XPD.GHED.GE.ZS"),
   worldbankLevel("health_exp_gov_pc_ppp", "SH.XPD.GHED.PP.CD"),
+  // Eurostat: Labour Force Survey rates, current series (2009-) and the earlier "_h" history.
+  eurostatDiff("unemployment_rate", "une_rt_a"),
+  eurostatDiff("unemployment_rate", "une_rt_a_h", false),
+  eurostatDiff("employment_rate", "lfsi_emp_a"),
+  eurostatDiff("employment_rate", "lfsi_emp_a_h", false),
+  // Eurostat: living standards and inequality/poverty (EU-SILC).
+  eurostatLevel("aic_pc_pps_eu", "prc_ppp_ind_1.A01"),
+  eurostatDiff("gini", "ilc_di12"),
+  eurostatDiff("arope", "ilc_peps01n"),
+  eurostatDiff("arope", "ilc_peps01", false),
 ];
 
 export const GROWTH_STATS = PEER_STATS.filter((s): s is GrowthStat => s.type === "growth_diff_pp");

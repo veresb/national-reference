@@ -87,6 +87,28 @@ check("Health Advanced 2015 government gap", cell(yearRow("health-advanced", 201
 check("Health Advanced 2015 per capita vs V4", cell(yearRow("health-advanced", 2015), "ha-pc-idx"), "76.59");
 check("Health cabinet Bajnai government gap t", cell(cabinetRow("HUN-2009-bajnai", "health-cabinets"), "gov-t"), "\u22120.53");
 check("Health cabinet Bajnai government gap t+1", cell(cabinetRow("HUN-2009-bajnai", "health-cabinets"), "gov-t1"), "\u22120.45");
+// Eurostat series (values validated in the data layer by check-computed, from the raw responses:
+// HUN 2015 unemployment 6.6, gap -1.5; employment 70.9; Bajnai unemployment gap +0.5003 (t); Gini 28.2,
+// gap +1.7667; AROPE 2019 gap +6.1667; consumption per capita 63, index 81.12).
+check("Labour Standard 2015 unemployment rate", cell(yearRow("labour-standard", 2015), "ls-unemp"), "6.6", DECIMAL1);
+check("Labour Standard 2015 employment rate", cell(yearRow("labour-standard", 2015), "ls-emp"), "70.9", DECIMAL1);
+check("Labour rates 2015 unemployment gap", cell(yearRow("labour-rates-advanced", 2015), "nt-lr-u-diff"), "\u22121.50");
+check("Labour rates cabinet Bajnai unemployment gap t", cell(cabinetRow("HUN-2009-bajnai", "labour-rates-cabinets"), "nt-lrc-u-t"), "+0.50");
+check("Labour rates cabinet Bajnai unemployment gap t+1", cell(cabinetRow("HUN-2009-bajnai", "labour-rates-cabinets"), "nt-lrc-u-t1"), "+0.40");
+check("Living standards Standard 2015 consumption per capita", cell(yearRow("living-standard", 2015), "ws-aic"), "63", WHOLE);
+check("Living standards Standard 2015 Gini", cell(yearRow("living-standard", 2015), "ws-gini"), "28.2", DECIMAL1);
+check("Living standards Advanced 2015 consumption vs V4", cell(yearRow("living-advanced", 2015), "wa-aic-idx"), "81.12");
+check("Living standards Advanced 2015 Gini gap", cell(yearRow("living-advanced", 2015), "nt-wa-gini-diff"), "+1.77");
+check("Living standards Advanced 2019 AROPE gap", cell(yearRow("living-advanced", 2019), "nt-wa-arope-diff"), "+6.17");
+// Neutral colouring: the gap cells of a "higher is not better" measure carry no pos/neg class override
+// of their own, so the stylesheet rule on data-cell="nt-*" must exist, and employment gaps must not be neutral.
+{
+  const label = "Neutral colouring: unemployment/Gini/AROPE gap cells are nt-*, employment gap is not";
+  const nt = (html.match(/data-cell="nt-[^"]*"/g) ?? []).length;
+  const emp = /data-cell="lr-e-diff"/.test(html) && !/data-cell="nt-lr-e-diff"/.test(html);
+  if (nt === 0 || !emp) failures.push(`${label}: nt cells ${nt}, employment gap cell not neutral ${emp}`);
+  else console.log(`check: ${label} (${nt} nt cells) OK`);
+}
 // Cabinets: formation dates and citations from the validated cabinets.csv.
 function checkText(label: string, fragment: string | undefined, expected: string, mode: "equals" | "contains"): void {
   const actual = fragment === undefined ? undefined : text(fragment);

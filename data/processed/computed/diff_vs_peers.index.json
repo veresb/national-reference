@@ -48,5 +48,75 @@
     "series": "SH.XPD.GHED.GE.ZS",
     "default": true,
     "cabinet_summary_file": "cabinet_summary_diff_vs_peers.health_exp_gov_share_of_gge.SH.XPD.GHED.GE.ZS.json"
+  },
+  {
+    "file": "diff_vs_peers.unemployment_rate.une_rt_a.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "series": "une_rt_a",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.unemployment_rate.une_rt_a.json"
+  },
+  {
+    "file": "diff_vs_peers.unemployment_rate.une_rt_a_h.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "unemployment_rate",
+    "source": "eurostat",
+    "series": "une_rt_a_h",
+    "default": false,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.unemployment_rate.une_rt_a_h.json"
+  },
+  {
+    "file": "diff_vs_peers.employment_rate.lfsi_emp_a.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "employment_rate",
+    "source": "eurostat",
+    "series": "lfsi_emp_a",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.employment_rate.lfsi_emp_a.json"
+  },
+  {
+    "file": "diff_vs_peers.employment_rate.lfsi_emp_a_h.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "employment_rate",
+    "source": "eurostat",
+    "series": "lfsi_emp_a_h",
+    "default": false,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.employment_rate.lfsi_emp_a_h.json"
+  },
+  {
+    "file": "diff_vs_peers.gini.ilc_di12.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "gini",
+    "source": "eurostat",
+    "series": "ilc_di12",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.gini.ilc_di12.json"
+  },
+  {
+    "file": "diff_vs_peers.arope.ilc_peps01n.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "arope",
+    "source": "eurostat",
+    "series": "ilc_peps01n",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.arope.ilc_peps01n.json"
+  },
+  {
+    "file": "diff_vs_peers.arope.ilc_peps01.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "arope",
+    "source": "eurostat",
+    "series": "ilc_peps01",
+    "default": false,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.arope.ilc_peps01.json"
   }
 ]

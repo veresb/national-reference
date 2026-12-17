@@ -80,3 +80,11 @@ body {
 .neg { color: var(--neg); }
 .na, .mark { color: var(--muted); }
 .unq { font-style: italic; }
+
+/*
+ * Neutral tone: for measures where higher is not simply better (unemployment, Gini,
+ * poverty risk) the sign colours of the gap columns are switched off. Cells opt in by a
+ * data-cell name starting with "nt-".
+ */
+td[data-cell^="nt-"] .pos,
+td[data-cell^="nt-"] .neg { color: inherit; }
