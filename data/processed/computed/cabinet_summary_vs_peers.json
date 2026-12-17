@@ -18,7 +18,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 142,
-        "provisional_avg_vs_v4": -0.7579613248109265,
+        "provisional_avg_vs_v4": -0.757961324810907,
         "years_used": [
           1990
         ],
@@ -41,7 +41,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 1308,
       "days_covered": 1085,
-      "provisional_avg_vs_v4": -1.3845615183005249,
+      "provisional_avg_vs_v4": -1.3845615183006135,
       "years_used": [
         1991,
         1992,
@@ -54,7 +54,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 1308,
-        "provisional_avg_vs_v4": -1.487519265103609,
+        "provisional_avg_vs_v4": -1.48751926510369,
         "years_used": [
           1990,
           1991,
@@ -83,7 +83,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 206,
       "days_covered": 206,
-      "provisional_avg_vs_v4": -1.522018292614462,
+      "provisional_avg_vs_v4": -1.5220182926144912,
       "years_used": [
         1993,
         1994
@@ -95,7 +95,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 206,
-        "provisional_avg_vs_v4": -4.72141061925763,
+        "provisional_avg_vs_v4": -4.721410619257391,
         "years_used": [
           1993,
           1994
@@ -118,7 +118,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 1454,
       "days_covered": 1454,
-      "provisional_avg_vs_v4": -2.6386457756793424,
+      "provisional_avg_vs_v4": -2.6386457756793407,
       "years_used": [
         1994,
         1995,
@@ -131,7 +131,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 1454,
-        "provisional_avg_vs_v4": -1.434536028756179,
+        "provisional_avg_vs_v4": -1.4345360287561477,
         "years_used": [
           1994,
           1995,
@@ -160,7 +160,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 1419,
       "days_covered": 1419,
-      "provisional_avg_vs_v4": 1.5162709478544767,
+      "provisional_avg_vs_v4": 1.5162709478546355,
       "years_used": [
         1998,
         1999,
@@ -182,7 +182,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 1419,
-        "provisional_avg_vs_v4": 1.5267271597562413,
+        "provisional_avg_vs_v4": 1.5267271597563101,
         "years_used": [
           1998,
           1999,
@@ -220,7 +220,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 861,
       "days_covered": 861,
-      "provisional_avg_vs_v4": 0.7472108161720871,
+      "provisional_avg_vs_v4": 0.7472108161719877,
       "years_used": [
         2002,
         2003,
@@ -231,7 +231,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 861,
-        "provisional_avg_vs_v4": -0.1482761150383085,
+        "provisional_avg_vs_v4": -0.14827611503831875,
         "years_used": [
           2002,
           2003,
@@ -256,7 +256,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 613,
       "days_covered": 613,
-      "provisional_avg_vs_v4": -1.2763816120498497,
+      "provisional_avg_vs_v4": -1.276381612049862,
       "years_used": [
         2004,
         2005,
@@ -267,7 +267,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 613,
-        "provisional_avg_vs_v4": -3.7706944138542324,
+        "provisional_avg_vs_v4": -3.770694413854353,
         "years_used": [
           2004,
           2005,
@@ -292,7 +292,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 1042,
       "days_covered": 1042,
-      "provisional_avg_vs_v4": -4.368744065095113,
+      "provisional_avg_vs_v4": -4.368744065095165,
       "years_used": [
         2006,
         2007,
@@ -304,7 +304,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 1042,
-        "provisional_avg_vs_v4": -3.9287807672481883,
+        "provisional_avg_vs_v4": -3.928780767248169,
         "years_used": [
           2006,
           2007,
@@ -340,7 +340,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 408,
       "days_covered": 408,
-      "provisional_avg_vs_v4": -3.463170298881682,
+      "provisional_avg_vs_v4": -3.4631702988816038,
       "years_used": [
         2009,
         2010
@@ -359,7 +359,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 408,
-        "provisional_avg_vs_v4": -2.1551988237338873,
+        "provisional_avg_vs_v4": -2.155198823734131,
         "years_used": [
           2009,
           2010
@@ -391,7 +391,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 1469,
       "days_covered": 1469,
-      "provisional_avg_vs_v4": -0.29516093415544914,
+      "provisional_avg_vs_v4": -0.2951609341554738,
       "years_used": [
         2010,
         2011,
@@ -420,7 +420,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 1469,
-        "provisional_avg_vs_v4": 0.40407017028817316,
+        "provisional_avg_vs_v4": 0.4040701702882517,
         "years_used": [
           2010,
           2011,
@@ -465,7 +465,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 1442,
       "days_covered": 1442,
-      "provisional_avg_vs_v4": 0.393193931404504,
+      "provisional_avg_vs_v4": 0.39319393140454123,
       "years_used": [
         2014,
         2015,
@@ -487,7 +487,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 1442,
-        "provisional_avg_vs_v4": 0.6416934184349392,
+        "provisional_avg_vs_v4": 0.641693418434906,
         "years_used": [
           2014,
           2015,
@@ -525,7 +525,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 1467,
       "days_covered": 1467,
-      "provisional_avg_vs_v4": 0.859067183157414,
+      "provisional_avg_vs_v4": 0.8175188088389069,
       "years_used": [
         2018,
         2019,
@@ -555,7 +555,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 1467,
-        "provisional_avg_vs_v4": 0.6083136923884968,
+        "provisional_avg_vs_v4": 0.5419383132541749,
         "years_used": [
           2018,
           2019,
@@ -601,7 +601,7 @@
       "source_series": "NY.GDP.PCAP.PP.KD",
       "days_total": 1450,
       "days_covered": 1318,
-      "provisional_avg_vs_v4": -0.7027263846699564,
+      "provisional_avg_vs_v4": -0.6870313984583674,
       "years_used": [
         2022,
         2023,
@@ -630,7 +630,7 @@
       "lag1": {
         "lag": 1,
         "days_covered": 953,
-        "provisional_avg_vs_v4": -1.2424165720249,
+        "provisional_avg_vs_v4": -1.1824336863532243,
         "years_used": [
           2022,
           2023,

@@ -48,5 +48,85 @@
     "series": "SH.XPD.GHED.GE.ZS",
     "default": true,
     "cabinet_summary_file": "cabinet_summary_diff_vs_peers.health_exp_gov_share_of_gge.SH.XPD.GHED.GE.ZS.json"
+  },
+  {
+    "file": "diff_vs_peers.edu_exp_gdp.SE.XPD.TOTL.GD.ZS.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "edu_exp_gdp",
+    "source": "worldbank",
+    "series": "SE.XPD.TOTL.GD.ZS",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.edu_exp_gdp.SE.XPD.TOTL.GD.ZS.json"
+  },
+  {
+    "file": "diff_vs_peers.net_migration_per_1000.SM.POP.NETM.PER1000.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "net_migration_per_1000",
+    "source": "worldbank",
+    "series": "SM.POP.NETM.PER1000",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.net_migration_per_1000.SM.POP.NETM.PER1000.json"
+  },
+  {
+    "file": "diff_vs_peers.wgi_corruption.GOV_WGI_CC.EST.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "wgi_corruption",
+    "source": "worldbank",
+    "series": "GOV_WGI_CC.EST",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.wgi_corruption.GOV_WGI_CC.EST.json"
+  },
+  {
+    "file": "diff_vs_peers.wgi_rule_of_law.GOV_WGI_RL.EST.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "wgi_rule_of_law",
+    "source": "worldbank",
+    "series": "GOV_WGI_RL.EST",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.wgi_rule_of_law.GOV_WGI_RL.EST.json"
+  },
+  {
+    "file": "diff_vs_peers.wgi_gov_effectiveness.GOV_WGI_GE.EST.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "wgi_gov_effectiveness",
+    "source": "worldbank",
+    "series": "GOV_WGI_GE.EST",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.wgi_gov_effectiveness.GOV_WGI_GE.EST.json"
+  },
+  {
+    "file": "diff_vs_peers.wgi_voice.GOV_WGI_VA.EST.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "wgi_voice",
+    "source": "worldbank",
+    "series": "GOV_WGI_VA.EST",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.wgi_voice.GOV_WGI_VA.EST.json"
+  },
+  {
+    "file": "diff_vs_peers.wgi_reg_quality.GOV_WGI_RQ.EST.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "series": "GOV_WGI_RQ.EST",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.wgi_reg_quality.GOV_WGI_RQ.EST.json"
+  },
+  {
+    "file": "diff_vs_peers.wgi_pol_stability.GOV_WGI_PV.EST.json",
+    "type": "level_diff_pp",
+    "peer_group": "V4",
+    "indicator": "wgi_pol_stability",
+    "source": "worldbank",
+    "series": "GOV_WGI_PV.EST",
+    "default": true,
+    "cabinet_summary_file": "cabinet_summary_diff_vs_peers.wgi_pol_stability.GOV_WGI_PV.EST.json"
   }
 ]

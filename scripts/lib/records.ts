@@ -34,7 +34,16 @@ export type IndicatorKey =
   | "health_exp_private_share"
   | "health_exp_oop_share"
   | "health_exp_gov_share_of_gge"
-  | "health_exp_gov_pc_ppp";
+  | "health_exp_gov_pc_ppp"
+  | "edu_exp_gdp"
+  | "net_migration"
+  | "net_migration_per_1000"
+  | "wgi_corruption"
+  | "wgi_rule_of_law"
+  | "wgi_gov_effectiveness"
+  | "wgi_voice"
+  | "wgi_reg_quality"
+  | "wgi_pol_stability";
 
 /** Identifier of the providing body. */
 export type SourceKey = "worldbank" | "ameco" | "ksh";

@@ -550,6 +550,17 @@ export const PEER_STATS: PeerStat[] = [
   worldbankDiff("health_exp_oop_share", "SH.XPD.OOPC.CH.ZS"),
   worldbankDiff("health_exp_gov_share_of_gge", "SH.XPD.GHED.GE.ZS"),
   worldbankLevel("health_exp_gov_pc_ppp", "SH.XPD.GHED.PP.CD"),
+  worldbankDiff("edu_exp_gdp", "SE.XPD.TOTL.GD.ZS"),
+  // Derived at ingest: SM.POP.NETM / SP.POP.TOTL x 1000 (see ingest-worldbank.ts).
+  worldbankDiff("net_migration_per_1000", "SM.POP.NETM.PER1000"),
+  // Governance estimates are index points (about -2.5 to +2.5), not percentages: the
+  // same own-minus-peers difference, whose diff_pp field then holds index points.
+  worldbankDiff("wgi_corruption", "GOV_WGI_CC.EST"),
+  worldbankDiff("wgi_rule_of_law", "GOV_WGI_RL.EST"),
+  worldbankDiff("wgi_gov_effectiveness", "GOV_WGI_GE.EST"),
+  worldbankDiff("wgi_voice", "GOV_WGI_VA.EST"),
+  worldbankDiff("wgi_reg_quality", "GOV_WGI_RQ.EST"),
+  worldbankDiff("wgi_pol_stability", "GOV_WGI_PV.EST"),
 ];
 
 export const GROWTH_STATS = PEER_STATS.filter((s): s is GrowthStat => s.type === "growth_diff_pp");

@@ -79,6 +79,14 @@ export const INDICATOR_LABELS: Record<string, string> = {
   health_exp_oop_share: "out-of-pocket share of health spending",
   health_exp_gov_share_of_gge: "health share of government spending",
   health_exp_gov_pc_ppp: "government health spending per capita",
+  edu_exp_gdp: "education spending (% of GDP)",
+  net_migration_per_1000: "net migration per 1,000 population",
+  wgi_corruption: "control of corruption",
+  wgi_rule_of_law: "rule of law",
+  wgi_gov_effectiveness: "government effectiveness",
+  wgi_voice: "voice and accountability",
+  wgi_reg_quality: "regulatory quality",
+  wgi_pol_stability: "political stability",
 };
 
 export const MARK = { unqualified: "‡", reconstructed: "†", notes: "§" } as const;

@@ -25,8 +25,9 @@ export function Na({ title }: { title?: string }) {
   );
 }
 
-export function Signed({ n, format = signed }: { n: number; format?: (n: number) => string }) {
-  return <span className={sign(n)}>{format(n)}</span>;
+/** A signed number, coloured green/red by sign, or uncoloured when `neutral` (no direction is "better"). */
+export function Signed({ n, format = signed, neutral = false }: { n: number; format?: (n: number) => string; neutral?: boolean }) {
+  return <span className={neutral ? undefined : sign(n)}>{format(n)}</span>;
 }
 
 export function Note({ children }: { children: ReactNode }) {
@@ -209,6 +210,7 @@ export function GrowthAvgCell({
   daysTotal,
   label,
   extraTitle,
+  neutral = false,
 }: {
   col: string;
   avg: number | null;
@@ -216,6 +218,8 @@ export function GrowthAvgCell({
   daysTotal: number;
   label: string;
   extraTitle?: string;
+  /** No green/red: for a gap with no better or worse direction (e.g. net migration). */
+  neutral?: boolean;
 }) {
   const { flags, qualified, days_covered: daysCovered, notes_inherited: notes } = summary;
   const title =
@@ -230,7 +234,7 @@ export function GrowthAvgCell({
     );
   return (
     <td className={`num${qualified ? "" : " unq"}`} title={title} data-cell={col}>
-      <Signed n={avg} />
+      <Signed n={avg} neutral={neutral} />
       {!qualified && <Mark kind="unqualified" />}
       {flags.includes("reconstructed") && <Mark kind="reconstructed" />}
       {notes && <Mark kind="notes" />}

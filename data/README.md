@@ -104,6 +104,15 @@ collapses, averages or picks between series.
 | `SH.XPD.OOPC.CH.ZS` | `health_exp_oop_share` | Out-of-pocket expenditure (part of private) | `% of current health expenditure` |
 | `SH.XPD.GHED.GE.ZS` | `health_exp_gov_share_of_gge` | Domestic general government health expenditure | `% of general government expenditure` |
 | `SH.XPD.GHED.PP.CD` | `health_exp_gov_pc_ppp` | Domestic general government health expenditure per capita | `current international $` |
+| `SE.XPD.TOTL.GD.ZS` | `edu_exp_gdp` | General government expenditure on education (current, capital and transfers) | `% of GDP` |
+| `SM.POP.NETM` | `net_migration` | Net migration: immigrants minus emigrants over the year (UN Population Division estimate); negative = net emigration | `people` (stated in `WB_SERIES`; the name gives none) |
+| *derived* `SM.POP.NETM.PER1000` | `net_migration_per_1000` | `SM.POP.NETM / SP.POP.TOTL × 1000` for the same country and year (see below) | `per 1,000 population` |
+| `GOV_WGI_CC.EST` | `wgi_corruption` | Control of Corruption, governance estimate | `approx. -2.5 to +2.5` (from the name) |
+| `GOV_WGI_RL.EST` | `wgi_rule_of_law` | Rule of Law, governance estimate | `approx. -2.5 to +2.5` |
+| `GOV_WGI_GE.EST` | `wgi_gov_effectiveness` | Government Effectiveness, governance estimate | `approx. -2.5 to +2.5` |
+| `GOV_WGI_VA.EST` | `wgi_voice` | Voice and Accountability, governance estimate | `approx. -2.5 to +2.5` |
+| `GOV_WGI_RQ.EST` | `wgi_reg_quality` | Regulatory Quality, governance estimate | `approx. -2.5 to +2.5` |
+| `GOV_WGI_PV.EST` | `wgi_pol_stability` | Political Stability and Absence of Violence/Terrorism, governance estimate | `approx. -2.5 to +2.5` |
 
 **Health expenditure.** The six `SH.XPD.*` series are the WHO Global Health Expenditure
 Database (System of Health Accounts 2011), republished in WDI. They start in 2000; the most
@@ -116,6 +125,38 @@ function) is a different, wider measure (it includes capital spending and exclud
 spending) and is not mixed in. The per capita series is in current, not constant, international
 dollars, so it is compared with peers within each year (level index), never across years.
 
+**Education expenditure.** `SE.XPD.TOTL.GD.ZS` is from the UNESCO Institute for Statistics,
+republished in WDI. Years: Hungary 1970–2023, the others 1991/92–2023, with gaps (1997 is missing
+for Czechia, Hungary and Poland; 1998 for Slovakia; 1994 for Poland). The statistic against peers therefore runs from 1992,
+with 1994 and 1997–1998 missing. Czechia's 2015 value (5.72, against 3.9 in 2014 and 3.8 in 2017) is a spike in the source,
+left as published. The companion series `SE.XPD.TOTL.GB.ZS` (% of
+government expenditure) was **not ingested**: the source carries 0.0 for 1981–1995 (Hungary) and
+1991–1995 (the others) with the footnote "Should be treated as NIL", i.e. placeholders, not
+measurements, and ingesting them would produce false gaps.
+
+**Net migration.** `SM.POP.NETM` is an absolute number of people, UN Population Division
+estimates, not counts of border crossings (the UN derives them from population change and natural
+increase; the latest years are model-based), 1960–2025 for every V4 country. For comparison across countries of very
+different size it is also given per 1,000 population. `net_migration_per_1000` is **derived at
+ingest** by `ingest-worldbank.ts` (`netMigrationPer1000`): `SM.POP.NETM / SP.POP.TOTL × 1000` for
+the same country and year, one record per year where both exist (it fails if the two inputs have
+different vintages). It is stored as an ordinary `worldbank` record, with
+`source_series = SM.POP.NETM.PER1000` and the notes of both inputs; it is not a number the World
+Bank publishes. The site only displays it.
+
+**Worldwide Governance Indicators (WGI).** The six `EST` series are the Kaufmann–Kraay
+governance estimates, a separate World Bank source (source 3, not WDI). The API accepts them
+only under ids with the prefix `GOV_WGI_` (`CC.EST` alone returns "indicator not found"), through
+the same country/indicator URL as the WDI series, so the ingest needed no special call. The unit is
+taken from the series name, "approx. -2.5 to +2.5": standard-normal units, 0 = the world average
+across countries, higher = better governance. Years: 1996, 1998, 2000 and 2002–2025 (27 per country);
+**1997, 1999 and 2001 were never published** and are absent (no interpolation). The vintage is
+2026-09-25 (WDI series: 2026-12-16). The WDI footnote file does not cover WGI, so these series
+carry no `notes` (`hasFootnotes: false` in `WB_SERIES` keeps them out of the footnote extract and
+its coverage check). WGI estimates carry margins of error (the source publishes standard errors,
+not ingested here), and small year-to-year differences, or small gaps between countries, are
+often within them; they are indicators of perception, not measurements.
+
 **Footnotes (`notes`).** The World Bank publishes per-year footnotes, such as a break in series
 or an estimated value. A break in series means values before and after it are not directly
 comparable, so the data keeps that information instead of dropping it at ingest.
@@ -127,7 +168,7 @@ comparable, so the data keeps that information instead of dropping it at ingest.
 - *The raw file is a filtered extract.* The full download (≈283 MB) and even
   `WDIfootnote.csv` alone (≈77 MB, ~846,000 rows) are too large to commit.
   `data/raw/worldbank/WDIfootnote_extract.csv` keeps the original header and every record for
-  our countries (HUN, CZE, POL, SVK) and our five series, each copied byte for byte from the
+  our countries (HUN, CZE, POL, SVK) and our footnote-bearing series (`FOOTNOTE_SERIES`: every WDI series in `WB_SERIES`, not the WGI), each copied byte for byte from the
   original in original order. Records are split quote-aware, since some descriptions in the
   file contain line breaks.
 - *Manifest.* `WDIfootnote_extract.manifest.json` records the source URL, retrieval date, the
@@ -156,11 +197,13 @@ comparable, so the data keeps that information instead of dropping it at ingest.
 population` must match `gdp_pc_ppp` within 0.5%. This is an identity between the World Bank's
 own series, not a hand-supplied value. With the 2026-07-13 vintage it held in all 144
 country-years (1990–2025) to about 6 × 10⁻¹³ %, so the per-capita series is GDP divided by
-population. Since the December 2026 refresh the World Bank serves GDP and GDP per capita from its
-2026-11-11 update and population from its 2026-12-16 update, which revised five population values
-(Hungary 2022 by +0.41%, and 2025 for all four countries) without recomputing GDP per capita. The
-identity still holds within 0.5%; the largest deviation is Hungary 2022, −0.41%. All other
-country-years still match exactly.
+population. The December 2026 refresh (2026-12-16) briefly left GDP per capita behind population, with a
+deviation of −0.41% (Hungary 2022); the re-ingest of 2026-12-17 (adding education, net migration
+and governance) refreshed GDP and GDP per capita to the 2026-12-16 update as well, and the
+identity again holds to about 6 × 10⁻¹³ %. That re-ingest revised GDP per capita values:
+Hungary 2022 (40,610.97 to 40,445.22) and 2025, Czechia 2025, Poland 2024 and 2025 (also GDP),
+Slovakia 2025; no other value moved by more than floating-point noise, only the vintage of the
+GDP series changed (2026-11-11 to 2026-12-16).
 
 ### AMECO (European Commission, DG ECFIN)
 
@@ -706,7 +749,12 @@ full-precision level-index values reported by an earlier run (GDP 1998 97.572490
 
 For indicators that are themselves percentages (health spending as % of GDP, the private share
 of health spending), neither a growth rate nor an index of the share is meaningful to read.
-The statistic is the gap in percentage points:
+The same statistic is used for the governance estimates (index points) and net migration per
+1,000 population (persons per 1,000): no new statistic type was needed. The field is still named
+`diff_pp`, but its unit is that of the indicator: percentage points of GDP or of a share for the
+percentage indicators, **index points** for the `wgi_*` indicators, **persons per 1,000
+population** for `net_migration_per_1000`. The site labels each in its own unit. The statistic is
+the gap:
 `value_c[y] - mean(value_p[y] for the other members p)`. It is computed by the same core as the
 level index (`compareWithPeers` with the level measure): one explicitly named series per
 comparison, actual values only, a year only if the country and all peers have a value, one
@@ -719,6 +767,14 @@ vintage, flags and notes inherited.
 | `diff_vs_peers.health_exp_private_share.SH.XPD.PVTD.CH.ZS.json` | `health_exp_private_share` | `SH.XPD.PVTD.CH.ZS` | 2000–2023 |
 | `diff_vs_peers.health_exp_oop_share.SH.XPD.OOPC.CH.ZS.json` | `health_exp_oop_share` | `SH.XPD.OOPC.CH.ZS` | 2000–2023 |
 | `diff_vs_peers.health_exp_gov_share_of_gge.SH.XPD.GHED.GE.ZS.json` | `health_exp_gov_share_of_gge` | `SH.XPD.GHED.GE.ZS` | 2000–2023 |
+| `diff_vs_peers.edu_exp_gdp.SE.XPD.TOTL.GD.ZS.json` | `edu_exp_gdp` | `SE.XPD.TOTL.GD.ZS` | 1992–2023 (1994, 1997, 1998 absent) |
+| `diff_vs_peers.net_migration_per_1000.SM.POP.NETM.PER1000.json` | `net_migration_per_1000` | `SM.POP.NETM.PER1000` | 1960–2025 |
+| `diff_vs_peers.wgi_corruption.GOV_WGI_CC.EST.json` | `wgi_corruption` | `GOV_WGI_CC.EST` | 1996–2025 (1997, 1999, 2001 absent) |
+| `diff_vs_peers.wgi_rule_of_law.GOV_WGI_RL.EST.json` | `wgi_rule_of_law` | `GOV_WGI_RL.EST` | the same |
+| `diff_vs_peers.wgi_gov_effectiveness.GOV_WGI_GE.EST.json` | `wgi_gov_effectiveness` | `GOV_WGI_GE.EST` | the same |
+| `diff_vs_peers.wgi_voice.GOV_WGI_VA.EST.json` | `wgi_voice` | `GOV_WGI_VA.EST` | the same |
+| `diff_vs_peers.wgi_reg_quality.GOV_WGI_RQ.EST.json` | `wgi_reg_quality` | `GOV_WGI_RQ.EST` | the same |
+| `diff_vs_peers.wgi_pol_stability.GOV_WGI_PV.EST.json` | `wgi_pol_stability` | `GOV_WGI_PV.EST` | the same |
 
 `diff_vs_peers.index.json` lists them with `type` (`level_diff_pp`), `default` and
 `cabinet_summary_file`. The government health spending per capita series is a level index
@@ -732,8 +788,8 @@ The same summary as for growth (`cabinet_summary_vs_peers*.json`, same schema an
 day-weighted mean of Hungary's yearly `diff_pp`, under lag 0 (days in year y weighted by the gap
 in y) and lag 1 (by the gap in y+1, since a year's spending follows the budget adopted the year
 before), uncovered days left out, 365-day qualification. For these statistics the field
-`provisional_avg_vs_v4` is the plain average gap in pp, not a placeholder for another
-statistic. The data begin in 2000, so Németh, Antall, Boross and Horn have no covered days and
+`provisional_avg_vs_v4` is the plain average gap in the statistic's own unit (pp, index points or
+persons per 1,000), not a placeholder for another statistic. The data begin in 2000, so Németh, Antall, Boross and Horn have no covered days and
 the First Orbán cabinet's lag-0 average covers 2000–2002 only.
 
 **Build checks.** Every file, its index and its cabinet summary must match a fresh
@@ -743,7 +799,14 @@ Hungary 2015 government spending per capita level index 76.59 (tolerance 0.01). 
 computed by hand in a separate script from the raw World Bank responses (vintage 2026-12-16),
 not through this code; they check the arithmetic and the lag logic. The unqualified cabinets
 are Németh, Antall, Boross, Horn and Magyar under both lags, plus Orbán V under lag 1 (its
-only gap year after 2022 is 2023). **Identity check:** for every V4 country-year, current ×
+only gap year after 2022 is 2023). **Education, governance and net migration known values** (tolerance 0.0001): Hungary 2015 gap
+and Bajnai average gap (lag 0, lag 1): education (% of GDP) −0.5307, +0.4975, +0.3221; control
+of corruption (index points) −0.3658, −0.0632, −0.1811; net migration per 1,000 +1.0642,
++0.1717, −0.8486. Computed by hand in a separate Python script (`python3 -I`) from the raw World
+Bank responses in `data/raw/worldbank`, not the processed JSON (vintages: WDI series 2026-12-16,
+WGI 2026-09-25; Bajnai days 260 in 2009 and 148 in 2010); the inputs are listed beside the check
+in `scripts/check-computed.ts`. Also checked: every governance statistic exists for 1996, 1998,
+2000, 2002 and 2025 and for none of 1997, 1999, 2001. **Identity check:** for every V4 country-year, current ×
 (1 − private share) − government must lie between −0.001 and 0.02 pp of GDP (the external
 financing remainder; largest found 0.009, Poland 2013).
 

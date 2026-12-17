@@ -458,6 +458,61 @@ await requireFresh(DIFF_STATS_INDEX_FILE, diffStatsIndex(), "npm run compute:vs-
   else console.log(`check: health spending current = government + private + external in ${compared} country-years (largest external: ${worst?.country} ${worst?.year} ${worst?.ext.toFixed(4)} pp) OK`);
 }
 
+// Known values for the education, governance and net migration gaps (level_diff_pp, whose
+// diff_pp holds percentage points of GDP, index points or persons per 1,000). Provenance:
+// computed by hand in a separate Python script (run with `python3 -I`) from the raw World
+// Bank responses in data/raw/worldbank, not from the processed JSON and not through this
+// code. Vintages: SE.XPD.TOTL.GD.ZS, SM.POP.NETM and SP.POP.TOTL 2026-12-16; the Worldwide
+// Governance Indicators (GOV_WGI_CC.EST) 2026-09-25. Bajnai days: 260 in 2009, 148 in 2010
+// (2009-04-16 to 2010-05-28). They check the arithmetic and the lag logic, not the data.
+//   education (% of GDP) 2015: HUN 4.49288988113403, CZE 5.71913003921509,
+//     POL 4.78747987747192, SVK 4.56416988372803; gaps 2009 0.57596334, 2010 0.35975019,
+//     2011 0.25597668
+//   control of corruption 2015: HUN 0.1736322, CZE 0.589982, POL 0.8535735, SVK 0.1748453;
+//     gaps 2009 0.00053290, 2010 -0.17519823, 2011 -0.19149427
+//   net migration per 1,000 (SM.POP.NETM / SP.POP.TOTL x 1000) 2015: HUN 1.41420152,
+//     CZE 0.47761918, POL 0.10232606, SVK 0.46996562; gaps 2009 0.83207779,
+//     2010 -0.98829582, 2011 -0.60311767
+{
+  const known = [
+    { indicator: "edu_exp_gdp", year2015: -0.5307, lag0: 0.4975, lag1: 0.3221 },
+    { indicator: "wgi_corruption", year2015: -0.3658, lag0: -0.0632, lag1: -0.1811 },
+    { indicator: "net_migration_per_1000", year2015: 1.0642, lag0: 0.1717, lag1: -0.8486 },
+  ];
+  for (const k of known) {
+    const stat = DIFF_STATS.find((s) => s.indicator === k.indicator);
+    const file = stat?.file ?? "";
+    requireClose(
+      `diff_vs_peers ${k.indicator} HUN 2015 V4 diff_pp`,
+      diffs.get(file)?.find((r) => r.country === "HUN" && r.year === 2015 && r.peer_group === "V4")?.diff_pp,
+      k.year2015,
+      0.0001,
+    );
+    const bajnai = diffSummaries.get(file)?.records.find((r) => r.cabinet_key === "HUN-2009-bajnai");
+    requireClose(`${k.indicator} cabinet summary HUN-2009-bajnai lag 0`, bajnai?.provisional_avg_vs_v4, k.lag0, 0.0001);
+    requireClose(`${k.indicator} cabinet summary HUN-2009-bajnai lag 1`, bajnai?.lag1.provisional_avg_vs_v4, k.lag1, 0.0001);
+  }
+  // Education starts in 1991-92 (all four countries from 1992) and has gaps (1994, 1997, 1998);
+  // governance starts in 1996; net migration covers every year since 1960.
+  const unq = (indicator: string) => diffSummaries.get(DIFF_STATS.find((s) => s.indicator === indicator)?.file ?? "");
+  checkUnqualified("edu_exp_gdp", unq("edu_exp_gdp"), {
+    lag0: ["HUN-1988-nemeth", "HUN-1993-boross", "HUN-2026-magyar"],
+    lag1: ["HUN-1988-nemeth", "HUN-1993-boross", "HUN-2022-orban-5", "HUN-2026-magyar"],
+  });
+  checkUnqualified("wgi_corruption", unq("wgi_corruption"), {
+    lag0: ["HUN-1988-nemeth", "HUN-1990-antall", "HUN-1993-boross", "HUN-2026-magyar"],
+    lag1: ["HUN-1988-nemeth", "HUN-1990-antall", "HUN-1993-boross", "HUN-2026-magyar"],
+  });
+  // The World Bank publishes no governance estimates for 1997, 1999 and 2001: those years
+  // must be absent for every country, not filled in.
+  for (const stat of DIFF_STATS.filter((s) => s.indicator.startsWith("wgi_"))) {
+    const years = new Set((diffs.get(stat.file) ?? []).map((r) => r.year));
+    for (const y of [1997, 1999, 2001]) if (years.has(y)) failures.push(`${stat.indicator}: unexpected statistic for ${y}`);
+    for (const y of [1996, 1998, 2000, 2002, 2025]) if (!years.has(y)) failures.push(`${stat.indicator}: missing statistic for ${y}`);
+  }
+  console.log("check: governance estimates have no statistic for 1997, 1999, 2001 and one for 1996, 1998, 2000, 2002, 2025 OK");
+}
+
 // ---- cabinet register (Cabinets section) ---------------------------------------------
 
 const register = await registerFromDisk();

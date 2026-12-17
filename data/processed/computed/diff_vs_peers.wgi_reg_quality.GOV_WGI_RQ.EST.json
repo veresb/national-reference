@@ -1,0 +1,1946 @@
+[
+  {
+    "country": "CZE",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.4630986,
+    "peer_avg": 0.36682353333333334,
+    "diff_pp": 0.09627506666666669,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.5160529,
+    "peer_avg": 0.5561426333333334,
+    "diff_pp": -0.04008973333333332,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.5285944,
+    "peer_avg": 0.5966090000000001,
+    "diff_pp": -0.06801460000000004,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1211042,
+    "peer_avg": 0.9429898,
+    "diff_pp": 0.1781144,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.197149,
+    "peer_avg": 1.0285303,
+    "diff_pp": 0.16861870000000012,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.0613401,
+    "peer_avg": 1.0291142333333334,
+    "diff_pp": 0.0322258666666666,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1862431,
+    "peer_avg": 1.1011881666666667,
+    "diff_pp": 0.08505493333333325,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1794947,
+    "peer_avg": 1.060526,
+    "diff_pp": 0.11896869999999993,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1350007,
+    "peer_avg": 1.0581504333333334,
+    "diff_pp": 0.07685026666666661,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1652842,
+    "peer_avg": 1.0428216333333333,
+    "diff_pp": 0.12246256666666677,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1559149,
+    "peer_avg": 1.0301548,
+    "diff_pp": 0.12576009999999993,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1160691,
+    "peer_avg": 0.9803354333333333,
+    "diff_pp": 0.13573366666666675,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.0498124,
+    "peer_avg": 0.9342912,
+    "diff_pp": 0.11552119999999999,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.9577662,
+    "peer_avg": 0.9116370666666667,
+    "diff_pp": 0.04612913333333335,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.9692849,
+    "peer_avg": 0.8666372,
+    "diff_pp": 0.10264770000000001,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.8473107,
+    "peer_avg": 0.7369352,
+    "diff_pp": 0.11037549999999996,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.008372,
+    "peer_avg": 0.7146851333333334,
+    "diff_pp": 0.29368686666666666,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.9536951,
+    "peer_avg": 0.7505005000000001,
+    "diff_pp": 0.2031945999999999,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1451692,
+    "peer_avg": 0.6940659666666665,
+    "diff_pp": 0.45110323333333346,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.170117,
+    "peer_avg": 0.6769389,
+    "diff_pp": 0.49317810000000006,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1499589,
+    "peer_avg": 0.7415127333333333,
+    "diff_pp": 0.40844616666666655,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1179729,
+    "peer_avg": 0.6465732666666667,
+    "diff_pp": 0.47139963333333335,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.2471172,
+    "peer_avg": 0.6582195666666667,
+    "diff_pp": 0.5888976333333332,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.3277615,
+    "peer_avg": 0.6239524,
+    "diff_pp": 0.7038091000000001,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1396935,
+    "peer_avg": 0.5221553666666666,
+    "diff_pp": 0.6175381333333333,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1324896,
+    "peer_avg": 0.4533650999999999,
+    "diff_pp": 0.6791245000000001,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "CZE",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.0729402,
+    "peer_avg": 0.4774836666666667,
+    "diff_pp": 0.5954565333333333,
+    "peers_used": [
+      "HUN",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.5529624,
+    "peer_avg": 0.3368689333333334,
+    "diff_pp": 0.21609346666666657,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7581587,
+    "peer_avg": 0.4754407,
+    "diff_pp": 0.28271799999999997,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7995459,
+    "peer_avg": 0.5062918333333334,
+    "diff_pp": 0.29325406666666665,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.282692,
+    "peer_avg": 0.8891272,
+    "diff_pp": 0.39356479999999994,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.2561657,
+    "peer_avg": 1.0088580666666667,
+    "diff_pp": 0.24730763333333328,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.2482998,
+    "peer_avg": 0.9667943333333334,
+    "diff_pp": 0.28150546666666665,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.2724916,
+    "peer_avg": 1.0724386666666668,
+    "diff_pp": 0.20005293333333318,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.302013,
+    "peer_avg": 1.0196865666666666,
+    "diff_pp": 0.2823264333333335,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.3205089,
+    "peer_avg": 0.9963143666666667,
+    "diff_pp": 0.32419453333333337,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.2354125,
+    "peer_avg": 1.0194455333333334,
+    "diff_pp": 0.2159669666666666,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1764146,
+    "peer_avg": 1.0233215666666666,
+    "diff_pp": 0.15309303333333335,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.9823829,
+    "peer_avg": 1.0248975,
+    "diff_pp": -0.04251460000000007,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.934031,
+    "peer_avg": 0.9728849999999999,
+    "diff_pp": -0.038853999999999944,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.8363348,
+    "peer_avg": 0.9521142,
+    "diff_pp": -0.11577939999999998,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7642997,
+    "peer_avg": 0.9349656,
+    "diff_pp": -0.17066589999999993,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.5195473,
+    "peer_avg": 0.8461896666666666,
+    "diff_pp": -0.3266423666666666,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.5912296,
+    "peer_avg": 0.8537326,
+    "diff_pp": -0.26250299999999993,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.5669207,
+    "peer_avg": 0.8794253,
+    "diff_pp": -0.3125045999999999,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.5679661,
+    "peer_avg": 0.886467,
+    "diff_pp": -0.3185009,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.5066696,
+    "peer_avg": 0.8980880333333333,
+    "diff_pp": -0.39141843333333326,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.5441198,
+    "peer_avg": 0.9434591,
+    "diff_pp": -0.39933929999999995,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.5200631,
+    "peer_avg": 0.8458765333333332,
+    "diff_pp": -0.32581343333333324,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.458448,
+    "peer_avg": 0.9211093,
+    "diff_pp": -0.4626613,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.3472472,
+    "peer_avg": 0.9507905,
+    "diff_pp": -0.6035433,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.2713545,
+    "peer_avg": 0.8116017000000001,
+    "diff_pp": -0.5402472,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.3274216,
+    "peer_avg": 0.7217211,
+    "diff_pp": -0.3942995,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "HUN",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.2637552,
+    "peer_avg": 0.7472119999999999,
+    "diff_pp": -0.48345679999999985,
+    "peers_used": [
+      "CZE",
+      "POL",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.4276958,
+    "peer_avg": 0.3786244666666667,
+    "diff_pp": 0.0490713333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.6481361,
+    "peer_avg": 0.5121149,
+    "diff_pp": 0.13602119999999995,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.6112258,
+    "peer_avg": 0.5690651999999999,
+    "diff_pp": 0.042160600000000104,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7016925,
+    "peer_avg": 1.0827937,
+    "diff_pp": -0.38110120000000003,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7722067,
+    "peer_avg": 1.1701777333333334,
+    "diff_pp": -0.3979710333333334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7052476,
+    "peer_avg": 1.1478117333333333,
+    "diff_pp": -0.44256413333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.8355804,
+    "peer_avg": 1.2180757333333334,
+    "diff_pp": -0.3824953333333334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7615808,
+    "peer_avg": 1.1998306333333333,
+    "diff_pp": -0.43824983333333334,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.8296793,
+    "peer_avg": 1.1599242333333333,
+    "diff_pp": -0.33024493333333327,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.8454762,
+    "peer_avg": 1.1494243,
+    "diff_pp": -0.30394809999999994,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.9015178,
+    "peer_avg": 1.1149538333333335,
+    "diff_pp": -0.2134360333333335,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.9533764,
+    "peer_avg": 1.0345663333333333,
+    "diff_pp": -0.08118993333333324,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.8789431,
+    "peer_avg": 0.9912476333333333,
+    "diff_pp": -0.11230453333333335,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.8949752,
+    "peer_avg": 0.9325673999999999,
+    "diff_pp": -0.037592199999999965,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.9341803,
+    "peer_avg": 0.8783387333333333,
+    "diff_pp": 0.05584156666666662,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.9034291,
+    "peer_avg": 0.7182290666666667,
+    "diff_pp": 0.18520003333333324,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7998783,
+    "peer_avg": 0.7841830333333334,
+    "diff_pp": 0.015695266666666652,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7835381,
+    "peer_avg": 0.8072195,
+    "diff_pp": -0.023681399999999964,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7018638,
+    "peer_avg": 0.8418344333333333,
+    "diff_pp": -0.13997063333333326,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7567887,
+    "peer_avg": 0.8147150000000001,
+    "diff_pp": -0.0579263000000001,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.8539905,
+    "peer_avg": 0.8401688666666667,
+    "diff_pp": 0.013821633333333305,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7487918,
+    "peer_avg": 0.7696336333333335,
+    "diff_pp": -0.020841833333333448,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7387983,
+    "peer_avg": 0.8276591999999999,
+    "diff_pp": -0.08886089999999991,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7421943,
+    "peer_avg": 0.8191414666666667,
+    "diff_pp": -0.07694716666666668,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.6944984,
+    "peer_avg": 0.6705537333333332,
+    "diff_pp": 0.023944666666666725,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.6825656,
+    "peer_avg": 0.6033397666666667,
+    "diff_pp": 0.07922583333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "POL",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7887153,
+    "peer_avg": 0.5722253,
+    "diff_pp": 0.21648999999999996,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "SVK"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 1996,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.1198124,
+    "peer_avg": 0.4812522666666667,
+    "diff_pp": -0.3614398666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 1998,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.2621331,
+    "peer_avg": 0.6407825666666667,
+    "diff_pp": -0.37864946666666666,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2000,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.3790553,
+    "peer_avg": 0.6464553666666667,
+    "diff_pp": -0.2674000666666667,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2002,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.8445849,
+    "peer_avg": 1.0351629,
+    "diff_pp": -0.19057800000000003,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2003,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.0572185,
+    "peer_avg": 1.0751738,
+    "diff_pp": -0.017955299999999896,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2004,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1337953,
+    "peer_avg": 1.0049625,
+    "diff_pp": 0.12883280000000008,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2005,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1954925,
+    "peer_avg": 1.0981050333333333,
+    "diff_pp": 0.09738746666666676,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2006,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.1179842,
+    "peer_avg": 1.0810294999999999,
+    "diff_pp": 0.03695470000000012,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2007,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.0242631,
+    "peer_avg": 1.0950629666666667,
+    "diff_pp": -0.07079986666666671,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2008,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.0475762,
+    "peer_avg": 1.0820576333333334,
+    "diff_pp": -0.03448143333333342,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2009,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.012532,
+    "peer_avg": 1.0779491,
+    "diff_pp": -0.06541710000000012,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2010,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.005247,
+    "peer_avg": 1.0172761333333333,
+    "diff_pp": -0.01202913333333333,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2011,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.9898995,
+    "peer_avg": 0.9542621666666666,
+    "diff_pp": 0.03563733333333341,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2012,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 1.0036012,
+    "peer_avg": 0.8963587333333333,
+    "diff_pp": 0.10724246666666681,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2013,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.9014316,
+    "peer_avg": 0.8892549666666666,
+    "diff_pp": 0.012176633333333409,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2014,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7878292,
+    "peer_avg": 0.7567623666666666,
+    "diff_pp": 0.031066833333333377,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2015,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7529475,
+    "peer_avg": 0.7998266333333334,
+    "diff_pp": -0.04687913333333338,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2016,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.9010427,
+    "peer_avg": 0.7680513000000001,
+    "diff_pp": 0.13299139999999987,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2017,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.812368,
+    "peer_avg": 0.8049997000000001,
+    "diff_pp": 0.007368299999999883,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2018,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7673584,
+    "peer_avg": 0.8111917666666667,
+    "diff_pp": -0.04383336666666671,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2019,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.8264279,
+    "peer_avg": 0.8493564,
+    "diff_pp": -0.02292850000000002,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2020,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.6708649,
+    "peer_avg": 0.7956092666666666,
+    "diff_pp": -0.12474436666666666,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2021,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7774124,
+    "peer_avg": 0.8147878333333333,
+    "diff_pp": -0.03737543333333326,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2022,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.7824157,
+    "peer_avg": 0.8057343333333332,
+    "diff_pp": -0.023318633333333172,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2023,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.6006132,
+    "peer_avg": 0.7018487999999999,
+    "diff_pp": -0.10123559999999998,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2024,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.3501081,
+    "peer_avg": 0.7141589333333332,
+    "diff_pp": -0.36405083333333327,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  },
+  {
+    "country": "SVK",
+    "year": 2025,
+    "peer_group": "V4",
+    "indicator": "wgi_reg_quality",
+    "source": "worldbank",
+    "source_series": "GOV_WGI_RQ.EST",
+    "own_value": 0.3799805,
+    "peer_avg": 0.7084702333333333,
+    "diff_pp": -0.32848973333333326,
+    "peers_used": [
+      "CZE",
+      "HUN",
+      "POL"
+    ],
+    "flags": [],
+    "vintage": "2026-09-25"
+  }
+]

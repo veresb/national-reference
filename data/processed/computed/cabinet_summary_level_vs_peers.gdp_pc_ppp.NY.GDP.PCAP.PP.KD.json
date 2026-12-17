@@ -52,10 +52,10 @@
         1993
       ],
       "entry_year": 1990,
-      "entry_index": 109.66411808487264,
+      "entry_index": 109.66411808487284,
       "exit_year": 1994,
       "exit_index": 104.79191431680688,
-      "change": -4.872203768065759,
+      "change": -4.872203768065958,
       "qualified": true,
       "flags": [
         "reconstructed"
@@ -84,8 +84,8 @@
       "entry_year": 1994,
       "entry_index": 104.79191431680688,
       "exit_year": 1995,
-      "exit_index": 100.05225071337107,
-      "change": -4.739663603435815,
+      "exit_index": 100.05225071337122,
+      "change": -4.739663603435659,
       "qualified": false,
       "flags": []
     },
@@ -116,10 +116,10 @@
         1998
       ],
       "entry_year": 1995,
-      "entry_index": 100.05225071337107,
+      "entry_index": 100.05225071337122,
       "exit_year": 1999,
-      "exit_index": 99.13932634376229,
-      "change": -0.9129243696087741,
+      "exit_index": 99.13932634376278,
+      "change": -0.9129243696084473,
       "qualified": true,
       "flags": []
     },
@@ -134,8 +134,8 @@
       "entry_year": 1998,
       "entry_index": 97.57249072472214,
       "exit_year": 2001,
-      "exit_index": 101.61592320327813,
-      "change": 4.043432478555985,
+      "exit_index": 101.6159232032787,
+      "change": 4.043432478556554,
       "qualified": true,
       "flags": []
     },
@@ -148,10 +148,10 @@
         2001
       ],
       "entry_year": 1999,
-      "entry_index": 99.13932634376229,
+      "entry_index": 99.13932634376278,
       "exit_year": 2002,
-      "exit_index": 104.08459180555131,
-      "change": 4.94526546178902,
+      "exit_index": 104.08459180555192,
+      "change": 4.945265461789148,
       "qualified": true,
       "flags": []
     },
@@ -164,10 +164,10 @@
         2004
       ],
       "entry_year": 2001,
-      "entry_index": 101.61592320327813,
+      "entry_index": 101.6159232032787,
       "exit_year": 2004,
-      "exit_index": 104.63466162954367,
-      "change": 3.018738426265543,
+      "exit_index": 104.63466162954407,
+      "change": 3.0187384262653723,
       "qualified": true,
       "flags": []
     },
@@ -180,10 +180,10 @@
         2004
       ],
       "entry_year": 2002,
-      "entry_index": 104.08459180555131,
+      "entry_index": 104.08459180555192,
       "exit_year": 2005,
-      "exit_index": 103.6528446650537,
-      "change": -0.4317471404976061,
+      "exit_index": 103.65284466505422,
+      "change": -0.4317471404977056,
       "qualified": true,
       "flags": []
     },
@@ -194,10 +194,10 @@
         2005
       ],
       "entry_year": 2004,
-      "entry_index": 104.63466162954367,
+      "entry_index": 104.63466162954407,
       "exit_year": 2005,
-      "exit_index": 103.6528446650537,
-      "change": -0.9818169644899655,
+      "exit_index": 103.65284466505422,
+      "change": -0.9818169644898518,
       "qualified": true,
       "flags": []
     },
@@ -208,10 +208,10 @@
         2005
       ],
       "entry_year": 2005,
-      "entry_index": 103.6528446650537,
+      "entry_index": 103.65284466505422,
       "exit_year": 2006,
-      "exit_index": 100.77776990711467,
-      "change": -2.875074757939032,
+      "exit_index": 100.77776990711477,
+      "change": -2.8750747579394442,
       "qualified": true,
       "flags": []
     },
@@ -224,10 +224,10 @@
         2008
       ],
       "entry_year": 2005,
-      "entry_index": 103.6528446650537,
+      "entry_index": 103.65284466505422,
       "exit_year": 2008,
-      "exit_index": 92.37703337123293,
-      "change": -11.27581129382078,
+      "exit_index": 92.37703337123304,
+      "change": -11.275811293821178,
       "qualified": true,
       "flags": []
     },
@@ -240,10 +240,10 @@
         2008
       ],
       "entry_year": 2006,
-      "entry_index": 100.77776990711467,
+      "entry_index": 100.77776990711477,
       "exit_year": 2009,
-      "exit_index": 89.24551345282688,
-      "change": -11.53225645428779,
+      "exit_index": 89.24551345282731,
+      "change": -11.532256454287463,
       "qualified": true,
       "flags": []
     },
@@ -254,10 +254,10 @@
         2009
       ],
       "entry_year": 2008,
-      "entry_index": 92.37703337123293,
+      "entry_index": 92.37703337123304,
       "exit_year": 2009,
-      "exit_index": 89.24551345282688,
-      "change": -3.131519918406042,
+      "exit_index": 89.24551345282731,
+      "change": -3.131519918405729,
       "qualified": true,
       "flags": []
     },
@@ -268,10 +268,10 @@
         2009
       ],
       "entry_year": 2009,
-      "entry_index": 89.24551345282688,
+      "entry_index": 89.24551345282731,
       "exit_year": 2010,
-      "exit_index": 86.92107503090702,
-      "change": -2.324438421919865,
+      "exit_index": 86.92107503090712,
+      "change": -2.324438421920192,
       "qualified": true,
       "flags": [],
       "notes_inherited": [
@@ -294,10 +294,10 @@
         2013
       ],
       "entry_year": 2009,
-      "entry_index": 89.24551345282688,
+      "entry_index": 89.24551345282731,
       "exit_year": 2013,
-      "exit_index": 87.05229762788068,
-      "change": -2.1932158249462077,
+      "exit_index": 87.05229762788075,
+      "change": -2.193215824946563,
       "qualified": true,
       "flags": []
     },
@@ -311,10 +311,10 @@
         2013
       ],
       "entry_year": 2010,
-      "entry_index": 86.92107503090702,
+      "entry_index": 86.92107503090712,
       "exit_year": 2014,
-      "exit_index": 88.68269163720956,
-      "change": 1.761616606302539,
+      "exit_index": 88.68269163720993,
+      "change": 1.761616606302809,
       "qualified": true,
       "flags": [],
       "notes_inherited": [
@@ -337,10 +337,10 @@
         2017
       ],
       "entry_year": 2013,
-      "entry_index": 87.05229762788068,
+      "entry_index": 87.05229762788075,
       "exit_year": 2017,
-      "exit_index": 88.57623999451039,
-      "change": 1.5239423666297114,
+      "exit_index": 88.57623999451073,
+      "change": 1.5239423666299814,
       "qualified": true,
       "flags": []
     },
@@ -354,10 +354,10 @@
         2017
       ],
       "entry_year": 2014,
-      "entry_index": 88.68269163720956,
+      "entry_index": 88.68269163720993,
       "exit_year": 2018,
-      "exit_index": 90.08267832996253,
-      "change": 1.3999866927529752,
+      "exit_index": 90.08267832996285,
+      "change": 1.3999866927529183,
       "qualified": true,
       "flags": [],
       "notes_inherited": [
@@ -380,10 +380,10 @@
         2021
       ],
       "entry_year": 2017,
-      "entry_index": 88.57623999451039,
+      "entry_index": 88.57623999451073,
       "exit_year": 2021,
-      "exit_index": 91.72522532034006,
-      "change": 3.1489853258296705,
+      "exit_index": 91.72522532034021,
+      "change": 3.1489853258294858,
       "qualified": true,
       "flags": [],
       "notes_inherited": [
@@ -413,10 +413,10 @@
         2021
       ],
       "entry_year": 2018,
-      "entry_index": 90.08267832996253,
+      "entry_index": 90.08267832996285,
       "exit_year": 2022,
-      "exit_index": 93.3981545588058,
-      "change": 3.3154762288432664,
+      "exit_index": 93.01695744404468,
+      "change": 2.934279114081832,
       "qualified": true,
       "flags": [],
       "notes_inherited": [
@@ -439,10 +439,10 @@
         2025
       ],
       "entry_year": 2021,
-      "entry_index": 91.72522532034006,
+      "entry_index": 91.72522532034021,
       "exit_year": 2025,
-      "exit_index": 90.19408853579546,
-      "change": -1.5311367845446,
+      "exit_index": 90.11664989187108,
+      "change": -1.6085754284691376,
       "qualified": true,
       "flags": [],
       "notes_inherited": [
@@ -473,7 +473,7 @@
         2025
       ],
       "entry_year": 2022,
-      "entry_index": 93.3981545588058,
+      "entry_index": 93.01695744404468,
       "exit_year": 2026,
       "exit_index": null,
       "change": null,
@@ -487,7 +487,7 @@
         2026
       ],
       "entry_year": 2025,
-      "entry_index": 90.19408853579546,
+      "entry_index": 90.11664989187108,
       "exit_year": 2026,
       "exit_index": null,
       "change": null,

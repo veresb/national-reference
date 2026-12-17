@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { CabinetsSection } from "../../../components/CabinetsSection.tsx";
 import { DemographySection } from "../../../components/DemographySection.tsx";
 import { EconomySection } from "../../../components/EconomySection.tsx";
+import { EducationGovernanceSection } from "../../../components/EducationGovernanceSection.tsx";
 import { HealthSection } from "../../../components/HealthSection.tsx";
 import { LabourSection } from "../../../components/LabourSection.tsx";
 import {
@@ -10,6 +11,7 @@ import {
   cabinetYears,
   cabinets,
   demographyData,
+  educationGovernanceData,
   gdpVsPeers,
   healthData,
   labourData,
@@ -25,7 +27,7 @@ const PEER_GROUP = "V4";
 export const metadata: Metadata = {
   title: "Hungary",
   description:
-    "Hungary compared with the other Visegrád countries: economy, labour, demography and health spending, by year and by cabinet.",
+    "Hungary compared with the other Visegrád countries: economy, labour, demography, health, education and governance, by year and by cabinet.",
 };
 
 /**
@@ -49,6 +51,7 @@ const SECTIONS = [
   { id: "labour", title: "Labour" },
   { id: "demography", title: "Demography" },
   { id: "health", title: "Health" },
+  { id: "education-governance", title: "Education and governance" },
   { id: "cabinets", title: "Cabinets" },
 ] as const;
 
@@ -141,6 +144,15 @@ export default function HungaryPage() {
       </Section>
       <Section id="health" title="Health">
         <HealthSection data={healthData(COUNTRY, PEER_GROUP)} cabinets={cabs} cabinetYears={years} peerGroup={group} country={COUNTRY} />
+      </Section>
+      <Section id="education-governance" title="Education and governance">
+        <EducationGovernanceSection
+          data={educationGovernanceData(COUNTRY, PEER_GROUP)}
+          cabinets={cabs}
+          cabinetYears={years}
+          peerGroup={group}
+          country={COUNTRY}
+        />
       </Section>
       <Section id="cabinets" title="Cabinets">
         <CabinetsSection register={register.records} cabinets={cabs} partyNames={partyDisplayNames()} asOf={register.as_of} />

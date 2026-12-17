@@ -87,6 +87,28 @@ check("Health Advanced 2015 government gap", cell(yearRow("health-advanced", 201
 check("Health Advanced 2015 per capita vs V4", cell(yearRow("health-advanced", 2015), "ha-pc-idx"), "76.59");
 check("Health cabinet Bajnai government gap t", cell(cabinetRow("HUN-2009-bajnai", "health-cabinets"), "gov-t"), "\u22120.53");
 check("Health cabinet Bajnai government gap t+1", cell(cabinetRow("HUN-2009-bajnai", "health-cabinets"), "gov-t1"), "\u22120.45");
+// Net migration (Demography), Education and governance: values validated in the data layer
+// (check-computed: HUN 2015 net migration per 1,000 gap +1.0642, Bajnai +0.1717 / -0.8486;
+// education gap -0.5307, Bajnai +0.4975 / +0.3221; corruption gap -0.3658, Bajnai -0.0632 /
+// -0.1811; 2015 own values from the raw World Bank responses).
+check("Demography Standard 2015 net migration per 1,000", cell(yearRow("demography-standard", 2015), "ds-nm-pk"), "+1.41");
+check("Demography Advanced 2015 net migration gap", cell(yearRow("demography-advanced", 2015), "da-nm-diff"), "+1.06");
+check("Demography cabinet Bajnai net migration gap t", cell(cabinetRow("HUN-2009-bajnai", "demography-cabinets"), "nm-t"), "+0.17");
+check("Demography cabinet Bajnai net migration gap t+1", cell(cabinetRow("HUN-2009-bajnai", "demography-cabinets"), "nm-t1"), "\u22120.85");
+check("Education Standard 2015 education % GDP", cell(yearRow("edugov-standard", 2015), "es-edu"), "4.49");
+check("Education Standard 2015 control of corruption", cell(yearRow("edugov-standard", 2015), "es-cc"), "+0.17");
+check("Education Advanced 2015 education gap", cell(yearRow("edugov-advanced", 2015), "ea-edu-diff"), "\u22120.53");
+check("Education Advanced 2015 corruption gap", cell(yearRow("edugov-advanced", 2015), "ea-cc-diff"), "\u22120.37");
+check("Education cabinet Bajnai education gap t", cell(cabinetRow("HUN-2009-bajnai", "edugov-cabinets"), "edu-t"), "+0.50");
+check("Education cabinet Bajnai education gap t+1", cell(cabinetRow("HUN-2009-bajnai", "edugov-cabinets"), "edu-t1"), "+0.32");
+check("Education cabinet Bajnai corruption gap t", cell(cabinetRow("HUN-2009-bajnai", "edugov-cabinets"), "cc-t"), "\u22120.06");
+check("Education cabinet Bajnai corruption gap t+1", cell(cabinetRow("HUN-2009-bajnai", "edugov-cabinets"), "cc-t1"), "\u22120.18");
+// A year the World Bank did not publish for governance (1999) shows no value, not a filled-in one.
+{
+  const c = cell(yearRow("edugov-standard", 1999), "es-cc");
+  if (c === undefined || text(c) !== "\u2014") failures.push(`Education Standard 1999 control of corruption: rendered ${JSON.stringify(c && text(c))}, expected "\u2014"`);
+  else console.log("check: rendered Education Standard 1999 control of corruption = \u2014 OK");
+}
 // Cabinets: formation dates and citations from the validated cabinets.csv.
 function checkText(label: string, fragment: string | undefined, expected: string, mode: "equals" | "contains"): void {
   const actual = fragment === undefined ? undefined : text(fragment);

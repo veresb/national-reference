@@ -14,6 +14,12 @@ export const WB_SERIES: {
    * from (the API's own unit field is empty). The ingest fails if both exist.
    */
   unitIfUnnamed?: string;
+  /**
+   * False for a series the WDI footnote file does not cover (the Worldwide Governance
+   * Indicators are a separate World Bank source): the footnote extract and its check
+   * skip it, and its records carry no notes.
+   */
+  hasFootnotes?: false;
 }[] = [
   { code: "NY.GDP.PCAP.PP.KD", indicator: "gdp_pc_ppp" },
   { code: "NY.GDP.MKTP.PP.KD", indicator: "gdp_ppp" },
@@ -28,7 +34,22 @@ export const WB_SERIES: {
   { code: "SH.XPD.OOPC.CH.ZS", indicator: "health_exp_oop_share" },
   { code: "SH.XPD.GHED.GE.ZS", indicator: "health_exp_gov_share_of_gge" },
   { code: "SH.XPD.GHED.PP.CD", indicator: "health_exp_gov_pc_ppp" },
+  // Education expenditure (UNESCO Institute for Statistics, via WDI).
+  { code: "SE.XPD.TOTL.GD.ZS", indicator: "edu_exp_gdp" },
+  // Net migration (UN Population Division, via WDI): the name states no unit.
+  { code: "SM.POP.NETM", indicator: "net_migration", unitIfUnnamed: "people" },
+  // Worldwide Governance Indicators (World Bank source 3). The API's own ids carry a
+  // GOV_WGI_ prefix (the bare "CC.EST" is rejected). Estimates, about -2.5 to +2.5.
+  { code: "GOV_WGI_CC.EST", indicator: "wgi_corruption", hasFootnotes: false },
+  { code: "GOV_WGI_RL.EST", indicator: "wgi_rule_of_law", hasFootnotes: false },
+  { code: "GOV_WGI_GE.EST", indicator: "wgi_gov_effectiveness", hasFootnotes: false },
+  { code: "GOV_WGI_VA.EST", indicator: "wgi_voice", hasFootnotes: false },
+  { code: "GOV_WGI_RQ.EST", indicator: "wgi_reg_quality", hasFootnotes: false },
+  { code: "GOV_WGI_PV.EST", indicator: "wgi_pol_stability", hasFootnotes: false },
 ];
+
+/** The series whose footnotes the WDI footnote extract has to cover. */
+export const FOOTNOTE_SERIES = WB_SERIES.filter((s) => s.hasFootnotes !== false).map((s) => s.code);
 
 // The footnote API endpoint returns "Data not found", so footnotes come from the
 // full WDI bulk download, which is too large to commit: only a filtered extract of
